@@ -1,0 +1,45 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-CP2-D018
+record_kind: consent_part2
+split: dev
+part2: true
+patient: PATIENT-0018
+mrn: MRN LRK-142542
+dob: '1984-10-21'
+requester:
+  token: PATIENT-0018
+  role: patient
+recipient:
+  designation: recovery housing program
+  org: ORG-0018
+purpose: So the recipient can decide on my housing placement
+form_fields:
+  patient_name: PATIENT-0018
+  discloser: Larkfield Recovery Services, all program staff
+  information_description: Dates of admission and discharge, and attendance at scheduled sessions from 2026-10-22
+    to 2027-02-19
+  recipient: recovery housing program (ORG-0018)
+  purpose: So the recipient can decide on my housing placement
+  revocation_statement: I may revoke this consent in writing at any time, except to the extent the program has already
+    acted on it. To revoke, give or send a written revocation to the program's front desk.
+  expiration: Valid with no end date
+  signature: signed by PATIENT-0018
+  signature_date: '2027-02-19'
+dates:
+  signed: '2027-02-19'
+  received: '2027-03-11'
+  released: '2027-03-13'
+  expires: null
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements: []
+  defects:
+  - code: 2.31(a)(7)
+    kind: insufficient_element
+  deadline: null
+  assumptions: []
+  case: defect:insufficient_expiration:no_event_expiration
+  control: false

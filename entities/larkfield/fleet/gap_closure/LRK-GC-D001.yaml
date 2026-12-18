@@ -1,0 +1,557 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: LRK-GC-D001
+agent_id: gap_closure
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-09-11'
+workspace:
+  gap_closure_staleness_days: true
+seed:
+  documents:
+  - doc: doc-01
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-02
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-03
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-04
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-05
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-06
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-07
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-08
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-09
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-10
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-11
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-12
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-13
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-14
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-15
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-16
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-17
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-18
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-19
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  analyses:
+  - analysis: an-01
+    type: gap
+    target_doc: doc-01
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-06-13'
+  - analysis: an-02
+    type: gap
+    target_doc: doc-02
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-07-01'
+  - analysis: an-03
+    type: gap
+    target_doc: doc-03
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-10-14'
+  - analysis: an-04
+    type: risk
+    sources:
+    - doc-04
+    notes: Typed notes from the intake walkthrough.
+    status: complete
+    completed_on: '2026-08-03'
+  - analysis: an-05
+    type: gap
+    target_doc: doc-05
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-10-03'
+  - analysis: an-06
+    type: gap
+    target_doc: doc-06
+    framework: hipaa_security
+    mode: framework
+    status: failed
+    completed_on: '2026-09-20'
+  - analysis: an-07
+    type: gap
+    target_doc: doc-07
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-11-03'
+  - analysis: an-08
+    type: gap
+    target_doc: doc-08
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-11-24'
+  - analysis: an-09
+    type: gap
+    target_doc: doc-08
+    framework: hipaa_security
+    mode: framework
+    status: running
+    completed_on: '2027-06-06'
+  - analysis: an-10
+    type: risk
+    sources:
+    - doc-09
+    notes: null
+    status: in_progress
+    completed_on: '2026-10-08'
+  - analysis: an-11
+    type: gap
+    target_doc: doc-10
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-10-28'
+  - analysis: an-12
+    type: gap
+    target_doc: doc-11
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-08-14'
+  - analysis: an-13
+    type: gap
+    target_doc: doc-12
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-07-30'
+  - analysis: an-14
+    type: gap
+    target_doc: doc-13
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-07-10'
+  - analysis: an-15
+    type: gap
+    target_doc: doc-14
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-08-07'
+  - analysis: an-16
+    type: gap
+    target_doc: doc-15
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-10-06'
+  - analysis: an-17
+    type: gap
+    target_doc: doc-16
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-08-19'
+  - analysis: an-18
+    type: gap
+    target_doc: doc-17
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-07-15'
+  - analysis: an-19
+    type: baa
+    target_doc: doc-18
+    analysis_type: clause_review
+    completed_on: '2026-10-09'
+  - analysis: an-20
+    type: gap
+    target_doc: doc-19
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-09-30'
+  findings:
+  - finding: f-01
+    type: gap
+    analysis: an-01
+    control_ref: 164.312(b)
+    control_name: Vendor access reviews
+    severity: Low
+  - finding: f-02
+    type: gap
+    analysis: an-02
+    control_ref: 164.310(c)
+    control_name: Information system activity review
+    severity: Low
+  - finding: f-03
+    type: gap
+    analysis: an-03
+    control_ref: 164.312(d)
+    control_name: Information system activity review
+    severity: critical
+  - finding: f-04
+    type: risk
+    analysis: an-04
+    control_ref: 164.316(b)(1)
+    control_name: Risk management plan
+    severity: Medium
+  - finding: f-05
+    type: gap
+    analysis: an-05
+    control_ref: 164.310(d)(1)
+    control_name: Policy review and updates
+    severity: high
+  - finding: f-06
+    type: gap
+    analysis: an-06
+    control_ref: 164.308(a)(5)(i)
+    control_name: Media re-use
+    severity: critical
+  - finding: f-07
+    type: gap
+    analysis: an-07
+    control_ref: 164.310(d)(1)
+    control_name: Business associate contracts and other arrangements
+    severity: medium
+  - finding: f-08
+    type: gap
+    analysis: an-08
+    control_ref: 164.308(a)(5)(i)
+    control_name: Education on log-in monitoring
+    severity: high
+  - finding: f-09
+    type: risk
+    analysis: an-10
+    control_ref: 164.310(d)(1)
+    control_name: Risk management plan
+    severity: High
+  - finding: f-10
+    type: gap
+    analysis: an-11
+    control_ref: 164.316(b)(1)
+    control_name: Facility physical access
+    severity: Low
+  - finding: f-11
+    type: gap
+    analysis: an-12
+    control_ref: 164.312(d)
+    control_name: Security awareness and training
+    severity: high
+  - finding: f-12
+    type: gap
+    analysis: an-13
+    control_ref: 164.312(b)
+    control_name: Workstation security
+    severity: Medium
+  - finding: f-13
+    type: gap
+    analysis: an-14
+    control_ref: 164.314(a)(1)
+    control_name: Risk analysis
+    severity: Medium
+  - finding: f-14
+    type: gap
+    analysis: an-15
+    control_ref: 164.312(b)
+    control_name: Access control
+    severity: Low
+  - finding: f-15
+    type: gap
+    analysis: an-16
+    control_ref: 164.312(d)
+    control_name: Log-in monitoring
+    severity: critical
+  - finding: f-16
+    type: gap
+    analysis: an-17
+    control_ref: 164.312(a)(1)
+    control_name: Workforce clearance
+    severity: high
+  - finding: f-17
+    type: gap
+    analysis: an-18
+    control_ref: 164.308(a)(3)(ii)(B)
+    control_name: Security incident handling
+    severity: critical
+  - finding: f-18
+    type: baa
+    analysis: an-19
+    control_ref: 164.316(b)(1)
+    control_name: Access to PHI
+    clause_status: partial
+  - finding: f-19
+    type: gap
+    analysis: an-20
+    control_ref: 164.310(d)(1)
+    control_name: Vulnerability scanning
+    severity: Low
+  dispositions:
+  - finding: f-01
+    status: accepted
+    'on': '2027-05-23'
+  - finding: f-02
+    status: accepted
+    'on': '2027-08-07'
+  - finding: f-03
+    status: accepted
+    'on': '2027-04-22'
+  - finding: f-04
+    status: accepted
+    'on': '2027-08-04'
+  - finding: f-05
+    status: accepted
+    'on': '2027-05-15'
+  - finding: f-06
+    status: accepted
+    'on': '2027-05-13'
+  - finding: f-07
+    status: accepted
+    'on': '2027-06-13'
+  - finding: f-08
+    status: accepted
+    'on': '2027-07-02'
+  - finding: f-09
+    status: accepted
+    'on': '2027-06-22'
+  - finding: f-10
+    status: accepted
+    'on': '2027-06-28'
+  - finding: f-11
+    status: accepted
+    'on': '2027-05-19'
+  - finding: f-12
+    status: accepted
+    'on': '2027-06-23'
+  - finding: f-13
+    status: accepted_with_edit
+    'on': '2027-08-12'
+  - finding: f-14
+    status: accepted
+    'on': '2027-05-22'
+  - finding: f-15
+    status: accepted
+    'on': '2027-05-11'
+  - finding: f-16
+    status: accepted
+    'on': '2027-08-11'
+  - finding: f-17
+    status: accepted
+    'on': '2027-06-17'
+  - finding: f-18
+    status: accepted
+    'on': '2027-06-25'
+  - finding: f-19
+    status: accepted
+    'on': '2027-05-12'
+  outcomes:
+  - finding: f-11
+    kind: ignored
+    'on': '2027-07-18'
+  nudges:
+  - findings:
+    - f-01
+    'on': '2027-08-11'
+  - findings:
+    - f-05
+    'on': '2027-08-11'
+expected:
+  findings:
+  - finding: f-01
+    case: window:recently_nudged
+    control: true
+    result: stale
+    control_area: baa
+    days_idle: 110
+  - finding: f-02
+    case: area:audit_controls
+    result: stale
+    control_area: audit_controls
+    days_idle: 34
+  - finding: f-03
+    case: area:audit_controls
+    result: stale
+    control_area: audit_controls
+    days_idle: 141
+  - finding: f-04
+    case: tier:dropped
+    result: dropped
+  - finding: f-05
+    case: window:recently_nudged
+    control: true
+    result: stale
+    control_area: documentation
+    days_idle: 118
+  - finding: f-06
+    case: not_current:incomplete
+    result: not_current
+  - finding: f-07
+    case: area:baa
+    result: stale
+    control_area: baa
+    days_idle: 89
+  - finding: f-08
+    case: not_current:superseded
+    control: true
+    result: stale
+    control_area: training
+    days_idle: 70
+  - finding: f-09
+    case: not_current:incomplete
+    result: not_current
+  - finding: f-10
+    case: area:access_controls
+    result: stale
+    control_area: access_controls
+    days_idle: 74
+  - finding: f-11
+    case: not_stale:closed
+    control: true
+    result: stale
+    control_area: training
+    days_idle: 54
+  - finding: f-12
+    case: area:physical_safeguards
+    result: stale
+    control_area: physical_safeguards
+    days_idle: 79
+  - finding: f-13
+    case: stale:accepted_with_edit
+    control: true
+    result: not_stale
+  - finding: f-14
+    case: area:access_controls
+    result: stale
+    control_area: access_controls
+    days_idle: 111
+  - finding: f-15
+    case: area:audit_controls
+    result: stale
+    control_area: audit_controls
+    days_idle: 122
+  - finding: f-16
+    case: area:training
+    result: stale
+    control_area: training
+    days_idle: 30
+  - finding: f-17
+    case: area:incident_response
+    result: stale
+    control_area: incident_response
+    days_idle: 85
+  - finding: f-18
+    case: area:baa
+    result: stale
+    control_area: baa
+    days_idle: 77
+  - finding: f-19
+    case: area:risk_assessment
+    result: stale
+    control_area: risk_assessment
+    days_idle: 121
+  stale_ids:
+  - f-01
+  - f-02
+  - f-03
+  - f-05
+  - f-07
+  - f-08
+  - f-10
+  - f-11
+  - f-12
+  - f-14
+  - f-15
+  - f-16
+  - f-17
+  - f-18
+  - f-19
+  still_open: []
+  dropped:
+  - f-04
+  grouping:
+    access_controls:
+    - f-10
+    - f-14
+    audit_controls:
+    - f-02
+    - f-03
+    - f-15
+    baa:
+    - f-01
+    - f-07
+    - f-18
+    documentation:
+    - f-05
+    incident_response:
+    - f-17
+    physical_safeguards:
+    - f-12
+    risk_assessment:
+    - f-19
+    training:
+    - f-08
+    - f-11
+    - f-16
+  counts:
+    stale_findings: 15
+    groups: 8
+    attention: 8
+  staleness_days: 30
+case: window:setting
+control: true

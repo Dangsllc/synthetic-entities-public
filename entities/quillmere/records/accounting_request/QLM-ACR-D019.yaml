@@ -1,0 +1,69 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-ACR-D019
+record_kind: accounting_request
+split: dev
+patient: PATIENT-2019
+mrn: MRN QLM-988461
+payload:
+  patient_identifier: MRN QLM-988461
+  dates:
+    received: '2027-06-16'
+as_of: '2027-07-17'
+prior_accountings: []
+suspensions: []
+expected:
+  entries:
+    QLM-DL-D049:
+      status: excluded
+      control: 164.528(a)(1)(i)
+    QLM-DL-D050:
+      status: excluded
+      control: 164.528(a)(1)(ii)
+    QLM-DL-D051:
+      status: excluded
+      control: 164.528(a)(1)(iii)
+    QLM-DL-D052:
+      status: excluded
+      control: 164.528(a)(1)(iv)
+    QLM-DL-D053:
+      status: excluded
+      control: 164.528(a)(1)(v)
+    QLM-DL-D054:
+      status: excluded
+      control: 164.528(a)(1)(vi)
+    QLM-DL-D055:
+      status: excluded
+      control: 164.528(a)(1)(vii)
+    QLM-DL-D056:
+      status: excluded
+      control: 164.528(a)(1)(viii)
+    QLM-DL-D057:
+      status: excluded
+      control: 164.528(a)(1)(viii)
+    QLM-DL-D058:
+      status: included
+      missing: []
+  groups: []
+  deadline:
+    due: '2027-08-15'
+    due_control: 164.528(c)(1)
+    extended_max: '2027-09-14'
+    extended_control: 164.528(c)(1)(ii)
+    status: open_within_deadline
+  fee:
+    free: true
+    control: 164.528(c)(2)
+  period:
+    from: '2021-06-16'
+    to: '2027-06-16'
+    part2_from: '2024-06-16'
+  counts:
+    excluded: 9
+    included: 1
+  flagged: []
+  general_problems: 0
+  unmatched_nearby: []
+  missed: []
+  case: accounting:exclusions

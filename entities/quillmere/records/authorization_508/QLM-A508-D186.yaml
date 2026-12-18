@@ -1,0 +1,49 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D186
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-1053
+mrn: MRN QLM-338707
+dob: '1973-11-20'
+requester:
+  token: REQUESTER-1053
+  role: outside requester
+recipient:
+  designation: family member named by the patient
+  org: ORG-1053
+purpose: So the recipient can help me keep my appointments, and any additional purposes the recipient identifies
+  later
+form_fields:
+  information_description: Attendance records and clinic completion status as of 2026-10-24
+  discloser: Quillmere Community Health, health information services
+  recipient: family member named by the patient (ORG-1053)
+  purpose: So the recipient can help me keep my appointments, and any additional purposes the recipient identifies
+    later
+  expiration: This authorization expires on 2027-04-22
+  signature: signed by PATIENT-1053
+  signature_date: '2026-10-24'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+  redisclosure_statement: Information disclosed under this authorization may be redisclosed by the recipient and
+    may no longer be protected by federal privacy rules.
+dates:
+  signed: '2026-10-24'
+  received: '2026-11-10'
+  released: '2026-11-12'
+  expires: '2027-04-22'
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements: []
+  defects:
+  - code: 164.508(c)(1)(iv)
+    kind: insufficient_element
+  deadline: null
+  assumptions: []
+  case: defect:insufficient_purpose:wider_purpose
+  control: false

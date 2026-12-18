@@ -1,0 +1,189 @@
+# Washington overlay. FICTIONAL-library fixture data, not legal advice.
+# Every cite is UNVERIFIED (verified: false) until the maintainer checks it (RULES.md rule 7).
+# Provenance: [KB] = read from a file in the reference platform's knowledge base (paths under `sources`);
+#             [WEB]  = read from an official page (app.leg.wa.gov, hca.wa.gov, doh.wa.gov) via the fetcher, which
+#                      returns summaries, not verbatim text; re-check against the statute before relying on it.
+# This posture moves with legislation (e.g. RCW 70.02.010 and .230 have a second text effective 2027-06-30).
+code: WA
+name: Washington
+
+confidentiality_statute:
+  name: Washington health care information law (Uniform Health Care Information Act)
+  cite: "RCW 70.02"
+  summary: >-
+    [KB] wa_health_care_info.json (verbatim RCW 70.02, version 2026-11-24). 70.02.020 bars disclosure without patient
+    authorization except as the chapter allows; 70.02.230 and 70.02.240 add a stricter layer for mental health services
+    records and minors. Stricter than HIPAA on mental health records (fixtures table).
+  verified: false
+
+minor_consent:
+  age: 13
+  scope: >-
+    [WEB] outpatient mental health treatment: an adolescent (13 or older) may request and receive outpatient treatment
+    without parental consent; a minor under 13 needs parental (or RCW 7.70.065) authorization. [KB] RCW 70.02.265(7)
+    defines "adolescent" as a minor 13 or older; 70.02.265(1)(a) refers to adolescents who consent under RCW 71.34.500 or
+    71.34.530; WAC 246-341-0903(12)(b)(i) (23-hour crisis relief) takes documented consent from the parent or the adolescent
+    under 71.34.530. Substance use disorder treatment consent for minors was not researched here.
+  cite: "RCW 71.34.530; RCW 71.34.500; RCW 70.02.265(7)"
+  verified: false
+
+parent_access_rule:
+  summary: >-
+    [KB] RCW 70.02.130(1): if a minor is authorized to consent to care without parental consent, only the minor may
+    exercise the patient's rights under chapter 70.02 for that care. RCW 70.02.265(1)(a): when an adolescent consents to
+    their own mental health treatment under 71.34.500 or 71.34.530, the mental health professional may not proactively
+    release solely-mental-health information to a parent, beyond any required notification. 70.02.240(3) still permits
+    disclosure to the minor's parent; if released under it, the professional must notify the adolescent, who may voice
+    concerns (265(1)(b)). A professional who declines a parent's request as detrimental must document the reasons
+    in the record (265(3)). Substance use disorder records go to a parent without the adolescent's consent only if
+    federal law permits (265(4)). Good-faith decisions carry no civil liability absent gross negligence (265(5)-(6)).
+  cite: "RCW 70.02.130(1); RCW 70.02.240(3); RCW 70.02.265"
+  verified: false
+
+shield_law:
+  exists: true
+  summary: >-
+    [WEB] Chapter 7.115 RCW (Shield Law; added by 2023 c 193, amended 2025 c 248) protects "protected health care
+    services", meaning gender-affirming treatment and reproductive health care lawful in Washington (7.115.010).
+    7.115.020: other states' penalties for such care are against Washington public policy; Washington courts and
+    officials may not issue or carry out arrest warrants or out-of-state process for it; state and local agencies may not
+    cooperate with other states' enforcement (federal law enforcement to the extent federal law permits); Washington-based
+    electronic communication service businesses may not answer out-of-state legal process on such care without a sworn
+    attestation, with a $10,000 penalty for a false one. 7.115.030: a person in Washington may move to quash or modify any
+    subpoena (state or federal court) seeking information on such care where the underlying action rests on liability
+    Washington does not recognize. 7.115.040 civil claim for interference; 7.115.050 Attorney General enforcement.
+    Section texts were read as page summaries; 7.115.040 and .050 only by title. Whether chapter 70.02 itself contains
+    shield provisions: [KB] a search of wa_health_care_info.json found none. Shield statutes are contested and subject
+    to federal preemption and enforcement risk, and the posture moves.
+  cite: "RCW 7.115.010; 7.115.020; 7.115.030; 7.115.040; 7.115.050; 2023 c 193; 2025 c 248"
+  verified: false
+
+# RESEARCHED 2026-12-06: NONE FOUND (null here means "researched: none", not "unknown"). No Washington equivalent to
+# CA Civ. Code 56.101(c) (EHR host must segregate / limit access / block out-of-state access to gender-affirming, abortion,
+# contraception data). Checked: [WEB] full text of chapter 70.02 RCW (no occurrence of "gender-affirming", "reproductive health",
+# "electronic health record"; only "segregate" is 70.02.090(2), a patient-access rule); chapter 7.115 RCW as amended by 2025 c 248
+# (7.115.020(3) bars sharing information on protected care for a specific individual with an out-of-state agency or person for
+# out-of-state enforcement, and 7.115.020(2)(d) limits Washington electronic communication service businesses answering
+# out-of-state process, but neither requires segmentation, access controls or EHR capabilities); chapter 19.373 RCW (My Health My
+# Data: consumer health data, "gender-affirming care information" and "reproductive or sexual health information" defined, but
+# it is a consent/sale/geofence law, not an EHR design rule, and 19.373.100 exempts HIPAA PHI); [KB] wa_health_care_info.json
+# (70.02 text; same result); web searches for 2025-2026 WA bills (HB 1234/2025 c 248 shield; HB 1496 and SHB 1394 records bills)
+# found no EHR segmentation bill. Confidence: moderately high; not checked: WAC, 2026 session-law supplements, DOH guidance.
+sensitive_ehr_rule: null
+
+breach:
+  window_days: 30
+  ag_notice:
+    required: true
+    threshold: 500
+    window_days: 30
+  phi_follows_hipaa: true
+  cite: "RCW 19.255.010(7), (8); RCW 19.255.030(1)"
+  summary: >-
+    [KB] wa_breach_notice.json: 19.255.010(8) consumer notice no more than 30 calendar days after discovery;
+    19.255.010(7) notice to the Attorney General for more than 500 Washington residents affected by a single breach, no more
+    than 30 days after discovery, with number affected, data types, time frame, containment steps and one sample notice
+    (updated if facts were unknown). 19.255.030(1): a HIPAA covered entity is deemed compliant for PHI if it complied
+    with HITECH section 13402 (as of 2015-07-24), but it must still notify the Attorney General under 19.255.010(7), on the
+    HITECH timeliness schedule. The 30-day and 500 figures match Quillmere register row R-11.
+  verified: false
+
+consumer_health_data_law:
+  name: My Health My Data Act
+  cite: "RCW 19.373"
+  summary: >-
+    [KB] wa_my_health_my_data.json (verbatim RCW 19.373). 19.373.100(1)(a)(i) exempts HIPAA protected health
+    information; 19.373.100(2) exempts data governed by listed federal regimes; 19.373.100(4) puts the burden on the entity
+    to show an exemption. Applies to health data collected outside HIPAA's PHI perimeter, such as a website intake form
+    and tracking pixel (fixtures table). Note: the reference platform's wiki README for this act cites "RCW 70.372", which is wrong; the
+    codified chapter is 19.373.
+  verified: false
+
+web_privacy_law: null   # no separate comprehensive WA consumer privacy statute identified; not researched
+
+telehealth_rule:
+  summary: >-
+    [WEB] Washington has no single behavioral health telehealth statute among the sources read. RCW 70.41.020 defines
+    "telemedicine" as interactive audio and video real-time care and includes audio-only telemedicine. RCW 43.70.495
+    requires health care professionals delivering clinical services by telemedicine (physicians under chapters 18.71 and
+    18.57 excepted) to complete telemedicine training and keep an attestation. RCW 48.43.735 (last amended 2024 c 215)
+    sets health plan coverage: covered only if the service is covered in person and medically necessary; payment parity
+    from 2021-01-01 (carve-outs for larger groups); audio-only needs an established relationship (since 2023-01-01) and
+    patient consent before billing; licensed behavioral health agencies are permitted originating sites. Also, a
+    [KB] WAC 246-341 search found no telehealth rule. The training and consent points were read from search summaries.
+  cite: "RCW 70.41.020; RCW 43.70.495; RCW 48.43.735"
+  verified: false
+
+licensing_agency:
+  name: Washington State Department of Health
+  bh_rules_cite: "WAC 246-341"
+  note: >-
+    [KB] wa_bh_agency_licensing.json: WAC 246-341-0200(7) defines a behavioral health agency as an entity licensed by
+    "the department" under chapters 71.24, 71.05 or 71.34 RCW. Whether "the department" is DOH was not read from the
+    definition itself; DOH is taken from the fixtures table. HCA (Health Care Authority) sets Apple Health rules separately.
+  verified: false
+
+access_deadline_days:
+  days: 15
+  unit: working days
+  extended_working_days: 21
+  cite: "RCW 70.02.080(1)"
+  summary: >-
+    [KB] 70.02.080(1): on a written patient request, a provider must act as promptly as circumstances require and no
+    later than fifteen working days after receipt (provide access or a copy, say the record does not exist or is held by
+    another provider, or deny under 70.02.090). 70.02.080(1)(d) allows a written delay notice with a date no later
+    than twenty-one working days. 70.02.080(2) permits a reasonable fee. 15 working days is longer than 15 calendar days;
+    the HIPAA 2026 Privacy Rule 15-day clock (from 2027-07-19) and 30-day limit should be compared in a finding.
+  verified: false
+
+medicaid_chw_benefit:
+  exists: true
+  summary: >-
+    [WEB] HCA launched an Apple Health (Medicaid) community health worker benefit under a State Plan Amendment effective
+    2025-07-01 (per HCA's CHW page; SPA number not retrieved). HCA fact sheet: covers CHW services under the direction of a
+    physician or other practitioner (person-centered planning, care coordination and navigation, behavior change, health
+    education), billed with CMS HCPCS codes (CHI, PIN, patient education); carved into managed care contracts, so
+    providers must contract with MCOs. Rules in new chapter 182-562 WAC (from a search snippet, not read). Qualified
+    providers and rates are in HCA's CHW billing guide (current version 2026-07-01), not read.
+  cite: "HCA Apple Health CHW benefit fact sheet and CHW billing guide; chapter 182-562 WAC; WAC 182-531-1850"
+  verified: false
+
+peer_supervision:
+  cite: "WAC 246-929"
+  verified: false
+  note: Peer specialist certification and supervision records (fixtures table). Flagged for the maintainer's check in the fixtures file, rule 5. Not in the reference platform's WA files read here.
+
+harm_reduction:
+  supply_distribution_authorized: true
+  naloxone_standing_order: true
+  summary: >-
+    [WEB] RCW 69.50.4121(3): nothing in the paraphernalia-selling prohibition "prohibits distribution or use of public
+    health supplies including, but not limited to, syringe equipment, smoking equipment, or drug testing equipment,
+    through public health programs, community-based HIV prevention programs, outreach, shelter, and housing programs,
+    and pharmacies"; public health and syringe service program staff using drug testing equipment are exempt from
+    arrest and prosecution under the listed sections (2023 sp.s. c 1 s 7). RCW 69.50.612 lets cities and counties
+    regulate harm reduction services concerning paraphernalia (search summary only, not read). Naloxone: RCW
+    69.41.095(3) lets any person or entity possess, store, distribute or administer an opioid overdose reversal
+    medication under a practitioner's prescription, standing order or protocol; 69.41.095(5) lets the secretary of
+    health or designee issue a standing order, statewide or by area; 69.41.095(4) good-faith liability protection.
+    DOH publishes a statewide standing order (existence from a search result, order text not read). Text read from
+    the Legislature's certified PDFs (certified 2024-07-12); later amendments not checked.
+  cite: "RCW 69.50.4121(3); RCW 69.41.095(3)-(5); RCW 69.50.612"
+  verified: false
+
+sources:
+  - "[WEB] https://lawfilesext.leg.wa.gov/Law/RCWPDF/RCW%20%2069%20%20TITLE/RCW%20%2069%20.%2050%20%20CHAPTER/RCW%20%2069%20.%2050%20.4121.pdf ; https://lawfilesext.leg.wa.gov/law/RCWPDF/RCW%20%2069%20%20TITLE/RCW%20%2069%20.%2041%20%20CHAPTER/RCW%20%2069%20.%2041%20.095.pdf (harm_reduction)"
+  - "private source note (not published)"
+  - "private source note (not published)"
+  - "private source note (not published)"
+  - "private source note (not published)"
+  - "private source note (not published)"
+  - "[KB] registers/wa_*.proposed.json exist (4) but were not mined; unreviewed"
+  - "[WEB] https://app.leg.wa.gov/RCW/default.aspx?cite=71.34.530"
+  - "[WEB] https://app.leg.wa.gov/RCW/default.aspx?cite=70.02&full=true ; ...cite=7.115&full=true ; ...cite=19.373&full=true (read 2026-12-06 for sensitive_ehr_rule: no EHR segregation/access-limit rule found; 7.115.020(3) is a disclosure bar only)"
+  - "[WEB] https://app.leg.wa.gov/RCW/default.aspx?cite=7.115 (and 7.115.010, .020, .030)"
+  - "[WEB] https://app.leg.wa.gov/RCW/default.aspx?cite=70.41.020 ; https://app.leg.wa.gov/RCW/default.aspx?cite=43.70.495 ; https://app.leg.wa.gov/RCW/default.aspx?cite=48.43.735"
+  - "[WEB] https://www.hca.wa.gov/billers-providers-partners/program-information-providers/community-health-workers-chw ; https://www.hca.wa.gov/assets/billers-and-providers/chw-benefit-fact-sheet.pdf ; https://www.hca.wa.gov/assets/billers-and-providers/community-health-workers-bg-20260701.pdf (title only)"
+  - "private source note (not published)"
+  - "private source note (not published)"
+  - "private source note (not published)"

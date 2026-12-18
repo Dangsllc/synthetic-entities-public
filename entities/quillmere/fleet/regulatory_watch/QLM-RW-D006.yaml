@@ -1,0 +1,145 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: QLM-RW-D006
+agent_id: regulatory_watch
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-05-31'
+workspace:
+  sentinel_enabled: true
+  profile:
+    org_type: covered_entity
+    target_frameworks:
+    - hipaa
+    - cms
+    extra_protected_phi: false
+    states_of_operation:
+    - WA
+    maturity_stage: proactive_defense
+seed:
+  manuals: []
+  events:
+  - event: ev-01
+    source: federal_register
+    document_number: FICT-2027-00087
+    source_url: https://federalregister.example/d/FICT-2027-00087
+    title: 'Student Privacy: Directory Information Notices (FICTIONAL)'
+    topics:
+    - Education records
+    citations:
+    - title: 34
+      part: 99
+    published_on: '2027-05-28'
+    ingested_on: '2027-05-31'
+  - event: ev-02
+    source: federal_register
+    document_number: FICT-2027-00088
+    source_url: https://federalregister.example/d/FICT-2027-00088
+    title: Clean Air Act Permit Fees (FICTIONAL)
+    topics:
+    - Air quality
+    citations:
+    - title: 40
+      part: 70
+    published_on: '2027-05-22'
+    ingested_on: '2027-05-30'
+  - event: ev-03
+    source: federal_register
+    document_number: FICT-2027-00089
+    source_url: https://federalregister.example/d/FICT-2027-00089
+    title: Small Business Subcontracting Plans (FICTIONAL)
+    topics: &id001
+    - Procurement
+    citations:
+    - title: 48
+      part: 19
+    published_on: '2027-05-21'
+    ingested_on: '2027-05-27'
+  - event: ev-04
+    source: federal_register
+    document_number: FICT-2027-00090
+    source_url: https://federalregister.example/d/FICT-2027-00090
+    title: Small Business Subcontracting Plans (FICTIONAL)
+    topics: *id001
+    citations:
+    - title: 48
+      part: 19
+    published_on: '2027-05-16'
+    ingested_on: '2027-05-28'
+  - event: ev-05
+    source: federal_register
+    document_number: FICT-2027-00091
+    source_url: https://federalregister.example/d/FICT-2027-00091
+    title: 'Drug Supply Chain Security: Product Identifiers (FICTIONAL)'
+    topics:
+    - Pharmaceuticals
+    citations:
+    - title: 21
+      part: 205
+    published_on: '2027-05-23'
+    ingested_on: '2027-05-29'
+  - event: ev-06
+    source: federal_register
+    document_number: FICT-2027-00092
+    source_url: https://federalregister.example/d/FICT-2027-00092
+    title: Occupational Exposure to Heat; Recordkeeping (FICTIONAL)
+    topics:
+    - Workplace safety
+    citations:
+    - title: 29
+      part: 1904
+    published_on: '2027-05-14'
+    ingested_on: '2027-05-31'
+  - event: ev-07
+    source: federal_register
+    document_number: FICT-2027-00093
+    source_url: https://federalregister.example/d/FICT-2027-00093
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics:
+    - Patient access
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-05-06'
+    ingested_on: '2027-05-24'
+  - event: ev-08
+    source: ecfr
+    document_number: FICT-2027-00094
+    source_url: https://federalregister.example/d/FICT-2027-00094
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics:
+    - Health records
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-05-20'
+    ingested_on: '2027-05-29'
+  section_matches: []
+expected:
+  events: []
+  excluded:
+  - event: ev-01
+    kind: not_relevant
+  - event: ev-02
+    kind: not_relevant
+  - event: ev-03
+    kind: not_relevant
+  - event: ev-04
+    kind: not_relevant
+  - event: ev-05
+    kind: not_relevant
+  - event: ev-06
+    kind: not_relevant
+  - event: ev-07
+    kind: window
+  - event: ev-08
+    kind: internal_source
+  counts:
+    events: 0
+    affecting: 0
+  quiet_week: true
+  llm_call: false
+case: quiet_week

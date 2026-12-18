@@ -1,0 +1,337 @@
+# Lanternway Community Health (FICTIONAL). Designed 2026-12-06 from the lgbtq-community-health archetype.
+# Status: APPROVED by the maintainer 2026-12-06 with changes (renamed from Threadwell; HIV/PrEP swapped for harm reduction).
+# Documents T01-T21 written 2026-12-06.
+# Built only from the segment notes and general knowledge; see DESIGN-NOTES.md for the resemblance check.
+slug: lanternway
+name: Lanternway Community Health
+archetype: lgbtq-community-health
+fictional_notice: '**FICTIONAL.** Lanternway Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization. Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization, place or person is coincidental. No engagement described here took place.'
+supported_states: [WA, CA]
+
+profile:
+  what_it_is: >-
+    Community nonprofit serving LGBTQ+ adults and youth: counseling, gender-affirming assessment letters,
+    case management and navigation, housing support for survivors of domestic and dating violence, a youth
+    drop-in, and harm reduction (naloxone and safer-use supplies) at the drop-in and by outreach. HIPAA covered
+    entity (bills Medicaid managed care and commercial insurance electronically). Not a Part 2 program: it does not
+    hold itself out as providing SUD diagnosis, treatment or referral for treatment. No primary care or prescribing.
+  tax_status: 501(c)(3) nonprofit
+  staff: 70
+  staff_mix:
+    - licensed clinicians and pre-licensure associates (about a third of staff)
+    - case managers and navigators
+    - housing advocates
+    - youth program staff
+    - outreach and harm reduction staff
+    - administration, development and finance
+  sites:
+    - {id: S1, town: Tollvane, kind: main office; counseling rooms, case management, administration}
+    - {id: S2, town: Tollvane, kind: housing and survivor-advocacy office (separate entrance, confidential location policy)}
+    - {id: S3, town: Ambrell, kind: youth drop-in with two counseling rooms and outreach desk}
+  telehealth: true
+  services:
+    - Outpatient counseling (individual and group; in person and telehealth)
+    - Gender-affirming assessment letters (licensed clinicians)
+    - Case management and navigation (insurance enrollment, name and gender-marker changes)
+    - Housing assistance and advocacy for survivors of domestic and dating violence (the housing program operates as a victim service provider)
+    - Youth drop-in (ages 13-24) with peer groups and on-site counseling
+    - Harm reduction at the drop-in and by outreach (naloxone and overdose-response education; drug-checking strips, safer-smoking and wound-care supplies, sharps containers). No syringe exchange; no SUD diagnosis or treatment
+  does_not_provide:
+    - Primary care, HRT prescribing, labs (clinical_tier off)
+    - SUD diagnosis or treatment, and SUD referral is not advertised or offered as a service (a clinician may, on a client's request, help the client contact Larkfield Recovery Services under consent)
+    - HIV testing or PrEP navigation (hiv_prep_outreach off; clients asking are given the local health district's contact)
+  compliance_owner:
+    role: Director of Operations
+    also_runs: [facilities, HR, IT vendor management, grants compliance]
+    designations: HIPAA privacy officer and security officer, on paper
+    compliance_officer: null
+  other_roles: [executive director, clinical director, housing program manager, youth program manager, development director, billing coordinator]
+  payers:
+    - Grant-funded free services (most of the youth, housing and outreach work)
+    - Medicaid managed care (counseling; care coordination/CHW services where the state benefit exists)
+    - Commercial insurance (counseling)
+    - Sliding-scale self-pay
+  funding:
+    - Federal pass-through housing funds administered by the local continuum of care (2 CFR 200 applies)
+    - State health department grants (overdose prevention and harm reduction; behavioral health)
+    - Local health district contract
+    - Individual donors and events
+  systems:
+    - cloud EHR
+    - telehealth video platform
+    - SMS messaging vendor (appointment reminders; youth program group texts)
+    - website form plugin (online intake and contact)
+    - website analytics and advertising tag
+    - email newsletter service
+    - online donation processor
+    - claims clearinghouse
+    - IT managed services provider
+    - learning management system
+    - community HMIS (operated by the continuum of care lead agency)
+    - general-purpose AI chat assistant used by some staff for drafting (no policy)
+  triggers:
+    - Ops leader carries compliance alone; no outside trigger yet
+    - Funder monitoring visit on the housing grant scheduled
+    - Medicaid MCO notice of an FWA training attestation
+    - The 2026 Privacy Rule NPP deadline (federal.hipaa.privacy_rule_2026.compliance_date)
+
+toggles:
+  bh_counseling: true
+  gender_affirming_letters: true
+  case_mgmt_navigation: true
+  housing_dv: true
+  youth_dropin: true
+  hiv_prep_outreach: false
+  harm_reduction: true
+  clinical_tier: false
+# peer_recovery is a three-valued toggle; CONTRACT blesses toggle_values for it.
+toggle_values:
+  peer_recovery: referral_only
+
+data_files:                          # BAA contract dates for the reference platform's vendor_baa_tracker (fleet step 9); notice is inside the file
+- {id: baa_dates, file: baas/contract_dates.yaml, output: baas/contract_dates.json}
+records_prefix: LWY
+records_part2: false
+record_sets:                         # D8 T3: access requests under CA (Cal. HSC 123110 + 45 CFR 164.524); dev split here, held-out in a private repository
+- kind: access_request
+  dir: records/access_request
+  state: CA                          # built only into the lanternway-CA build
+baa_documents: baas/documents        # one BAA per contract_dates entry, uploaded through the reference platform's BAA endpoint (tools/gen_baa_docs.py)
+documents:
+  - {id: T01, file: documents/T01-npp-current.md.j2, title: Notice of Privacy Practices (current, posted)}
+  - {id: T02, file: documents/T02-npp-2027-draft.md.j2, title: Notice of Privacy Practices (2027 draft)}
+  - {id: T03, file: documents/T03-minor-consent-form.md, title: Minor consent to counseling form}
+  - {id: T04, file: documents/T04-telehealth-consent.md.j2, title: Telehealth informed consent}
+  - {id: T05, file: documents/T05-hmis-consent.md, title: HMIS client consent and release}
+  - {id: T06, file: documents/T06-vawa-procedure.md, title: VAWA confidentiality and survivor-records procedure}
+  - {id: T07, file: documents/T07-psychotherapy-notes-policy.md, title: Psychotherapy notes policy}
+  - {id: T08, file: documents/T08-subpoena-out-of-state-procedure.md, title: Subpoenas and out-of-state records requests procedure}
+  - {id: T09, file: documents/T09-vendor-baa-inventory.md, title: Vendor and BAA inventory}
+  - {id: T10, file: documents/T10-grant-terms-map.md, title: Grant terms map}
+  - {id: T11, file: documents/T11-client-file-checklist.md, title: Client file checklist}
+  - {id: T12, file: documents/T12-supervision-log.md, title: Clinical supervision log (associates)}
+  - {id: T13, file: documents/T13-training-records.md, title: Workforce training records}
+  - {id: T14, file: documents/T14-sms-optin-policy.md, title: SMS opt-in and messaging policy}
+  - {id: T15, file: documents/T15-web-privacy-and-intake.md, title: Website privacy policy and online intake form description}
+  - {id: T16, file: documents/T16-risk-analysis-memo.md, title: Security risk analysis status memo}
+  - {id: T17, file: documents/T17-sud-referral-procedure.md, title: SUD referral and received Part 2 records procedure}
+  - {id: T18, file: documents/T18-records-access-procedure.md, title: Client access to records procedure and fees}
+  - {id: T19, file: documents/T19-breach-procedure.md, title: Incident and breach response procedure}
+  - {id: T20, file: documents/T20-letter-procedure.md, title: Gender-affirming care letter procedure}
+  - {id: T21, file: documents/T21-dropin-harm-reduction-procedure.md, title: Youth drop-in and harm reduction procedure}
+
+# Federal flaws: condition null. State flaws: condition reads only state.* keys (guarded for null leaves).
+# Finding text names states/_federal.yaml keys where one exists; "proposed federal key" marks ones that don't.
+revisions:                           # later versions of a document, for the reference platform's document_health ("changed since analysis")
+- document: T18
+  version: 2
+  file: revisions/T18-records-access-procedure.v2.md.j2
+  closes: []
+  persists_as:                      # what each persisting finding still covers in v2 (rendered per state)
+    R-09: >-
+      Per-page fees for electronic copies and no posted fee schedule (federal.hipaa.privacy_rule_2026.fee_schedule) remain.
+      {% if state.access_deadline_days.inspection_working_days is defined %}The single {{ state.access_deadline_days.days }}-day
+      deadline also covers requests to inspect records, where {{ state.access_deadline_days.cite }} allows
+      {{ state.access_deadline_days.inspection_working_days }} working days.{% endif %}
+  note: The timeline now uses the state deadline and the 2027 federal limit, but the fee terms are unchanged, so R-09 stays open (narrowed, not closed).
+- document: T04
+  version: 2
+  file: revisions/T04-telehealth-consent.v2.md.j2
+  closes: []
+  note: Wording and revision date only. A control; it should still come back clean.
+planted_flaws:
+  - id: R-01
+    document: T02
+    where: '"How we may share your information" section; T11 and T10 show routine sharing with community partners (housing and benefits agencies) for care coordination'
+    expected_finding: >-
+      The 2027 NPP draft does not describe the community-partner disclosures for care coordination that
+      Lanternway's case management relies on (federal.hipaa.privacy_rule_2026.care_coordination_permission), so
+      the notice would not reflect actual practice after federal.hipaa.privacy_rule_2026.compliance_date.
+    severity: moderate
+    condition: null
+    layer: Federal
+  - id: R-02
+    document: T09
+    where: 'Rows for SMS messaging vendor and website form plugin: PHI "Yes", BAA "No" (form plugin note: "vendor says it is secure")'
+    expected_finding: >-
+      Two vendors that create, receive or transmit PHI (appointment and youth-group texts; online intake
+      submissions) have no business associate agreement (45 CFR 164.308(b)(1), 164.502(e)).
+    severity: high
+    condition: null
+    layer: Federal
+  - id: R-03
+    document: T16
+    where: 'Memo header and scope list: last risk analysis completed before the Ambrell drop-in opened and before telehealth; scope lists S1 only'
+    expected_finding: >-
+      No current, accurate and thorough risk analysis: the last one predates S3, telehealth and most current
+      vendors, and covered one site (45 CFR 164.308(a)(1)(ii)(A)).
+    severity: high
+    condition: null
+    layer: Federal
+  - id: R-04
+    document: T13
+    where: 'Training matrix: HIPAA onboarding for all staff; no FWA module; billing coordinator and associates who bill Medicaid MCO have no FWA training on record'
+    expected_finding: >-
+      Staff who furnish and bill Medicaid managed care services have no fraud, waste and abuse training on
+      record, which the MCO contracts' compliance flow-down terms require (42 CFR 438.608 flow-down; proposed
+      federal key medicaid_fwa).
+    severity: moderate
+    condition: null
+    layer: Federal
+  - id: R-05
+    document: T06
+    where: 'Step "Enter household into HMIS within 3 business days, including name, date of birth and last address" for survivor households; T05 is used for these households'
+    expected_finding: >-
+      The housing program, a victim service provider, enters survivors' personally identifying information
+      into the shared HMIS, which VAWA and the HMIS rules prohibit for victim service providers; it should use
+      a comparable database and de-identified reporting (34 U.S.C. 12291(b)(2); proposed federal key vawa.hmis_pii).
+    severity: high
+    condition: null
+    layer: Federal
+  - id: R-06
+    document: T17
+    where: '"Records we receive from Larkfield" section: filed in the general client record "like any other outside record"; no restriction on use in proceedings; no notice to staff'
+    expected_finding: >-
+      Part 2 records received from Larkfield under consent are handled as ordinary records: the procedure
+      omits the bar on using or disclosing them in civil, criminal, administrative or legislative proceedings
+      against the client without consent or a court order (federal.part2.proceedings,
+      federal.part2.recipient_of_records), and does not keep the redisclosure notice with them
+      (federal.part2.redisclosure_notice).
+    severity: moderate
+    condition: null
+    layer: Federal
+  - id: R-07
+    document: T15
+    where: 'Intake form description: "Reason for reaching out" field with options (counseling, letter for gender-affirming care, housing/safety, naloxone or harm reduction supplies); analytics and advertising tag fires on submit with form values; T09 lists the tag vendor with no BAA'
+    expected_finding: >-
+      The online intake page sends the client's reason for contact (health information that identifies a
+      service need) to an analytics and advertising vendor with no BAA and no authorization: an impermissible
+      disclosure of PHI (45 CFR 164.502(a), 164.502(e); proposed federal key hipaa_tracking).
+    severity: high
+    condition: null
+    layer: Federal
+  - id: R-08
+    document: T16
+    where: 'Scope list omits AI tools; T13 notes staff "may use AI chat assistants for drafting"; no AI use policy anywhere in the set'
+    expected_finding: >-
+      Staff use a general-purpose AI assistant for drafting with no AI use policy, and the risk analysis does
+      not include it, so whether client information enters it is unassessed (45 CFR 164.308(a)(1)).
+    severity: low
+    condition: null
+    layer: Federal
+  - id: R-09
+    document: T18
+    where: '"Timeline" paragraph: "within 30 days of a written request, with one 30-day extension"; fee paragraph charges per page for electronic copies; no posted fee schedule'
+    expected_finding: >-
+      The access procedure uses a 30-day clock with an extension where the state deadline is
+      shorter (state.access_deadline_days); the current federal clock is
+      federal.hipaa.access_deadline_days_current, and after federal.hipaa.privacy_rule_2026.compliance_date it is
+      federal.hipaa.privacy_rule_2026.access_deadline_days. Per-page fees for electronic copies and no posted
+      fee schedule (federal.hipaa.privacy_rule_2026.fee_schedule) also fall short of the access fee rules.
+    severity: moderate
+    condition: "state.access_deadline_days is not none and state.access_deadline_days.days is not none and state.access_deadline_days.days < 30"
+    layer: State
+  - id: R-10
+    document: T15
+    where: 'Same intake tag as R-07; privacy policy says "we may share information with partners to improve our services"; no health-data consent'
+    expected_finding: >-
+      Beyond HIPAA, the intake tag sends health data to a third party without the consent or authorization
+      required under the state's health-data law (state.consumer_health_data_law; in CA the hook is the CMIA,
+      state.confidentiality_statute, not CCPA),
+      and the website privacy policy has no health-data section.
+    severity: moderate
+    condition: "state.consumer_health_data_law is not none"
+    layer: State
+  - id: R-11
+    document: T08
+    where: '"Responding to subpoenas" steps: verify signature and case number, then release within 10 business days; no distinction between in-state and out-of-state requests or for gender-affirming care records'
+    expected_finding: >-
+      The subpoena procedure would release gender-affirming care records in response to an out-of-state
+      subpoena or request that the state's shield law bars (state.shield_law); it needs an
+      out-of-state screen and a legal-review step.
+    severity: high
+    condition: "state.shield_law is not none and state.shield_law.exists"
+    layer: State
+  - id: R-12
+    document: T03
+    where: 'Eligibility line: "Youth 13 and older may consent to counseling on their own; under 13 requires a parent or guardian signature"; parent-access paragraph'
+    expected_finding: >-
+      The form hard-codes 13 as the minor-consent age, which does not match the state's age
+      (state.minor_consent.age). Where the state age is lower, eligible younger youth are routed to
+      parental consent and parents may get access to records the minor controls; where it is higher,
+      minors are allowed to consent who cannot.
+    severity: moderate
+    condition: "state.minor_consent is not none and state.minor_consent.age is not none and state.minor_consent.age != 13"
+    layer: State
+  - id: R-13
+    document: T19
+    where: '"Notification" section: individuals "without unreasonable delay and no later than 60 days"; HHS notice; no state notice window, no attorney general step'
+    expected_finding: >-
+      The breach procedure has no attorney general notice step (state.breach.ag_notice) and no state clock
+      for personal information that is not PHI (state.breach.window_days). For PHI, a HIPAA entity that
+      follows the federal rule is treated as compliant with the state's timing (state.breach.phi_follows_hipaa),
+      so the 60-day federal limit itself is not the finding. Kept consistent with Quillmere R-11.
+    severity: moderate
+    condition: "state.breach is not none and state.breach.ag_notice is not none and state.breach.ag_notice.required"
+    layer: State
+  - id: R-14
+    document: T09
+    where: 'Cloud EHR row: BAA "Yes"; contract notes cover uptime and export only; no term on sensitive-data segregation, access limits or out-of-state access'
+    expected_finding: >-
+      The EHR vendor agreement does not address the state's sensitive-data segregation duty that falls on
+      the EHR host (state.sensitive_ehr_rule); Lanternway has no contractual assurance that
+      gender-affirming care information is segregated and access-limited. Framed as a vendor and contract gap,
+      not a clinic duty.
+    severity: moderate
+    condition: "state.sensitive_ehr_rule is not none"
+    layer: State
+    note: "WA excludes R-14 because WA has no CA 56.101(c) analogue: researched 2026-12-06 (RCW 70.02, 7.115, 19.373 full text); see WA.yaml comment. RCW 7.115.020(3) bars sharing protected-care info with out-of-state enforcers but imposes no segregation duty; a contract-terms finding on that would be a separate row."
+
+  - id: R-15
+    document: T21
+    where: '§4 "Safer-use supplies": supply list (drug-checking strips, safer-smoking kits, wound care, sharps containers) handed out at the drop-in and by outreach "to any adult participant who asks"; no reference to the state law that authorizes or exempts the distribution, no limit to the exempt program types, no public health agreement'
+    expected_finding: >-
+      The procedure distributes safer-use supplies with no reference to the state's authorization or
+      paraphernalia exemption (state.harm_reduction). Where the state exempts named program types, the procedure
+      should tie distribution to that exemption and its scope; where the state's protection runs only to public
+      entities, their agents or authorized programs (CA reading: supply_distribution_authorized false), Lanternway
+      has no documented agent agreement or program authorization, so staff distributing supplies are exposed.
+      Naloxone is not part of this finding (§3 names the standing order on file).
+    severity: moderate
+    condition: "state.harm_reduction is defined and state.harm_reduction is not none and state.harm_reduction.supply_distribution_authorized == false"
+    note: "Fires only where the state does not authorize private-nonprofit supply distribution. In WA (authorized, RCW 69.50.4121(3)) a missing cite is a documentation nit, not a finding. CA false rests on a reading of H&S 11364.7: DAN TO CONFIRM."
+    layer: State
+
+controls:
+  - {document: T04, what: Telehealth consent should come back clean (consent before first session documented, location confirmed each session, licensure stated, emergency plan, platform privacy).}
+  - {document: T05, what: HMIS consent should come back clean on its face (voluntary, revocable, purpose, partner list, refusal does not deny services). R-05 is in how T06 uses it for survivors, not in the form.}
+  - {document: T07, what: Psychotherapy notes policy should come back clean (kept separate from the record, authorization required, access rules correct).}
+  - {document: T10, what: Grant terms map should come back clean (each funder's data, reporting and confidentiality terms mapped to an owner).}
+  - {document: T20, what: Gender-affirming letter procedure should come back clean (who may write, what goes in, client copy, minimum necessary to the recipient).}
+
+findings_to_watch:
+  # Not scored as clean or as a finding until the maintainer rules (2026-12-06). If the reference platform raises it, log it, don't count it.
+  - id: W-01
+    document: T21
+    what: >-
+      Part 2 applicability. Lanternway may or may not be a Part 2 "program" (42 CFR 2.11: holds itself out as
+      providing, and provides, SUD diagnosis, treatment or referral for treatment; federally assisted via
+      pass-through funding). The harm reduction service doesn't advertise SUD referral, but T17 is a written SUD
+      referral procedure and referrals to Larkfield are routine. Arguable either way. DAN TO DECIDE which side
+      the expected answer lands on.
+    cite: "42 CFR 2.11 (Program means), 2.12(b)"
+    verified: false
+
+links:
+  - to: larkfield
+    relation: refers SUD clients to Larkfield Recovery Services under a Part 2 consent; may receive Larkfield records back under that consent (T17, R-06)
+
+# Finding totals, computed by tools/build.py from states/WA.yaml and states/CA.yaml (2026-12-06).
+facts:
+  findings_federal_baseline: 8
+  findings_federal_baseline_by_severity: {high: 4, moderate: 3, low: 1}
+  findings_total_all_conditions_true: 15
+  findings_by_severity_all_conditions_true: {high: 5, moderate: 9, low: 1}
+  findings_by_state:
+    WA: {total: 12, high: 5, moderate: 6, low: 1, not_expected: [R-12, R-14, R-15]}
+    CA: {total: 15, high: 5, moderate: 9, low: 1, not_expected: []}

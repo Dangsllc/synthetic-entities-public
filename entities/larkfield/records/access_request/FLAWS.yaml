@@ -1,0 +1,73 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+entity: larkfield
+kind: access_request
+split: dev
+state: none
+generator:
+  tool: tools/gen_records.py
+  version: '3'
+records: 22
+controls: 12
+flaws:
+- record_id: LRK-AR-D001
+  case: access:late
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LRK-AR-D003
+  case: access:second_extension
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.524(b)(2)(ii)(B)
+- record_id: LRK-AR-D004
+  case: access:late
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LRK-AR-D005
+  case: access:second_extension
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.524(b)(2)(ii)(B)@2027-07-19
+- record_id: LRK-AR-D008
+  case: access:open_overdue
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LRK-AR-D010
+  case: access:open_overdue
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LRK-AR-D013
+  case: access:extension_beyond_max
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.524(b)(2)(ii)@2027-07-19
+- record_id: LRK-AR-D016
+  case: access:extension_late
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.524(b)(2)(ii)(A)@2027-07-19
+- record_id: LRK-AR-D018
+  case: access:extension_beyond_max
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.524(b)(2)(ii)
+- record_id: LRK-AR-D019
+  case: access:extension_late
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.524(b)(2)(ii)(A)
+placeholder_identifier_stored:
+- LRK-AR-D020
+- LRK-AR-D021
+- LRK-AR-D022

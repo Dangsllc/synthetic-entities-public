@@ -1,0 +1,237 @@
+fictional_notice: '**FICTIONAL.** Lanternway Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: LWY-RW-D001
+agent_id: regulatory_watch
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-07-20'
+workspace:
+  sentinel_enabled: true
+  profile:
+    org_type: covered_entity
+    target_frameworks:
+    - hipaa
+    extra_protected_phi: false
+    states_of_operation:
+    - CA
+    - WA
+    maturity_stage: active_management
+seed:
+  manuals: []
+  events:
+  - event: ev-01
+    source: federal_register
+    document_number: FICT-2027-00171
+    source_url: https://federalregister.example/d/FICT-2027-00171
+    title: 'Administrative Simplification: Operating Rules Update (FICTIONAL)'
+    topics: &id001
+    - Transactions
+    citations:
+    - title: 45
+      part: 162
+    published_on: '2027-06-30'
+    ingested_on: '2027-07-21'
+  - event: ev-02
+    source: federal_register
+    document_number: FICT-2027-00172
+    source_url: https://federalregister.example/d/FICT-2027-00172
+    title: Confidentiality of Records; Technical Amendments (FICTIONAL)
+    topics: &id003
+    - Records
+    citations:
+    - title: 42
+      part: 2
+    published_on: '2027-07-03'
+    ingested_on: '2027-07-20'
+  - event: ev-03
+    source: federal_register
+    document_number: FICT-2027-00173
+    source_url: https://federalregister.example/d/FICT-2027-00173
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: &id002
+    - Patient access
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-06-14'
+    ingested_on: '2027-07-18'
+  - event: ev-04
+    source: federal_register
+    document_number: FICT-2027-00174
+    source_url: https://federalregister.example/d/FICT-2027-00174
+    title: 'Administrative Simplification: Operating Rules Update (FICTIONAL)'
+    topics: *id001
+    citations:
+    - title: 45
+      part: 162
+    published_on: '2027-07-05'
+    ingested_on: '2027-07-19'
+  - event: ev-05
+    source: federal_register
+    document_number: FICT-2027-00175
+    source_url: https://federalregister.example/d/FICT-2027-00175
+    title: 'HIPAA Enforcement: Civil Money Penalty Adjustments (FICTIONAL)'
+    topics:
+    - Enforcement
+    citations: []
+    published_on: '2027-07-08'
+    ingested_on: '2027-07-16'
+  - event: ev-06
+    source: federal_register
+    document_number: FICT-2027-00176
+    source_url: https://federalregister.example/d/FICT-2027-00176
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: *id002
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-06-13'
+    ingested_on: '2027-07-14'
+  - event: ev-07
+    source: federal_register
+    document_number: FICT-2027-00177
+    source_url: https://federalregister.example/d/FICT-2027-00177
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: *id002
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-06-30'
+    ingested_on: '2027-07-14'
+    published_at: '12:55'
+  - event: ev-08
+    source: fr_public_inspection
+    document_number: FICT-2027-00178
+    source_url: https://federalregister.example/d/FICT-2027-00178
+    title: 'Administrative Simplification: Operating Rules Update (FICTIONAL)'
+    topics: *id001
+    citations:
+    - title: 45
+      part: 162
+    published_on: '2027-07-06'
+    ingested_on: '2027-07-18'
+  - event: ev-09
+    source: federal_register
+    document_number: FICT-2027-00179
+    source_url: https://federalregister.example/d/FICT-2027-00179
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics:
+    - Health records
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-07-04'
+    ingested_on: '2027-07-15'
+  - event: ev-10
+    source: federal_register
+    document_number: FICT-2027-00180
+    source_url: https://federalregister.example/d/FICT-2027-00180
+    title: Confidentiality of Records; Technical Amendments (FICTIONAL)
+    topics: *id003
+    citations:
+    - title: 42
+      part: 2
+    published_on: '2027-07-12'
+    ingested_on: '2027-07-15'
+  - event: ev-11
+    source: federal_register
+    document_number: FICT-2027-00181
+    source_url: https://federalregister.example/d/FICT-2027-00181
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: *id002
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-06-26'
+    ingested_on: '2027-07-14'
+  - event: ev-12
+    source: federal_register
+    document_number: FICT-2027-00182
+    source_url: https://federalregister.example/d/FICT-2027-00182
+    title: Health Breach Notification Rule Amendments (FICTIONAL)
+    topics:
+    - Consumer protection
+    - Health apps
+    citations:
+    - title: 16
+      part: 318
+    published_on: '2027-07-13'
+    ingested_on: '2027-07-17'
+  - event: ev-13
+    source: federal_register
+    document_number: FICT-2027-00183
+    source_url: https://federalregister.example/d/FICT-2027-00183
+    title: Home Health Payment Adjustments (FICTIONAL)
+    topics:
+    - Payment
+    citations:
+    - title: 42
+      part: 484
+    published_on: '2027-07-02'
+    ingested_on: '2027-07-15'
+  section_matches: []
+expected:
+  events:
+  - event: ev-05
+    case: relevance:title_topics
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-08
+    case: excluded:internal_source
+    control: true
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-04
+    case: relevance:framework_citation
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-09
+    case: relevance:framework_citation
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-07
+    case: excluded:internal_source
+    control: true
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-11
+    case: excluded:window
+    control: true
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-03
+    case: excluded:backfill
+    control: true
+    relevance: framework_related
+    matched_sections: 0
+  excluded:
+  - event: ev-01
+    case: excluded:window
+    kind: window
+  - event: ev-02
+    case: relevance:framework_citation
+    control: true
+    kind: not_relevant
+  - event: ev-06
+    case: excluded:backfill
+    kind: backfill
+  - event: ev-10
+    case: relevance:framework_citation
+    control: true
+    kind: not_relevant
+  - event: ev-12
+    case: relevance:title_topics
+    control: true
+    kind: not_relevant
+  - event: ev-13
+    case: relevance:framework_citation
+    control: true
+    kind: not_relevant
+  counts:
+    events: 7
+    affecting: 0
+  quiet_week: false
+  llm_call: true

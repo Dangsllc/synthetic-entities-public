@@ -1,0 +1,21 @@
+fictional_notice: '**FICTIONAL.** Lanternway Community Health is an invented organization, published only as synthetic
+  test data for compliance tooling. It is not based on any real organization. Its name, sites, people, systems,
+  vendors and findings are made up, and any resemblance to an actual organization, place or person is coincidental.
+  No engagement described here took place.'
+entity: lanternway
+split: dev
+hash: 'sha256 over each dev file in name order: ''<entity>/<kind>/<file name>'' then its bytes'
+kinds:
+  access_request:
+    files: 30
+    sha256: ab81314e9fd6c62b8166b5f5d403f9c7b35d041d493cc67cf5c56ef72ff5fc49
+    cases:
+      access:extension_beyond_max: 6
+      access:late: 6
+      access:open_overdue: 6
+      control:on_time: 6
+      control:open_within: 6
+    defects:
+      HSC 123110(a): 2
+      HSC 123110(b)(1): 4
+    state: CA

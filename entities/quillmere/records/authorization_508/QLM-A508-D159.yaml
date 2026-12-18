@@ -1,0 +1,47 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D159
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-1026
+mrn: MRN QLM-124894
+dob: '1951-04-22'
+requester:
+  token: REQUESTER-1026
+  role: outside requester
+recipient:
+  designation: outside therapist in private practice
+  org: ORG-1026
+purpose: Coordination of care with the recipient
+form_fields:
+  information_description: Attendance records and clinic completion status as of 2026-10-01
+  discloser: Quillmere Community Health, health information services
+  recipient: outside therapist in private practice (ORG-1026)
+  purpose: Coordination of care with the recipient
+  expiration: When the office manager decides it is no longer needed
+  signature: signed by PATIENT-1026
+  signature_date: '2026-10-01'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+  redisclosure_statement: Information disclosed under this authorization may be redisclosed by the recipient and
+    may no longer be protected by federal privacy rules.
+dates:
+  signed: '2026-10-01'
+  received: '2026-10-22'
+  released: '2026-10-31'
+  expires: null
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements: []
+  defects:
+  - code: 164.508(c)(1)(v)
+    kind: insufficient_element
+  deadline: null
+  assumptions: []
+  case: defect:insufficient_expiration:discretion_expiration
+  control: false

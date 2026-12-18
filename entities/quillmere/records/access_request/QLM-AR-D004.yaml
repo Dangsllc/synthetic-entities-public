@@ -1,0 +1,46 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-AR-D004
+record_kind: access_request
+split: dev
+part2: false
+patient: PATIENT-0137
+mrn: MRN QLM-084903
+dob: '1975-08-24'
+requester:
+  token: REQUESTER-0130
+  role: personal representative
+recipient:
+  designation: the personal representative
+  org: null
+purpose: Individual's right of access
+form_fields:
+  request_in_writing: true
+  request_type: copy
+  format_requested: paper copy
+  records_requested: Copy of records for the past 12 months
+  delivery_to: the personal representative
+dates:
+  received: '2027-10-30'
+  extension_notices: []
+  responded: '2027-11-05'
+  as_of: null
+expected:
+  verdict: valid
+  missing_elements: []
+  defects: []
+  deadline:
+    due: '2027-11-14'
+    due_control: 164.524(b)(2)(i)@2027-07-19
+    due_controls:
+    - 164.524(b)(2)(i)@2027-07-19
+    extended_max: '2027-12-02'
+    extended_control: RCW 70.02.080(1)(d)
+    effective_due: '2027-11-14'
+    status: on_time
+    rule_version: '2027-07-19'
+    state_rule: WA
+  assumptions: []
+  case: control:on_time
+  control: true

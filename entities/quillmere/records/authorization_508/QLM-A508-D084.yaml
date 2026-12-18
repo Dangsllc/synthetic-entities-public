@@ -1,0 +1,47 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D084
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-0084
+mrn: MRN QLM-665196
+dob: '1971-09-28'
+requester:
+  token: REQUESTER-0080
+  role: outside requester
+recipient:
+  designation: recovery housing program
+  org: ORG-0084
+purpose: So the recipient can decide on my housing placement
+form_fields:
+  information_description: Laboratory test results ordered by the clinic between 2026-08-11 and 2026-11-26
+  discloser: Quillmere Community Health, health information services
+  recipient: recovery housing program (ORG-0084)
+  purpose: So the recipient can decide on my housing placement
+  expiration: Indefinite
+  signature: signed by PATIENT-0084
+  signature_date: '2026-11-26'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+  redisclosure_statement: Information disclosed under this authorization may be redisclosed by the recipient and
+    may no longer be protected by federal privacy rules.
+dates:
+  signed: '2026-11-26'
+  received: '2026-12-06'
+  released: '2026-12-07'
+  expires: null
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements: []
+  defects:
+  - code: 164.508(c)(1)(v)
+    kind: insufficient_element
+  deadline: null
+  assumptions: []
+  case: defect:insufficient_expiration:no_event_expiration
+  control: false

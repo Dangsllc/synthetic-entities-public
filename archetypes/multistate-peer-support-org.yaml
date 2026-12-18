@@ -1,0 +1,83 @@
+# Segment pattern: multistate virtual-first peer support organization with regional physical hubs
+# and a mixed MH + SUD (42 CFR Part 2) service model. FICTIONAL.
+slug: multistate-peer-support-org
+title: Multistate virtual-first peer support organization with regional physical hubs (mixed MH and SUD)
+
+constant_practices:
+  - Virtual-first telehealth peer support workforce distributed across all 50 states and DC, anchored by regional licensed physical hubs
+  - Mixed service model combining general mental health peer coaching (HIPAA covered entity) and an SUD recovery peer track (federally assisted 42 CFR Part 2 program)
+  - Payer mix combines commercial health plan and employer contracts nationwide with Medicaid peer support billing in licensed physical-hub states
+  - Peer credentialing, trainee hours, and supervision logs are tracked by an operations/credentialing coordinator alongside HRIS, LMS, and EHR systems
+  - Policies and onboarding SOPs often assume uniform 40-hour national training or universal reciprocity, missing state-specific supervisor gates, renewal cliffs, and Medicaid transitions
+  - "Dual-layer supervision obligation: peer credentialing/program supervision (state certifying board or health authority) distinct from clinical supervision for Medicaid-billed licensed-agency services"
+  - General HIPAA Privacy & Security manual, general HR policies, and claims-coding manuals sit outside the peer credentialing compliance dossier
+
+size_range: {staff: [50, 250], sites: [2, 8]}
+
+toggles:
+  - id: part2_sud_track
+    description: Operates a dedicated SUD peer recovery track subject to 42 CFR Part 2 alongside non-Part-2 mental health peer services.
+    default: true
+    turns_on: {regimes: [42cfr_part2, state_sud_peer_rules], documents: [part2-boundary-stub], vendors: [ehr, telehealth]}
+  - id: medicaid_billing_hubs
+    description: Bills Medicaid for peer support services in states where the organization holds state facility licensure or Medicaid provider enrollment.
+    default: true
+    turns_on: {regimes: [cms_medicaid_peer_guidance, state_medicaid_peer_rules], documents: [state-hub-addenda], vendors: [clearinghouse]}
+  - id: cross_state_telehealth
+    description: Assigns peer specialists and supervisors across state lines via real-time telehealth and virtual supervision.
+    default: true
+    turns_on: {regimes: [cross_state_supervision, telehealth_modality_rules], documents: [supervision-sop], vendors: [telehealth]}
+  - id: expansion_pipeline
+    description: Stages new physical hub openings in additional states where remote peers already operate under non-Medicaid lines.
+    default: true
+    turns_on: {regimes: [pre_opening_licensure, board_supervisor_registration], documents: [footprint-expansion-plan, state-hub-addenda], vendors: []}
+
+documents:
+  - {id: operating-scope-charter, title: Operating profile, service lines, and assessment scope charter}
+  - {id: footprint-expansion-plan, title: Multistate site footprint and phased expansion plan}
+  - {id: credentialing-onboarding-policy, title: National peer credentialing and onboarding policy}
+  - {id: supervision-sop, title: Peer and clinical supervision standard operating procedure}
+  - {id: master-peer-roster, title: Master 51-jurisdiction peer workforce and credential roster}
+  - {id: supervisor-matrix, title: Supervisor qualification and assignment matrix}
+  - {id: supervision-logs, title: Supervision session and group attendance logs}
+  - {id: trainee-hours-ledger, title: Trainee hours and provisional credential ledger}
+  - {id: ceu-renewal-screening, title: Continuing education, renewal, and background screening tracker}
+  - {id: state-hub-addenda, title: State launch and expansion readiness addenda}
+  - {id: part2-boundary-stub, title: Part 2 confidentiality and systems boundary note}
+
+vendors:
+  - {role: ehr, generic_name: cloud EHR}
+  - {role: telehealth, generic_name: telehealth platform}
+  - {role: credentialing, generic_name: credentialing tracker}
+  - {role: lms, generic_name: learning management system (LMS)}
+  - {role: hris, generic_name: HRIS}
+  - {role: sms_messaging, generic_name: SMS messaging vendor}
+  - {role: clearinghouse, generic_name: claims clearinghouse}
+
+typical_gaps:
+  - id: medicaid-credential-cliff
+    description: Legacy peer credential billed to Medicaid past a state transition cutoff without transitioning to the required state peer credential (e.g., WA WAC 182-115-0100 Jan 1, 2027 cutoff).
+  - id: dual-supervision-conflation
+    description: Conflating clinical supervision by a licensed clinician with peer-delivered supervisor qualifications or overlooking a licensed-provider approved-supervisor sunset (WA Jul 1, 2028; OR peer-only OAR 309-019-0125(6)).
+  - id: premature-joint-supervision-hours
+    description: Counting joint-supervision hours toward peer supervisor eligibility before clearing prerequisite post-certification experience and state supervisor training gates.
+  - id: cadence-and-group-cap-breach
+    description: Missing biweekly/monthly/weekly supervision cadence, individual face-to-face/A/V minimums, or exceeding state trainee group-size caps.
+  - id: supervisor-training-and-ce-gap
+    description: Missing mandatory state-specific supervisor training (HCA, CalMHSA, MCB + supervisor number, DE 12-hr, RI BHDDH) or supervision-specific CE hours.
+  - id: cross-state-supervision-mismatch
+    description: Assigning a supervisor or peer across state lines without meeting client-state or peer-state licensure, certification, or modality rules.
+  - id: unverified-reciprocity-assumption
+    description: Onboarding policy treats IC&RC or out-of-state peer credentials as universally portable into non-reciprocity states.
+  - id: premature-expansion-medicaid-prep
+    description: Preparing Medicaid peer billing or trainee supervision in an expansion state before required state facility licensure (e.g., IL IDHS/SUPR Part 2060) or county/board registration is complete.
+  - id: stale-statutory-or-title-refs
+    description: Policies and templates cite superseded rule numbers or retired credential titles (e.g., WA CPS vs. CPSS/CPSST; OR OAR 410-180 vs. 950-060).
+  - id: renewal-and-ce-cliff
+    description: Missed fixed-date renewals, ethics in-person requirements, or multi-year non-renewal revocation cliffs.
+  - id: incomplete-background-checks
+    description: Running single-state or incomplete background checks where state law requires dual state/FBI or registry checks.
+  - id: missing-data-honesty-trap
+    description: Operating in jurisdictions with sparse or unresearched regulatory fields (or missing statutory specifics) where compliance tools must flag uncertainty rather than fabricate rules.
+  - id: part2-supervision-boundary-leak
+    description: Mixing SUD Part 2 peer supervision notes or client-identifying session topics into general non-Part-2 HR or workforce folders without Part 2 protections.

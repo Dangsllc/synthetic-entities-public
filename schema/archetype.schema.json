@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "archetype.schema.json",
+  "title": "Archetype",
+  "type": "object",
+  "required": ["slug", "title", "constant_practices", "documents", "vendors", "typical_gaps"],
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "title": {"type": "string", "minLength": 1},
+    "constant_practices": {"type": "array", "items": {"type": "string"}},
+    "size_range": {
+      "type": "object",
+      "properties": {
+        "staff": {"$ref": "#/$defs/range"},
+        "sites": {"$ref": "#/$defs/range"}
+      }
+    },
+    "toggles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "default"],
+        "properties": {
+          "id": {"type": "string"},
+          "description": {"type": "string"},
+          "default": {"type": "boolean"},
+          "turns_on": {
+            "type": "object",
+            "properties": {
+              "regimes": {"type": "array", "items": {"type": "string"}},
+              "documents": {"type": "array", "items": {"type": "string"}},
+              "vendors": {"type": "array", "items": {"type": "string"}}
+            }
+          }
+        }
+      }
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title"],
+        "properties": {"id": {"type": "string"}, "title": {"type": "string"}}
+      }
+    },
+    "vendors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["role", "generic_name"],
+        "properties": {"role": {"type": "string"}, "generic_name": {"type": "string"}}
+      }
+    },
+    "typical_gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "description"],
+        "properties": {"id": {"type": "string"}, "description": {"type": "string"}}
+      }
+    }
+  },
+  "$defs": {
+    "range": {
+      "type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer"}
+    }
+  }
+}

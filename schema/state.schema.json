@@ -1,0 +1,425 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "state.schema.json",
+  "title": "State overlay (states/<XX>.yaml). _federal.yaml is validated with the same schema minus the top-level required list.",
+  "type": "object",
+  "required": [
+    "code",
+    "name",
+    "confidentiality_statute",
+    "minor_consent",
+    "parent_access_rule",
+    "shield_law",
+    "sensitive_ehr_rule",
+    "breach",
+    "consumer_health_data_law",
+    "web_privacy_law",
+    "telehealth_rule",
+    "licensing_agency",
+    "access_deadline_days",
+    "medicaid_chw_benefit",
+    "peer_supervision",
+    "sources"
+  ],
+  "properties": {
+    "code": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "confidentiality_statute": {
+      "type": "object",
+      "required": [
+        "name",
+        "cite",
+        "verified"
+      ],
+      "properties": {
+        "cite": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "minor_consent": {
+      "type": "object",
+      "required": [
+        "cite",
+        "verified"
+      ],
+      "properties": {
+        "cite": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "age": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": "string"
+        }
+      }
+    },
+    "parent_access_rule": {
+      "type": "object",
+      "required": [
+        "summary",
+        "cite",
+        "verified"
+      ],
+      "properties": {
+        "cite": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "summary": {
+          "type": "string"
+        }
+      }
+    },
+    "shield_law": {
+      "type": "object",
+      "required": [
+        "exists",
+        "cite",
+        "verified"
+      ],
+      "properties": {
+        "cite": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "exists": {
+          "type": "boolean"
+        },
+        "summary": {
+          "type": "string"
+        }
+      }
+    },
+    "sensitive_ehr_rule": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "summary",
+            "cite",
+            "verified"
+          ],
+          "properties": {
+            "cite": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "verified": {
+              "type": "boolean"
+            },
+            "summary": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "breach": {
+      "type": "object",
+      "required": [
+        "ag_notice",
+        "cite",
+        "verified"
+      ],
+      "properties": {
+        "cite": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "window_days": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "ag_notice": {
+          "type": "object",
+          "required": [
+            "required"
+          ],
+          "properties": {
+            "required": {
+              "type": "boolean"
+            },
+            "threshold": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          }
+        },
+        "phi_follows_hipaa": {
+          "type": "boolean"
+        }
+      }
+    },
+    "consumer_health_data_law": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "name",
+            "cite",
+            "verified"
+          ],
+          "properties": {
+            "cite": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "verified": {
+              "type": "boolean"
+            },
+            "name": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    },
+    "web_privacy_law": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "cite",
+            "verified"
+          ],
+          "properties": {
+            "cite": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "verified": {
+              "type": "boolean"
+            }
+          }
+        }
+      ]
+    },
+    "telehealth_rule": {
+      "type": "object",
+      "required": [
+        "summary",
+        "cite",
+        "verified"
+      ],
+      "properties": {
+        "cite": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "summary": {
+          "type": "string"
+        }
+      }
+    },
+    "licensing_agency": {
+      "type": "object",
+      "required": [
+        "name",
+        "bh_rules_cite",
+        "verified"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "bh_rules_cite": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified": {
+          "type": "boolean"
+        }
+      }
+    },
+    "access_deadline_days": {
+      "type": "object",
+      "required": [
+        "days",
+        "cite",
+        "verified"
+      ],
+      "properties": {
+        "cite": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified": {
+          "type": "boolean"
+        },
+        "days": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      }
+    },
+    "medicaid_chw_benefit": {
+      "type": "object",
+      "required": [
+        "exists",
+        "verified"
+      ],
+      "properties": {
+        "exists": {
+          "type": "boolean"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "cite": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified": {
+          "type": "boolean"
+        }
+      }
+    },
+    "peer_supervision": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "cite",
+            "verified"
+          ],
+          "properties": {
+            "cite": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "verified": {
+              "type": "boolean"
+            }
+          }
+        }
+      ]
+    },
+    "harm_reduction": {
+      "description": "OPTIONAL. State authority for harm reduction supply distribution and naloxone standing orders. Not in the required list, so overlays without it stay valid.",
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "supply_distribution_authorized",
+            "naloxone_standing_order",
+            "summary",
+            "cite",
+            "verified"
+          ],
+          "properties": {
+            "supply_distribution_authorized": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "naloxone_standing_order": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "summary": {
+              "type": "string"
+            },
+            "cite": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "verified": {
+              "type": "boolean"
+            }
+          }
+        }
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

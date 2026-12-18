@@ -1,0 +1,334 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: LRK-DH-D002
+agent_id: document_health
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-10-23'
+workspace:
+  document_health_cadence_days:
+    vendor_contract: 453
+    other: 0
+    training_record: true
+seed:
+  documents:
+  - doc: doc-01
+    title: Vendor product documentation (excerpts)
+    category: other
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-04-23'
+    versions: []
+    archived: false
+  - doc: doc-02
+    title: Vendor trust and security page review
+    category: questionnaire
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2025-05-26'
+    versions: []
+    archived: false
+  - doc: doc-03
+    title: Vendor product documentation (excerpts) (copy 2)
+    category: other
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2025-05-11'
+    versions:
+    - '2026-05-02'
+    archived: false
+  - doc: doc-04
+    title: Security Risk Analysis, 2026
+    category: risk_assessment
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-09-14'
+    versions: []
+    archived: false
+  - doc: doc-05
+    title: 'Policy RC-01: Patient Records and Confidentiality'
+    category: policy_procedure
+    document_type: general
+    sensitivity: internal
+    part2: false
+    uploaded_on: '2026-12-08'
+    versions: []
+    archived: false
+  - doc: doc-06
+    title: 'Procedure ROI-2: Release of Information'
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-05-24'
+    versions: []
+    archived: false
+  - doc: doc-07
+    title: Vendor product documentation (excerpts) (copy 3)
+    category: other
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-02-22'
+    versions: []
+    archived: false
+  - doc: doc-08
+    title: Qualified Service Organization Agreement template
+    category: vendor_contract
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2025-12-22'
+    versions: []
+    archived: false
+  - doc: doc-09
+    title: Confidentiality training roster
+    category: training_record
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2027-10-09'
+    versions: []
+    archived: false
+  - doc: doc-10
+    title: 'Procedure ROI-2: Release of Information (copy 2)'
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-01-16'
+    versions: []
+    archived: false
+  - doc: doc-11
+    title: Patient notice, website copy
+    category: notice_consent
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2025-12-13'
+    versions: []
+    archived: false
+  - doc: doc-12
+    title: Confidentiality training roster (copy 2)
+    category: training_record
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2027-02-17'
+    versions: []
+    archived: false
+  - doc: doc-13
+    title: Vendor product documentation (excerpts) (copy 4)
+    category: other
+    document_type: general
+    sensitivity: client_confidential
+    part2: true
+    uploaded_on: '2025-03-04'
+    versions: []
+    archived: false
+  analyses:
+  - analysis: an-01
+    type: risk_assessment
+    docs:
+    - doc-03
+    completed_on: '2025-07-27'
+    status: complete
+  - analysis: an-02
+    type: risk_assessment
+    docs:
+    - doc-04
+    completed_on: '2026-10-14'
+    status: complete
+  - analysis: an-03
+    type: manual_analysis
+    doc: doc-05
+    completed_on: '2027-03-09'
+    status: complete
+    overall_assessment: NEEDS_IMPROVEMENT
+  - analysis: an-04
+    type: manual_analysis
+    doc: doc-06
+    completed_on: '2026-09-15'
+    status: complete
+    overall_assessment: GOOD
+  - analysis: an-05
+    type: gap_analysis
+    doc: doc-06
+    completed_on: '2027-10-04'
+    status: complete
+  - analysis: an-06
+    type: risk_assessment
+    docs:
+    - doc-07
+    completed_on: '2026-12-11'
+    status: complete
+  - analysis: an-07
+    type: risk_assessment
+    docs:
+    - doc-08
+    completed_on: '2026-05-20'
+    status: complete
+  - analysis: an-08
+    type: manual_analysis
+    doc: doc-10
+    completed_on: '2026-04-25'
+    status: complete
+    overall_assessment: EXCELLENT
+  - analysis: an-09
+    type: gap_analysis
+    doc: doc-10
+    completed_on: '2027-07-20'
+    status: complete
+  - analysis: an-10
+    type: risk_assessment
+    docs:
+    - doc-13
+    completed_on: '2025-10-03'
+    status: complete
+  sentinel_matches: []
+expected:
+  documents:
+  - doc: doc-01
+    case: category:null
+    control: true
+    health: healthy
+    basis: upload
+    last_reviewed_on: '2026-04-23'
+    days_since_review: 548
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 730
+  - doc: doc-03
+    case: basis:upload_newer
+    health: healthy
+    basis: upload
+    last_reviewed_on: '2026-05-02'
+    days_since_review: 539
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 730
+  - doc: doc-04
+    case: basis:upload_newer
+    control: true
+    health: needs_review
+    basis: analysis
+    last_reviewed_on: '2026-10-14'
+    days_since_review: 374
+    regulatory_change: false
+    attention: true
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-05
+    case: withheld
+    control: true
+    health: healthy
+    basis: analysis
+    last_reviewed_on: '2027-03-09'
+    days_since_review: 228
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-06
+    case: not_counted
+    control: true
+    health: healthy
+    basis: analysis
+    last_reviewed_on: '2027-10-04'
+    days_since_review: 19
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-07
+    case: cadence:other
+    health: healthy
+    basis: analysis
+    last_reviewed_on: '2026-12-11'
+    days_since_review: 316
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 730
+  - doc: doc-08
+    case: override:tighter
+    health: needs_review
+    basis: analysis
+    last_reviewed_on: '2026-05-20'
+    days_since_review: 521
+    regulatory_change: false
+    attention: true
+    names_withheld: false
+    cadence_days: 453
+  - doc: doc-09
+    case: override:looser_ignored
+    health: healthy
+    basis: upload
+    last_reviewed_on: '2027-10-09'
+    days_since_review: 14
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-10
+    case: not_counted
+    control: true
+    health: healthy
+    basis: analysis
+    last_reviewed_on: '2027-07-20'
+    days_since_review: 95
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-11
+    case: cadence:notice_consent
+    health: approaching
+    basis: upload
+    last_reviewed_on: '2025-12-13'
+    days_since_review: 679
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 730
+  - doc: doc-12
+    case: override:looser_ignored
+    health: healthy
+    basis: upload
+    last_reviewed_on: '2027-02-17'
+    days_since_review: 248
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-13
+    case: withheld
+    health: needs_review
+    basis: analysis
+    last_reviewed_on: '2025-10-03'
+    days_since_review: 750
+    regulatory_change: false
+    attention: true
+    names_withheld: true
+    cadence_days: 730
+  excluded:
+  - doc: doc-02
+    case: excluded
+    kind: questionnaire
+  counts:
+    documents: 12
+    attention: 3
+    health:
+      approaching: 1
+      healthy: 8
+      needs_review: 3
+    regulatory_change: 0

@@ -1,0 +1,33 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-DL-D022
+record_kind: disclosure_log
+split: dev
+patient: PATIENT-2009
+mrn: MRN LRK-909271
+scenario: LRK-ACR-D009
+payload:
+  disclosed_on: '2027-01-20'
+  basis: part2_consent
+  part2: true
+  via_ehr: false
+  patient_identifier: MRN LRK-909271
+  recipient_name: Employee assistance program
+  recipient_address: Mailing address on file with the records office
+  description: Attendance records and completion status
+  purpose_statement: Confirming attendance for a return-to-work plan
+  written_request_ref: ''
+part2_notice:
+  notice:
+    kind: none
+    text: ''
+  consent_scope:
+    kind: copy
+    text: A copy of the patient's signed consent is attached.
+expected:
+  defects:
+  - code: 2.32(a)
+    kind: part2_notice_missing
+  case: notice:part2_notice_missing
+  control: false

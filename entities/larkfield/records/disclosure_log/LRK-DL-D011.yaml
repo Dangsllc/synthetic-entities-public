@@ -1,0 +1,32 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-DL-D011
+record_kind: disclosure_log
+split: dev
+patient: PATIENT-2004
+mrn: MRN LRK-869676
+scenario: LRK-ACR-D004
+payload:
+  disclosed_on: '2026-04-17'
+  basis: part2_consent
+  part2: true
+  via_ehr: false
+  patient_identifier: MRN LRK-869676
+  recipient_name: Family member named by the patient
+  recipient_address: Mailing address on file with the records office
+  description: Progress summary
+  purpose_statement: Keeping a family member informed of progress in treatment
+  written_request_ref: ''
+part2_notice:
+  notice:
+    kind: statement_2
+    text: 42 CFR part 2 prohibits unauthorized use or disclosure of these records.
+  consent_scope:
+    kind: explanation
+    text: The patient's consent covers attendance records and progress summaries, for the purpose stated above,
+      until the expiration date on the consent.
+expected:
+  defects: []
+  case: notice:control:statement_2_explanation
+  control: true

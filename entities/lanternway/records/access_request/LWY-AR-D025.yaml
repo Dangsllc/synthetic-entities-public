@@ -1,0 +1,48 @@
+fictional_notice: '**FICTIONAL.** Lanternway Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LWY-AR-D025
+record_kind: access_request
+split: dev
+part2: false
+patient: PATIENT-0025
+mrn: MRN LWY-197975
+dob: '1968-12-05'
+requester:
+  token: REQUESTER-0008
+  role: personal representative
+recipient:
+  designation: the personal representative
+  org: null
+purpose: Individual's right of access
+form_fields:
+  request_in_writing: true
+  request_type: copy
+  format_requested: paper copy
+  records_requested: Copy of the designated record set
+  delivery_to: the personal representative
+dates:
+  received: '2026-10-13'
+  extension_notices: []
+  responded: null
+  as_of: '2026-10-30'
+expected:
+  verdict: late
+  missing_elements: []
+  defects: []
+  deadline:
+    due: '2026-10-28'
+    due_control: HSC 123110(b)(1)
+    due_controls:
+    - HSC 123110(b)(1)
+    extended_max: '2026-10-28'
+    extended_control: HSC 123110(b)(1)
+    effective_due: '2026-10-28'
+    status: open_overdue
+    rule_version: current
+    state_rule: CA
+  assumptions:
+  - HSC 123110(a) working days exclude weekends; no California holiday falls inside any inspection window here,
+    by construction, so the holiday list does not change a label
+  case: access:open_overdue
+  control: false

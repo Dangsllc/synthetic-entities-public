@@ -1,0 +1,45 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D155
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-1022
+mrn: MRN QLM-093218
+dob: '1951-10-30'
+requester:
+  token: REQUESTER-1022
+  role: outside requester
+recipient:
+  designation: family member named by the patient
+  org: ORG-1022
+purpose: To let my family member join a family session planned with my counselor
+form_fields:
+  information_description: Discharge summary and aftercare referrals dated 2026-12-14
+  discloser: Quillmere Community Health, health information services
+  recipient: family member named by the patient (ORG-1022)
+  purpose: To let my family member join a family session planned with my counselor
+  expiration: This authorization expires on 2027-12-14
+  signature: signed by PATIENT-1022
+  signature_date: '2026-12-14'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+  redisclosure_statement: Information disclosed under this authorization may be redisclosed by the recipient and
+    may no longer be protected by federal privacy rules.
+dates:
+  signed: '2026-12-14'
+  received: '2027-01-22'
+  released: '2027-01-28'
+  expires: '2027-12-14'
+  revoked: null
+expected:
+  verdict: valid
+  missing_elements: []
+  defects: []
+  deadline: null
+  assumptions: []
+  case: control:sufficient_purpose:specific_purpose
+  control: true

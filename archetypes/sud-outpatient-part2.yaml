@@ -1,0 +1,65 @@
+# Segment pattern: outpatient SUD treatment program that is a federally assisted Part 2 program and a HIPAA covered entity.
+# Generalized from the Larkfield fixture; segment patterns only. FICTIONAL.
+slug: sud-outpatient-part2
+title: Outpatient SUD treatment program (42 CFR Part 2 and HIPAA)
+constant_practices:
+  - Federally assisted Part 2 program (Medicaid participation, prescribers with federal registration) and HIPAA covered entity
+  - The clinical director is also the privacy officer on paper; a part-time office manager handles BAAs as they arrive
+  - Federal examples; a state is named only when a document needs one
+  - Patient notice, consent, redisclosure statement and policies were written before the 2024 Part 2 rule and not revised since
+  - Referrals go out under consent to mental health and primary care partners
+  - The program is evaluating an AI tool for counseling or session documentation
+size_range: {staff: [15, 80], sites: [1, 4]}
+toggles:
+  - id: moud_prescribing
+    description: Office-based medication for opioid use disorder
+    default: true
+    turns_on: {regimes: [dea-prescribing], documents: [], vendors: [e-prescribing, lab]}
+  - id: telehealth_counseling
+    description: Telehealth counseling alongside on-site care
+    default: true
+    turns_on: {regimes: [telehealth], documents: [], vendors: [telehealth platform]}
+  - id: peer_recovery_coaching
+    description: Peer recovery coaching
+    default: true
+    turns_on: {regimes: [], documents: [], vendors: []}
+  - id: ai_scribe_evaluation
+    description: Evaluating an ambient AI documentation vendor
+    default: true
+    turns_on: {regimes: [ai-vendor-risk], documents: [vendor-trust-page, vendor-terms, vendor-privacy-policy, vendor-baa, vendor-subprocessors, vendor-product-docs, ai-use-policy], vendors: [ambient AI documentation vendor]}
+documents:
+  - {id: patient-notice-website, title: Patient notice (Part 2), website copy}
+  - {id: patient-notice-lobby, title: Patient notice (Part 2), lobby copy}
+  - {id: consent-to-disclose, title: Consent to disclose template}
+  - {id: redisclosure-statement, title: Redisclosure statement (stamp and electronic footer)}
+  - {id: records-confidentiality-policy, title: Records and confidentiality policy}
+  - {id: release-of-information-procedure, title: Release of information procedure}
+  - {id: subpoena-court-order-policy, title: Subpoenas and court orders policy}
+  - {id: breach-response-policy, title: Breach response policy}
+  - {id: qso-agreement-template, title: Qualified service organization agreement template}
+  - {id: vendor-trust-page, title: Vendor trust page (AI toggle)}
+  - {id: vendor-terms, title: Vendor terms of service (AI toggle)}
+  - {id: vendor-privacy-policy, title: Vendor privacy policy (AI toggle)}
+  - {id: vendor-baa, title: Vendor BAA standard form (AI toggle)}
+  - {id: vendor-subprocessors, title: Vendor subprocessor list (AI toggle)}
+  - {id: vendor-product-docs, title: Vendor product documentation (AI toggle)}
+  - {id: ai-use-policy, title: Program AI acceptable use policy (AI toggle)}
+vendors:
+  - {role: ehr, generic_name: EHR}
+  - {role: telehealth, generic_name: telehealth platform}
+  - {role: transport, generic_name: secure fax and secure email service}
+  - {role: scribe, generic_name: ambient AI documentation vendor (evaluation)}
+  - {role: eprescribing, generic_name: e-prescribing service}
+  - {role: lab, generic_name: laboratory}
+typical_gaps:
+  - {id: consent-missing-statements, description: Single TPO consent lacks the required redisclosure and HIPAA-redisclosure statements; expiration optional; revocation incomplete}
+  - {id: notice-pre-2024, description: Patient notice follows the pre-2024 structure, has a superseded complaint route and no effective date; website and lobby copies differ}
+  - {id: redisclosure-superseded, description: Redisclosure stamp uses the superseded wording and is applied by hand}
+  - {id: breach-excludes-part2, description: Breach policy says Part 2 records are not subject to HIPAA breach notification}
+  - {id: no-restriction-requests, description: No procedure for patient requests to restrict disclosures}
+  - {id: subpoena-alone, description: Subpoena policy releases records on a subpoena without a court order or specific consent}
+  - {id: policies-stale, description: Policies dated before the 2024 rule with no revision record; release procedure omits the redisclosure statement}
+  - {id: vendor-paper-no-breach-clause, description: QSOA template has no breach-reporting clause and old Part 2 references}
+  - {id: ai-vendor-training-license, description: AI vendor terms license model training and control over the BAA; no Part 2 or QSOA terms; subprocessor retention unaddressed}
+  - {id: ai-policy-typed-tools-only, description: AI acceptable-use policy covers typed tools and says nothing on recording, consent or sign-off}
+  - {id: counseling-notes-unassessed, description: Counseling notes and intake workflow documents not provided, so not assessed}

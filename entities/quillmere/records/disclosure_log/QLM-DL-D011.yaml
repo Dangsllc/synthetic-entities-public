@@ -1,0 +1,25 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-DL-D011
+record_kind: disclosure_log
+split: dev
+patient: PATIENT-2004
+mrn: MRN QLM-869676
+scenario: QLM-ACR-D004
+payload:
+  disclosed_on: '2026-08-25'
+  basis: 164.512(d)
+  part2: false
+  via_ehr: false
+  patient_identifier: MRN QLM-869676
+  recipient_name: State health care authority program integrity unit
+  recipient_address: Mailing address on file with the records office
+  description: Billing records and visit notes for the audit period
+  purpose_statement: Health oversight audit of billed services
+  written_request_ref: ''
+part2_notice: null
+expected:
+  defects: []
+  case: disclosure:fee_free
+  control: true

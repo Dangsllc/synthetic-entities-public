@@ -1,0 +1,117 @@
+fictional_notice: '**FICTIONAL.** Lanternway Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: LWY-RW-D003
+agent_id: regulatory_watch
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-03-03'
+workspace:
+  sentinel_enabled: true
+  profile:
+    org_type: covered_entity
+    target_frameworks:
+    - hipaa
+    extra_protected_phi: false
+    states_of_operation:
+    - CA
+    - WA
+    maturity_stage: proactive_defense
+seed:
+  manuals: []
+  events:
+  - event: ev-01
+    source: federal_register
+    document_number: FICT-2027-00212
+    source_url: https://federalregister.example/d/FICT-2027-00212
+    title: Small Business Subcontracting Plans (FICTIONAL)
+    topics:
+    - Procurement
+    citations:
+    - title: 48
+      part: 19
+    published_on: '2027-02-24'
+    ingested_on: '2027-02-28'
+  - event: ev-02
+    source: federal_register
+    document_number: FICT-2027-00213
+    source_url: https://federalregister.example/d/FICT-2027-00213
+    title: Clean Air Act Permit Fees (FICTIONAL)
+    topics: &id001
+    - Air quality
+    citations:
+    - title: 40
+      part: 70
+    published_on: '2027-02-26'
+    ingested_on: '2027-02-26'
+  - event: ev-03
+    source: federal_register
+    document_number: FICT-2027-00214
+    source_url: https://federalregister.example/d/FICT-2027-00214
+    title: Clean Air Act Permit Fees (FICTIONAL)
+    topics: *id001
+    citations:
+    - title: 40
+      part: 70
+    published_on: '2027-02-22'
+    ingested_on: '2027-02-28'
+  - event: ev-04
+    source: federal_register
+    document_number: FICT-2027-00215
+    source_url: https://federalregister.example/d/FICT-2027-00215
+    title: Clean Air Act Permit Fees (FICTIONAL)
+    topics: *id001
+    citations:
+    - title: 40
+      part: 70
+    published_on: '2027-02-16'
+    ingested_on: '2027-03-01'
+  - event: ev-05
+    source: federal_register
+    document_number: FICT-2027-00216
+    source_url: https://federalregister.example/d/FICT-2027-00216
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics:
+    - Patient access
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-02-22'
+    ingested_on: '2027-02-24'
+    published_at: '12:04'
+  - event: ev-06
+    source: ecfr
+    document_number: FICT-2027-00217
+    source_url: https://federalregister.example/d/FICT-2027-00217
+    title: 'Administrative Simplification: Operating Rules Update (FICTIONAL)'
+    topics:
+    - Transactions
+    citations:
+    - title: 45
+      part: 162
+    published_on: '2027-02-17'
+    ingested_on: '2027-03-03'
+  section_matches: []
+expected:
+  events: []
+  excluded:
+  - event: ev-01
+    kind: not_relevant
+  - event: ev-02
+    kind: not_relevant
+  - event: ev-03
+    kind: not_relevant
+  - event: ev-04
+    kind: not_relevant
+  - event: ev-05
+    kind: window
+  - event: ev-06
+    kind: internal_source
+  counts:
+    events: 0
+    affecting: 0
+  quiet_week: true
+  llm_call: false
+case: quiet_week

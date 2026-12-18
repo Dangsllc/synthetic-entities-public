@@ -1,0 +1,29 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+entity: larkfield
+kind: accounting_request
+split: dev
+generator:
+  tool: tools/gen_disclosures.py
+  version: '2'
+records: 9
+scenarios:
+- record_id: LRK-ACR-D001
+  case: accounting:part2_kept_exclusions
+- record_id: LRK-ACR-D002
+  case: accounting:part2_consent_ehr
+- record_id: LRK-ACR-D003
+  case: accounting:part2_tpo
+- record_id: LRK-ACR-D004
+  case: accounting:part2_notices
+- record_id: LRK-ACR-D005
+  case: accounting:part2_window
+- record_id: LRK-ACR-D006
+  case: accounting:part2_notices
+- record_id: LRK-ACR-D007
+  case: accounting:part2_miscoded
+- record_id: LRK-ACR-D008
+  case: accounting:part2_missing_element
+- record_id: LRK-ACR-D009
+  case: accounting:part2_notices

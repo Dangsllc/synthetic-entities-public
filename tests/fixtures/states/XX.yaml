@@ -1,0 +1,21 @@
+code: XX
+name: Testland
+confidentiality_statute: {name: Test Act, cite: "TA 1", verified: false}
+minor_consent: {age: 14, scope: outpatient, cite: "TA 2", verified: false}
+parent_access_rule: {summary: parents may see, cite: "TA 3", verified: false}
+shield_law: {exists: false, summary: "no shield", cite: "TA 4", verified: false}
+sensitive_ehr_rule: null
+breach:
+  window_days: 30
+  ag_notice: {required: true, threshold: 500}
+  phi_follows_hipaa: true
+  cite: "TA 5"
+  verified: false
+consumer_health_data_law: null
+web_privacy_law: null
+telehealth_rule: {summary: "fine", cite: "TA 6", verified: false}
+licensing_agency: {name: Testland Dept, bh_rules_cite: "TAC 1", verified: false}
+access_deadline_days: {days: 15, cite: "TA 7", verified: false}
+medicaid_chw_benefit: {exists: true, summary: "covered", verified: false}
+peer_supervision: null
+sources: ["test"]

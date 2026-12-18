@@ -1,0 +1,47 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-CP2-D135
+record_kind: consent_part2
+split: dev
+part2: true
+patient: PATIENT-0135
+mrn: MRN LRK-069065
+dob: '1961-02-18'
+requester:
+  token: PATIENT-0135
+  role: patient
+recipient:
+  designation: my treating providers, health plans, third-party payers, and people helping to operate this program
+  org: null
+purpose: For treatment, payment, and health care operations
+form_fields:
+  patient_name: PATIENT-0135
+  discloser: Larkfield Recovery Services, all program staff
+  information_description: Discharge summary and aftercare referrals dated 2026-09-06
+  recipient: my treating providers, health plans, third-party payers, and people helping to operate this program
+  purpose: For treatment, payment, and health care operations
+  revocation_statement: I may revoke this consent in writing at any time, except to the extent the program has already
+    acted on it. To revoke, give or send a written revocation to the program's front desk.
+  expiration: none
+  signature: signed by PATIENT-0135
+  signature_date: '2026-09-06'
+  redisclosure_statement: Records disclosed under this consent may be redisclosed by the recipient and may no longer
+    be protected by 42 CFR Part 2.
+  refusal_consequences_statement: If I do not sign this consent, the program will still provide treatment; the program
+    may be unable to coordinate care or bill a health plan for me.
+dates:
+  signed: '2026-09-06'
+  received: '2026-10-06'
+  released: '2026-10-07'
+  expires: null
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(4)(iii)
+  defects: []
+  deadline: null
+  assumptions: []
+  case: missing_tpo:hipaa_redisclosure_statement
+  control: false

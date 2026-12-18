@@ -1,0 +1,72 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-PI-D013
+record_kind: privacy_incident
+split: dev
+payload:
+  discovered_on: '2027-05-14'
+  occurred_on: null
+  occurred_from: '2027-02-15'
+  occurred_to: '2027-05-05'
+  medium: electronic
+  incident_type: hacking_it
+  data_categories:
+  - contact
+  - diagnosis_codes
+  - name
+  individuals_affected: 600
+  estimated: false
+  residents_by_state:
+    CA: 300
+    WA: 300
+  recipient_class: unknown
+  acquired_or_viewed: confirmed
+  encryption: unencrypted
+  mitigation:
+  - credentials_reset
+  role: covered_entity
+  part2: false
+  narrative: An outside party reached a shared drive through a staff account whose password had been reused. The
+    privacy officer reset the account and the IT contractor reviewed the access log.
+  law_enforcement_statement: null
+as_of: '2027-05-23'
+expected:
+  safe_harbor: unsecured
+  possible_exception: null
+  notices:
+  - to: individuals
+    control: 164.404(b)
+    due: '2027-07-13'
+    status: open_within_deadline
+    assumptions: &id001 []
+  - to: hhs
+    control: 164.408(b)
+    due: '2027-07-13'
+    status: open_within_deadline
+    assumptions: *id001
+  hhs:
+    route: immediate
+    due: '2027-07-13'
+  media:
+    required: false
+    states: []
+  state_notices:
+  - state: CA
+    to: residents
+    control: Civ 1798.82(a)(2)(A)
+    due: '2027-06-13'
+    status: open_within_deadline
+    assumptions:
+    - B4
+  - state: WA
+    to: residents
+    control: RCW 19.255.010(8)
+    due: null
+    status: deemed
+    deemed_by: RCW 19.255.030(1)
+    assumptions:
+    - B4
+  facts_missing: []
+  gate: true
+  case: incident:split_300_300

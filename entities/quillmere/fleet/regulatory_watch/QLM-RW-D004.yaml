@@ -1,0 +1,451 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: QLM-RW-D004
+agent_id: regulatory_watch
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-07-12'
+workspace:
+  sentinel_enabled: true
+  profile:
+    org_type: covered_entity
+    target_frameworks:
+    - hipaa
+    extra_protected_phi: false
+    states_of_operation:
+    - WA
+    maturity_stage: proactive_defense
+seed:
+  manuals:
+  - doc-01
+  - doc-02
+  - doc-03
+  - doc-04
+  events:
+  - event: ev-01
+    source: federal_register
+    document_number: FICT-2027-00041
+    source_url: https://federalregister.example/d/FICT-2027-00041
+    title: Telehealth Prescribing Flexibilities; Extension (FICTIONAL)
+    topics: &id001
+    - Telehealth
+    citations:
+    - title: 21
+      part: 1306
+    published_on: '2027-07-02'
+    ingested_on: '2027-07-10'
+  - event: ev-02
+    source: federal_register
+    document_number: FICT-2027-00042
+    source_url: https://federalregister.example/d/FICT-2027-00042
+    title: 'Administrative Simplification: Operating Rules Update (FICTIONAL)'
+    topics: &id004
+    - Transactions
+    citations:
+    - title: 45
+      part: 162
+    published_on: '2027-07-03'
+    ingested_on: '2027-07-10'
+  - event: ev-03
+    source: federal_register
+    document_number: FICT-2027-00043
+    source_url: https://federalregister.example/d/FICT-2027-00043
+    title: Telehealth Prescribing Flexibilities; Extension (FICTIONAL)
+    topics: *id001
+    citations:
+    - title: 21
+      part: 1306
+    published_on: '2027-06-22'
+    ingested_on: '2027-07-08'
+  - event: ev-04
+    source: federal_register
+    document_number: FICT-2027-00044
+    source_url: https://federalregister.example/d/FICT-2027-00044
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics: &id002
+    - Health records
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-06-23'
+    ingested_on: '2027-07-11'
+  - event: ev-05
+    source: federal_register
+    document_number: FICT-2027-00045
+    source_url: https://federalregister.example/d/FICT-2027-00045
+    title: 'Information Blocking: Exceptions Update (FICTIONAL)'
+    topics: &id005
+    - Health IT
+    citations:
+    - title: 45
+      part: 171
+    published_on: '2027-06-24'
+    ingested_on: '2027-07-08'
+  - event: ev-06
+    source: federal_register
+    document_number: FICT-2027-00046
+    source_url: https://federalregister.example/d/FICT-2027-00046
+    title: Telehealth Prescribing Flexibilities; Extension (FICTIONAL)
+    topics: *id001
+    citations:
+    - title: 21
+      part: 1306
+    published_on: '2027-06-25'
+    ingested_on: '2027-07-12'
+  - event: ev-07
+    source: federal_register
+    document_number: FICT-2027-00047
+    source_url: https://federalregister.example/d/FICT-2027-00047
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics: *id002
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-06-24'
+    ingested_on: '2027-07-11'
+    published_at: '11:48'
+  - event: ev-08
+    source: federal_register
+    document_number: FICT-2027-00048
+    source_url: https://federalregister.example/d/FICT-2027-00048
+    title: Workforce Vaccination Recordkeeping (FICTIONAL)
+    topics: &id003
+    - Workforce
+    citations:
+    - title: 29
+      part: 1910
+    published_on: '2027-06-21'
+    ingested_on: '2027-07-10'
+  - event: ev-09
+    source: federal_register
+    document_number: FICT-2027-00049
+    source_url: https://federalregister.example/d/FICT-2027-00049
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: &id006
+    - Patient access
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-06-19'
+    ingested_on: '2027-07-06'
+  - event: ev-10
+    source: federal_register
+    document_number: FICT-2027-00050
+    source_url: https://federalregister.example/d/FICT-2027-00050
+    title: Workforce Vaccination Recordkeeping (FICTIONAL)
+    topics: *id003
+    citations:
+    - title: 29
+      part: 1910
+    published_on: '2027-07-07'
+    ingested_on: '2027-07-07'
+  - event: ev-11
+    source: federal_register
+    document_number: FICT-2027-00051
+    source_url: https://federalregister.example/d/FICT-2027-00051
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics: *id002
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-07-04'
+    ingested_on: '2027-07-10'
+  - event: ev-12
+    source: federal_register
+    document_number: FICT-2027-00052
+    source_url: https://federalregister.example/d/FICT-2027-00052
+    title: Workforce Vaccination Recordkeeping (FICTIONAL)
+    topics: *id003
+    citations:
+    - title: 29
+      part: 1910
+    published_on: '2027-06-27'
+    ingested_on: '2027-07-08'
+  - event: ev-13
+    source: federal_register
+    document_number: FICT-2027-00053
+    source_url: https://federalregister.example/d/FICT-2027-00053
+    title: 'Administrative Simplification: Operating Rules Update (FICTIONAL)'
+    topics: *id004
+    citations:
+    - title: 45
+      part: 162
+    published_on: '2027-06-18'
+    ingested_on: '2027-07-07'
+  - event: ev-14
+    source: federal_register
+    document_number: FICT-2027-00054
+    source_url: https://federalregister.example/d/FICT-2027-00054
+    title: Telehealth Prescribing Flexibilities; Extension (FICTIONAL)
+    topics: *id001
+    citations:
+    - title: 21
+      part: 1306
+    published_on: '2027-06-23'
+    ingested_on: '2027-07-06'
+    published_at: '19:30'
+  - event: ev-15
+    source: federal_register
+    document_number: FICT-2027-00055
+    source_url: https://federalregister.example/d/FICT-2027-00055
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics: *id002
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-07-03'
+    ingested_on: '2027-07-11'
+    published_at: 06:33
+  - event: ev-16
+    source: federal_register
+    document_number: FICT-2027-00056
+    source_url: https://federalregister.example/d/FICT-2027-00056
+    title: 'Information Blocking: Exceptions Update (FICTIONAL)'
+    topics: *id005
+    citations:
+    - title: 45
+      part: 171
+    published_on: '2027-07-04'
+    ingested_on: '2027-07-11'
+    published_at: '20:06'
+  - event: ev-17
+    source: federal_register
+    document_number: FICT-2027-00057
+    source_url: https://federalregister.example/d/FICT-2027-00057
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: *id006
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-07-02'
+    ingested_on: '2027-07-06'
+    published_at: '13:19'
+  - event: ev-18
+    source: federal_register
+    document_number: FICT-2027-00058
+    source_url: https://federalregister.example/d/FICT-2027-00058
+    title: Telehealth Prescribing Flexibilities; Extension (FICTIONAL)
+    topics: *id001
+    citations:
+    - title: 21
+      part: 1306
+    published_on: '2027-06-17'
+    ingested_on: '2027-07-06'
+  - event: ev-19
+    source: federal_register
+    document_number: FICT-2027-00059
+    source_url: https://federalregister.example/d/FICT-2027-00059
+    title: 'Administrative Simplification: Operating Rules Update (FICTIONAL)'
+    topics: *id004
+    citations:
+    - title: 45
+      part: 162
+    published_on: '2027-07-03'
+    ingested_on: '2027-07-08'
+    published_at: 08:19
+  - event: ev-20
+    source: federal_register
+    document_number: FICT-2027-00060
+    source_url: https://federalregister.example/d/FICT-2027-00060
+    title: 'Administrative Simplification: Operating Rules Update (FICTIONAL)'
+    topics: *id004
+    citations:
+    - title: 45
+      part: 162
+    published_on: '2027-06-27'
+    ingested_on: '2027-07-08'
+    published_at: 09:58
+  - event: ev-21
+    source: federal_register
+    document_number: FICT-2027-00061
+    source_url: https://federalregister.example/d/FICT-2027-00061
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: *id006
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-06-28'
+    ingested_on: '2027-07-06'
+  - event: ev-22
+    source: federal_register
+    document_number: FICT-2027-00062
+    source_url: https://federalregister.example/d/FICT-2027-00062
+    title: 'Administrative Simplification: Operating Rules Update (FICTIONAL)'
+    topics: *id004
+    citations:
+    - title: 45
+      part: 162
+    published_on: '2027-06-22'
+    ingested_on: '2027-07-11'
+    published_at: 07:25
+  - event: ev-23
+    source: federal_register
+    document_number: FICT-2027-00063
+    source_url: https://federalregister.example/d/FICT-2027-00063
+    title: 'Food Labeling: Nutrient Content Claims (FICTIONAL)'
+    topics:
+    - Food labeling
+    citations:
+    - title: 21
+      part: 101
+    published_on: '2027-06-20'
+    ingested_on: '2027-07-08'
+  section_matches:
+  - event: ev-01
+    workspace: this
+    manual: doc-01
+    section: '7.1'
+  - event: ev-01
+    workspace: this
+    manual: doc-01
+    section: '8.2'
+  - event: ev-01
+    workspace: this
+    manual: doc-01
+    section: '5.3'
+  - event: ev-03
+    workspace: this
+    manual: doc-02
+    section: '4.4'
+  - event: ev-05
+    workspace: this
+    manual: doc-02
+    section: '5.5'
+  - event: ev-06
+    workspace: this
+    manual: doc-02
+    section: '1.6'
+  - event: ev-06
+    workspace: this
+    manual: doc-02
+    section: '2.7'
+  - event: ev-08
+    workspace: this
+    manual: doc-02
+    section: '4.8'
+  - event: ev-10
+    workspace: this
+    manual: doc-03
+    section: '1.9'
+  - event: ev-10
+    workspace: this
+    manual: doc-02
+    section: '5.10'
+  - event: ev-10
+    workspace: this
+    manual: doc-02
+    section: '5.11'
+  - event: ev-12
+    workspace: this
+    manual: doc-04
+    section: '2.12'
+  - event: ev-14
+    workspace: this
+    manual: doc-03
+    section: '5.13'
+  - event: ev-16
+    workspace: this
+    manual: doc-01
+    section: '6.14'
+  - event: ev-16
+    workspace: this
+    manual: doc-01
+    section: '8.15'
+  - event: ev-16
+    workspace: this
+    manual: doc-03
+    section: '6.16'
+  - event: ev-16
+    workspace: this
+    manual: doc-01
+    section: '5.17'
+  - event: ev-18
+    workspace: this
+    manual: doc-04
+    section: '6.18'
+  - event: ev-18
+    workspace: this
+    manual: doc-01
+    section: '6.19'
+  - event: ev-18
+    workspace: this
+    manual: doc-03
+    section: '1.20'
+expected:
+  events:
+  - event: ev-16
+    relevance: affects_your_documents
+    matched_sections: 4
+  - event: ev-10
+    relevance: affects_your_documents
+    matched_sections: 3
+  - event: ev-01
+    relevance: affects_your_documents
+    matched_sections: 3
+  - event: ev-18
+    relevance: affects_your_documents
+    matched_sections: 3
+  - event: ev-06
+    relevance: affects_your_documents
+    matched_sections: 2
+  - event: ev-12
+    relevance: affects_your_documents
+    matched_sections: 1
+  - event: ev-05
+    relevance: affects_your_documents
+    matched_sections: 1
+  - event: ev-14
+    relevance: affects_your_documents
+    matched_sections: 1
+  - event: ev-03
+    relevance: affects_your_documents
+    matched_sections: 1
+  - event: ev-08
+    relevance: affects_your_documents
+    matched_sections: 1
+  - event: ev-11
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-02
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-19
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-15
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-17
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-21
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-20
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-07
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-04
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-22
+    relevance: framework_related
+    matched_sections: 0
+  excluded:
+  - event: ev-09
+    kind: cap
+  - event: ev-13
+    kind: cap
+  - event: ev-23
+    kind: not_relevant
+  counts:
+    events: 20
+    affecting: 10
+  quiet_week: false
+  llm_call: true
+case: cap:20

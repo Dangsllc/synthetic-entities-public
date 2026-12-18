@@ -1,0 +1,5 @@
+hipaa_breach:
+  window_days: 60
+  cite: "45 CFR 164.404"
+  verified: false
+sources: ["test"]

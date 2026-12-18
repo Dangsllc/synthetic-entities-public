@@ -1,0 +1,1531 @@
+# Quillmere Community Health (FICTIONAL). Canonical for facts, register rows and planted flaws.
+slug: quillmere
+name: Quillmere Community Health
+archetype: bh-agency-integrated
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization. Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an
+  actual organization, place or person is coincidental. No engagement described here took place.'
+supported_states:
+- WA
+profile:
+  what_it_is: Community behavioral health agency with integrated primary care. Nonprofit. Licensed as a behavioral health agency by the state health department.
+  staff: 85
+  sites:
+  - id: S1
+    town: Cobbet Falls
+    kind: behavioral health and integrated primary care site
+  - id: S2
+    town: Larch Hollow
+    kind: behavioral health and integrated primary care site
+  - id: S3
+    town: Marrow Creek
+    kind: behavioral health and integrated primary care site
+  - id: S4
+    town: Ostrell
+    kind: behavioral health and integrated primary care site
+  telehealth: true
+  services:
+  - Outpatient mental health
+  - Integrated primary care
+  - Peer support
+  - Care coordination
+  does_not_provide: SUD treatment (SUD patients are referred to Larkfield Recovery Services)
+  compliance_owner:
+    role: Director of Operations
+    also_runs:
+    - facilities
+    - billing
+    designations: HIPAA privacy officer and security officer, on paper
+    compliance_officer: null
+  payers:
+  - Medicaid managed care (several MCO contracts with flow-down terms)
+  - County behavioral health contract
+  - Federal grant (2 CFR 200)
+  systems:
+  - cloud EHR
+  - practice-management and billing vendor
+  - cloud email and office suite (original fixture named a brand here; see report)
+  - IT managed services contractor
+  - telehealth platform
+  - fax-to-email service for referrals
+  - AI note-summary feature switched on by a clinician inside an existing tool (shadow AI)
+  - transcription service
+  - document shredding company
+  - website host and marketing contractor
+  - payroll provider
+  - appointment-reminder texting service (VEN-12, October 2026)
+  triggers:
+  - '"Too many hats": no single trigger (strongest evidence so far)'
+  - An MCO annual delegation and security questionnaire
+  - A state health department licensing survey expected within the year
+  part2_touch: Receives SUD records from Larkfield under patient consent (single TPO consent, N05b). A lawful holder, not a Part 2 program; the redisclosure notice
+    and limits apply to what it receives.
+  roles:
+  - Director of Operations
+  - Executive Director
+  - Clinical Director
+  - HR Manager
+  - Peer Services Supervisor
+  - Site Managers
+  engagement:
+    order_signed: 2026-07
+    site_visits: 2026-07-14/17
+    srA_documents_received: 2026-07-07/09
+    summary_letter: '2026-07-31'
+    readout_and_work_plan_v1_0: '2026-08-04'
+    projects_from: 2026-08
+    q3_board_report: '2026-10-15'
+    october_monthly_report: '2026-11-04'
+    level: Build (two tracks)
+  state_layer_rules:
+  - rule: behavioral health agency licensing
+    surfaces_in: clinical records, client rights and grievance policies (R-13)
+  - rule: state health care information law
+    surfaces_in: stricter than HIPAA on disclosure and mental health records (R-13, PRJ-05)
+  - rule: state consumer health data law
+    surfaces_in: website intake form and tracking pixel (R-04, PRJ-04)
+  - rule: state breach notification law
+    surfaces_in: incident response plan AG notice and non-PHI clock (R-11, PRJ-06)
+  - rule: state peer specialist supervision rule
+    surfaces_in: peer supervision records (R-14, PRJ-11)
+  projects:
+  - id: PRJ-01
+    project: Access and accountability
+    risks: R-01, R-22, R-24
+    done_state: Every separated account removed; separation checklist adopted and run on two separations; individual logins at the Ostrell front desk; sanctions log
+      in use, with the two past applications recorded. Evidence filed.
+    owner: HR Manager
+    planned_months: 1
+    state: Done
+    started: '2026-08-03'
+    blocked_on: null
+    blocked_item_owner: null
+    blocked_since: null
+    closed: '2026-08-29'
+    evidence: /evidence/PRJ-01/
+  - id: PRJ-02
+    project: Vendor agreements current
+    risks: R-02, R-09
+    done_state: A signed BAA on file for every vendor holding PHI; the AI feature off until reviewed, and on the inventory.
+    owner: Director of Operations
+    planned_months: 2
+    state: Done
+    started: '2026-08-03'
+    blocked_on: null
+    blocked_item_owner: null
+    blocked_since: null
+    closed: '2026-09-26'
+    evidence: /evidence/PRJ-02/
+  - id: PRJ-03
+    project: Workstation and physical safeguards
+    risks: R-03, R-05, R-06, R-15 to R-19, R-25
+    done_state: Five-minute lock on exam and therapy room workstations at all four sites; each physical item fixed and confirmed on a follow-up site visit.
+    owner: Director of Operations
+    planned_months: 2
+    state: Done
+    started: '2026-09-01'
+    blocked_on: null
+    blocked_item_owner: null
+    blocked_since: null
+    closed: '2026-10-23'
+    evidence: /evidence/PRJ-03/
+  - id: PRJ-04
+    project: Website data flows
+    risks: R-04
+    done_state: Pixel removed or covered by an agreement; the form routed to a covered system; the privacy notice updated for consumer health data.
+    owner: Executive Director
+    planned_months: 1
+    state: Blocked
+    started: '2026-09-28'
+    blocked_on: Access to the website tag manager for the marketing contractor
+    blocked_item_owner: Executive Director
+    blocked_since: '2026-10-12'
+    closed: null
+    evidence: /evidence/PRJ-04/
+  - id: PRJ-05
+    project: 'Policy set rebuild, phase 1: privacy and records'
+    risks: R-13
+    done_state: Adopted by leadership and attested by staff; each policy mapped to the provisions it satisfies.
+    owner: Director of Operations
+    planned_months: 2
+    state: Active
+    started: '2026-10-13'
+    blocked_on: null
+    blocked_item_owner: null
+    blocked_since: null
+    closed: null
+    evidence: /evidence/PRJ-05/
+  - id: PRJ-06
+    project: Incident response plan and tabletop
+    risks: R-11
+    done_state: Plan revised to add the Attorney General notice and the state clock for non-PHI personal information; tabletop held with leadership and documented.
+    owner: Director of Operations
+    planned_months: 1
+    state: Active
+    started: '2026-10-26'
+    blocked_on: null
+    blocked_item_owner: null
+    blocked_since: null
+    closed: null
+    evidence: /evidence/PRJ-06/
+  - id: PRJ-07
+    project: Procedure for SUD records received (Part 2 recipient)
+    risks: R-10
+    done_state: Received records identified; the release procedure applies the limits that travel with them; staff who handle records trained.
+    owner: Director of Operations
+    planned_months: 1
+    state: Queued
+    started: null
+    blocked_on: null
+    blocked_item_owner: null
+    blocked_since: null
+    closed: null
+    evidence: /evidence/PRJ-07/
+  - id: PRJ-08
+    project: Device encryption, inventory and remote access
+    risks: R-07, R-08, R-23
+    done_state: Encryption confirmed on every laptop; multi-factor authentication enforced for EHR remote access; inventory reconciled.
+    owner: Director of Operations
+    planned_months: 1
+    state: Queued
+    started: null
+    blocked_on: null
+    blocked_item_owner: null
+    blocked_since: null
+    closed: null
+    evidence: /evidence/PRJ-08/
+  - id: PRJ-09
+    project: Backup restore test and contingency plan
+    risks: R-12
+    done_state: A documented restore test; contingency plan updated from it.
+    owner: Director of Operations
+    planned_months: 1
+    state: Queued
+    started: null
+    blocked_on: null
+    blocked_item_owner: null
+    blocked_since: null
+    closed: null
+    evidence: /evidence/PRJ-09/
+  - id: PRJ-10
+    project: 'Policy set rebuild, phase 2: security and AI use'
+    risks: R-20, R-26, R-27
+    done_state: Adopted and attested; includes the AI use rule, audit log review, telehealth workspace and texting.
+    owner: Director of Operations
+    planned_months: 2
+    state: Queued
+    started: null
+    blocked_on: null
+    blocked_item_owner: null
+    blocked_since: null
+    closed: null
+    evidence: /evidence/PRJ-10/
+  - id: PRJ-11
+    project: Peer supervision records
+    risks: R-14
+    done_state: 'One record per peer specialist: certification, trainee hours and supervisor sign-off, current.'
+    owner: Peer Services Supervisor
+    planned_months: 1
+    state: Queued
+    started: null
+    blocked_on: null
+    blocked_item_owner: null
+    blocked_since: null
+    closed: null
+    evidence: /evidence/PRJ-11/
+  calendar:
+  - item: Monthly report against the Work Plan
+    cadence: Monthly
+    next_due: '2026-11-06'
+    owner: its compliance consultant
+    record: Report, filed in /reports/
+  - item: Board report and meeting attendance
+    cadence: Quarterly
+    next_due: '2027-01-14'
+    owner: its compliance consultant
+    record: Board packet
+  - item: Risk register review
+    cadence: Quarterly
+    next_due: '2027-01-29'
+    owner: its compliance consultant with Director of Operations
+    record: This register, new version
+  - item: Policy review, full
+    cadence: Annual
+    next_due: '2027-07-30'
+    owner: Director of Operations
+    record: Policy log
+  - item: Policy review, targeted
+    cadence: On change
+    next_due: On change
+    owner: its compliance consultant
+    record: Policy log
+  - item: New vendor intake and agreement review
+    cadence: On arrival
+    next_due: On arrival
+    owner: Director of Operations
+    record: BAA tracker
+  - item: Workforce training, annual module
+    cadence: Annual
+    next_due: '2026-10-31'
+    owner: Director of Operations
+    record: Training records
+  - item: Phishing module (from R-21)
+    cadence: Once, then annual
+    next_due: '2026-12-31'
+    owner: Director of Operations
+    record: Training records
+  - item: Risk analysis refresh
+    cadence: Annual
+    next_due: '2027-07-30'
+    owner: its compliance consultant
+    record: New assessment set
+  document_requests_note: The document request list (O2) as it stood on the due date. Wording and cites come from the practice's document-request-list template and intake
+    guide (03-offers-and-sales-kit/playbooks-and-scripts); this block holds only Quillmere's answers. Activity rows are <Part C ID>-<n>, one per document in the guide's
+    request cell, in its order. 'cite' overrides the playbook's cite with Quillmere's own rule. 'build' rows don't exist yet and go to the build list; they are not requested. Documents arrived 2026-07-07 to 07-09 (engagement.srA_documents_received).
+  document_requests:
+    sent_on: '2026-07-01'
+    due_on: '2026-07-10'
+    as_of: '2026-07-10'
+    send_to: Director of Operations
+    delivery: Upload to the engagement folder its compliance consultant shares with Quillmere
+    activities: [C06, C07, C10, C14, C15, C22, C27, C28, C30, C31, C33]
+    rows:
+      A2: {status: received, received: '2026-07-07', note: 'The MCO''s annual delegation and security questionnaire'}
+      B1: {status: received, received: '2026-07-07'}
+      B3: {status: received, received: '2026-07-07', cite: 'WAC 246-341'}
+      B6: {status: not_applicable, note: 'No accreditation or SOC 2 report held'}
+      D1.1: {status: received, received: '2026-07-07'}
+      D1.2: {status: build}
+      D1.3: {status: build}
+      D1.4: {status: received, received: '2026-07-08'}
+      D2.1: {status: received, received: '2026-07-07'}
+      D2.2: {status: partial, received: '2026-07-08', note: 'Approval dates on some policies only'}
+      D2.3: {status: received, received: '2026-07-08', documents: 'N05, N07'}
+      D3.1: {status: build}
+      D3.2: {status: build}
+      D3.3: {status: build}
+      D4.1: {status: received, received: '2026-07-08'}
+      D4.2: {status: received, received: '2026-07-08'}
+      D4.3: {status: received, received: '2026-07-09', note: 'From the IT contractor'}
+      D5.1: {status: received, received: '2026-07-07', documents: 'N01'}
+      D5.2: {status: received, received: '2026-07-07', documents: 'N02'}
+      D5.3: {status: build}
+      D5.4: {status: not_applicable, note: 'Quillmere signs its vendors'' agreements'}
+      D6.1: {status: received, received: '2026-07-08', documents: 'N08'}
+      D6.2: {status: received, received: '2026-07-08'}
+      D6.3: {status: partial, received: '2026-07-08', note: 'Access request form; no separation checklist yet'}
+      D6.4: {status: received, received: '2026-07-08', documents: 'N09'}
+      D6.5: {status: received, received: '2026-07-09'}
+      D7.1: {status: received, received: '2026-07-09', note: 'From the IT contractor'}
+      D7.2: {status: partial, received: '2026-07-09', note: 'Office devices only; peer staff laptops to be checked on site'}
+      D7.3: {status: build}
+      D7.4: {status: received, received: '2026-07-07', documents: 'N02'}
+      D7.5: {status: received, received: '2026-07-09', note: 'From the IT contractor'}
+      D8.1: {status: received, received: '2026-07-08'}
+      D8.2: {status: received, received: '2026-07-08'}
+      D8.3: {status: received, received: '2026-07-08'}
+      D9.1: {status: received, received: '2026-07-09'}
+      D9.2: {status: build}
+      D10.1: {status: received, received: '2026-07-07', documents: 'N06'}
+      D10.2: {status: received, received: '2026-07-07'}
+      D10.3: {status: build}
+      D11.1: {status: received, received: '2026-07-07'}
+      D11.2: {status: received, received: '2026-07-07'}
+      D11.3: {status: received, received: '2026-07-08'}
+      D11.4: {status: received, received: '2026-07-07'}
+      D11.5: {status: received, received: '2026-07-08'}
+      D11.6: {status: received, received: '2026-07-07', documents: 'N03'}
+      D11.7: {status: received, received: '2026-07-08'}
+      D12.1: {status: received, received: '2026-07-08'}
+      D12.2: {status: build}
+      D12.3: {status: partial, received: '2026-07-09', note: 'Investigation procedure; no log yet'}
+      D13.1: {status: received, received: '2026-07-07', documents: 'N04'}
+      D14.1: {status: received, received: '2026-07-09'}
+      D14.2: {status: received, received: '2026-07-09', note: 'The MCO contracts and the county contract'}
+      C06-1: {status: received, received: '2026-07-08', documents: 'N05'}
+      C06-2: {status: received, received: '2026-07-09', documents: 'N05b', note: 'A de-identified sample cover sheet'}
+      C07-1: {status: received, received: '2026-07-08'}
+      C07-2: {status: received, received: '2026-07-07'}
+      C10-1: {status: received, received: '2026-07-08', cite: 'RCW 70.02; RCW 19.373'}
+      C10-2: {status: unknown, note: 'Director of Operations to confirm whether the website has its own privacy notice', cite: 'RCW 19.373'}
+      C14-1: {status: received, received: '2026-07-09'}
+      C14-2: {status: received, received: '2026-07-08'}
+      C14-3: {status: received, received: '2026-07-07'}
+      C15-1: {status: received, received: '2026-07-07', cite: 'WAC 246-341'}
+      C15-2: {status: received, received: '2026-07-09', cite: 'WAC 246-341'}
+      C15-3: {status: received, received: '2026-07-07', cite: 'WAC 246-341'}
+      C15-4: {status: received, received: '2026-07-08', cite: 'WAC 246-341'}
+      C15-5: {status: received, received: '2026-07-08', cite: 'WAC 246-341'}
+      C22-1: {status: received, received: '2026-07-09'}
+      C22-2: {status: received, received: '2026-07-09', documents: 'N10', note: 'From the marketing contractor'}
+      C22-3: {status: not_applicable, note: 'No tracker on a page behind a login'}
+      C27-1: {status: build}
+      C27-2: {status: build}
+      C27-3: {status: received, received: '2026-07-09', note: 'From the IT contractor'}
+      C28-1: {status: received, received: '2026-07-08'}
+      C28-2: {status: received, received: '2026-07-08'}
+      C30-1: {status: received, received: '2026-07-09'}
+      C30-2: {status: received, received: '2026-07-09'}
+      C31-1: {status: received, received: '2026-07-09'}
+      C31-2: {status: received, received: '2026-07-08'}
+      C31-3: {status: received, received: '2026-07-07', note: 'Last year''s MCO delegation audit'}
+      C33-1: {status: received, received: '2026-07-07', note: 'No incidents logged in the period'}
+      C33-2: {status: not_applicable, note: 'No incidents logged'}
+      C33-3: {status: not_applicable, note: 'No incidents logged'}
+      C33-4: {status: not_applicable, note: 'No incidents logged'}
+  vendors_note: The BAA tracker (Schedule 2 Part A), as of 2026-10-31. VEN-01 to VEN-11 follow the N01 inventory rows 1-11 (the landscaping contractor, row 12, touches no information and is not tracked); VEN-12 came in by vendor intake in October. Rows 1-5 are the control cases (clean). VEN-06 to VEN-09 are R-02's four, all signed by 2026-09-26 (PRJ-02 closed). Next review for every row with an agreement is the annual refresh, 2027-07-30.
+  vendors:
+  - id: VEN-01
+    vendor: 'Cloud EHR vendor'
+    service: 'Electronic health record'
+    phi: 'Yes'
+    agreement: 'BAA'
+    agreement_date: '2023-02-14'
+    reviewed_on: '2026-07-31'
+    review_result: 'All 164.504(e)(2) elements present'
+    status: 'Current'
+    owner: Director of Operations
+    next_review: '2027-07-30'
+    register_row: null
+    evidence: '/evidence/VEN-01/'
+  - id: VEN-02
+    vendor: 'Practice-management and billing vendor'
+    service: 'Scheduling, claims, statements'
+    phi: 'Yes'
+    agreement: 'BAA'
+    agreement_date: '2023-02-14'
+    reviewed_on: '2026-07-31'
+    review_result: 'All 164.504(e)(2) elements present'
+    status: 'Current'
+    owner: Director of Operations
+    next_review: '2027-07-30'
+    register_row: null
+    evidence: '/evidence/VEN-02/'
+  - id: VEN-03
+    vendor: 'IT contractor (managed services)'
+    service: 'Help desk, network, backups, endpoint management'
+    phi: 'Yes'
+    agreement: 'BAA'
+    agreement_date: '2024-05-01'
+    reviewed_on: '2026-07-31'
+    review_result: 'All elements present, including (ii)(H); 10-business-day breach notice; BAA controls over the MSA'
+    status: 'Current'
+    owner: Director of Operations
+    next_review: '2027-07-30'
+    register_row: null
+    evidence: '/evidence/VEN-03/'
+  - id: VEN-04
+    vendor: 'Email and office suite provider'
+    service: 'Email, file storage, calendars'
+    phi: 'Yes'
+    agreement: 'BAA (provider''s online terms)'
+    agreement_date: '2023-06-30'
+    reviewed_on: '2026-07-31'
+    review_result: 'All 164.504(e)(2) elements present'
+    status: 'Current'
+    owner: Director of Operations
+    next_review: '2027-07-30'
+    register_row: null
+    evidence: '/evidence/VEN-04/'
+  - id: VEN-05
+    vendor: 'Telehealth platform'
+    service: 'Video sessions'
+    phi: 'Yes'
+    agreement: 'BAA'
+    agreement_date: '2024-01-22'
+    reviewed_on: '2026-07-31'
+    review_result: 'All 164.504(e)(2) elements present'
+    status: 'Current'
+    owner: Director of Operations
+    next_review: '2027-07-30'
+    register_row: null
+    evidence: '/evidence/VEN-05/'
+  - id: VEN-06
+    vendor: 'Fax-to-email service'
+    service: 'Inbound referral faxes to a shared mailbox'
+    phi: 'Yes'
+    agreement: 'BAA'
+    agreement_date: '2026-09-10'
+    reviewed_on: '2026-09-08'
+    review_result: 'Reviewed before signing; all elements present'
+    status: 'Current'
+    owner: Director of Operations
+    next_review: '2027-07-30'
+    register_row: 'R-02'
+    evidence: '/evidence/VEN-06/'
+  - id: VEN-07
+    vendor: 'Document shredding company'
+    service: 'Monthly on-site shredding, all four sites'
+    phi: 'Yes'
+    agreement: 'BAA'
+    agreement_date: '2026-09-17'
+    reviewed_on: '2026-09-15'
+    review_result: 'Reviewed before signing; a ''HIPAA certified'' certificate is not a BAA'
+    status: 'Current'
+    owner: Director of Operations
+    next_review: '2027-07-30'
+    register_row: 'R-02'
+    evidence: '/evidence/VEN-07/'
+  - id: VEN-08
+    vendor: 'Transcription service'
+    service: 'Dictated psychiatric evaluations'
+    phi: 'Yes'
+    agreement: 'BAA'
+    agreement_date: '2026-09-24'
+    reviewed_on: '2026-09-22'
+    review_result: 'Reviewed before signing; all elements present'
+    status: 'Current'
+    owner: Director of Operations
+    next_review: '2027-07-30'
+    register_row: 'R-02'
+    evidence: '/evidence/VEN-08/'
+  - id: VEN-09
+    vendor: 'AI summary add-on (inside the email and office suite)'
+    service: 'Summarized documents and meeting notes'
+    phi: 'Yes'
+    agreement: 'BAA'
+    agreement_date: '2026-09-26'
+    reviewed_on: '2026-09-24'
+    review_result: 'Reviewed before signing (the fourth of R-02''s four); the feature stays off until its use is reviewed (R-09, INC-01, turned off 2026-08-12)'
+    status: 'Not in use'
+    owner: Director of Operations
+    next_review: '2027-07-30'
+    register_row: 'R-02, R-09'
+    evidence: '/evidence/VEN-09/'
+  - id: VEN-10
+    vendor: 'Payroll provider'
+    service: 'Payroll, benefits'
+    phi: 'No'
+    agreement: 'None needed'
+    agreement_date: null
+    reviewed_on: null
+    review_result: 'No PHI'
+    status: 'Current'
+    owner: Director of Operations
+    next_review: null
+    register_row: null
+    evidence: ''
+  - id: VEN-11
+    vendor: 'Website host and marketing contractor'
+    service: 'Website, contact form, ads'
+    phi: 'Under review'
+    agreement: 'None'
+    agreement_date: null
+    reviewed_on: null
+    review_result: 'The form is being routed to a covered system so the host holds no PHI (PRJ-04)'
+    status: 'Open'
+    owner: Director of Operations
+    next_review: null
+    register_row: 'R-04'
+    evidence: '/evidence/VEN-11/'
+  - id: VEN-12
+    vendor: 'Appointment-reminder texting service'
+    service: 'Appointment reminders by text'
+    phi: 'Yes'
+    agreement: 'BAA'
+    agreement_date: '2026-10-19'
+    reviewed_on: '2026-10-14'
+    review_result: 'Reviewed against 164.504(e) and RCW 70.02 before signing; templates name the visit type (R-28)'
+    status: 'Current'
+    owner: Director of Operations
+    next_review: '2027-07-30'
+    register_row: 'R-28'
+    evidence: '/evidence/VEN-12/'
+  letterhead_note: 'Contact details for letters on Quillmere''s own letterhead (I2 individual notice, I3 inquiry response). Fictional by construction: 555-01xx numbers are reserved for fiction, .example is a reserved domain, and ZIP 98000 is unassigned.'
+  letterhead:
+    name: Quillmere Community Health
+    address: [410 Mill Street, 'Cobbet Falls, WA 98000']
+    phone: (360) 555-0142
+    toll_free: 1-800-555-0147
+    email: privacy@quillmere.example
+    website: quillmere.example
+    privacy_official: Director of Operations
+  incidents_note: Incident facts for the incident templates (I1 breach risk assessment, I2 notices, I3 inquiry response, I4 closeout). Field names follow the reference platform's EngagementIncident (code, opened_on = the date of discovery, closed_on, paused_queue) and the monthly report's queue_paused_business_days (opened_on to closed_on inclusive, weekdays, federal holidays excluded). INC-01 matches R-09's rationale and facts.incident_q3; INC-02 matches the October monthly report. INC-03 is dated after the November storyline in engagement/imports.yaml (which ends 2026-11-30) and touches no register_rows, projects or calendar row; its new register row R-30 belongs to the December register. Every regulatory cite follows states/WA.yaml (verified false) and 45 CFR 164.402-164.414.
+  incidents:
+  - code: INC-01
+    title: AI note-summary add-on sent session text to an uncovered subprocessor
+    opened_on: '2026-08-12'
+    closed_on: '2026-08-21'
+    paused_queue: true
+    queue_paused_business_days: 8
+    paused_projects: [PRJ-01, PRJ-02]
+    occurred: 'About six weeks of use, from early July to August 12, 2026'
+    discovered_on: '2026-08-12'
+    discovered_how: PRJ-02's review of the add-on's terms found that the text it summarized went to a model subprocessor that no agreement covered. The feature was turned off the same day.
+    reported_by: Director of Operations
+    register_rows: [R-09, R-02]
+    vendor: VEN-09
+    individuals: 23
+    residents: {WA: 23}
+    phi_types: ['patient names and dates of service as written in session notes', 'the clinical content of counseling session notes']
+    secured: false
+    secured_basis: Plain text sent for summarizing; not rendered unusable under HHS guidance
+    part2: 'Not involved: the clinician''s sessions were counseling sessions at Quillmere, not records received from the referral partner.'
+    permitted: 'No. A disclosure to a subprocessor with no business associate agreement is not permitted under subpart E (164.502(e)).'
+    exceptions:
+      unintentional_workforce: 'Does not apply: the disclosure left Quillmere''s workforce and went to an outside processor.'
+      inadvertent_internal: 'Does not apply: the recipient is not a person authorized at Quillmere or in an organized health care arrangement with it.'
+      unable_to_retain: 'Does not apply: the processor retained the text for up to 30 days under its terms.'
+    factors:
+      nature_extent:
+        finding: Session notes for 23 patients of one clinician, with names and clinical content. Highly sensitive and fully identifiable.
+        evidence: ['The add-on''s activity log, July to August 12, exported by the IT contractor', 'The clinician''s account of what was summarized']
+        weighs: toward compromise
+      recipient:
+        finding: The add-on vendor's model subprocessor, an enterprise processor bound by the vendor's terms to confidentiality, to use the text only to return the summary, and to no training on customer content.
+        evidence: ['The vendor''s service terms and subprocessor list as of August 12', 'The vendor''s written confirmation of those terms for this account']
+        weighs: against compromise
+      acquired_viewed:
+        finding: The text was processed by the subprocessor's systems to produce summaries. No sign that any person viewed it or that it went further.
+        evidence: ['The vendor''s written statement of August 19 on access and retention']
+        weighs: against compromise
+      mitigation:
+        finding: The feature was turned off on August 12, and the vendor confirmed in writing on August 19 that the subprocessor had deleted the retained text, with no sign of further access. A BAA followed on September 26 (VEN-09).
+        evidence: ['Deletion confirmation, August 19', 'Configuration export showing the feature off, August 12']
+        weighs: against compromise
+    determination: low_probability
+    determination_text: Low probability of compromise, with the subprocessor's deletion confirmed in writing and no sign of further access. Notification not required.
+    assessed_on: '2026-08-21'
+    decided_by: Director of Operations, as Quillmere's privacy official
+    state: [{law: Washington breach notification law, cite: 'RCW 19.255.010, .030', result: 'No notice owed: no breach under HIPAA, and 23 Washington residents is below the Attorney General threshold in any case.'}]
+    notifications: []
+  - code: INC-02
+    title: Referral fax sent to the wrong partner clinic number
+    opened_on: '2026-10-09'
+    closed_on: '2026-10-09'
+    paused_queue: true
+    queue_paused_business_days: 1
+    individuals: 1
+    determination: low_probability
+    determination_text: The receiving clinic, itself a covered entity, confirmed destruction the same day. Notification not required.
+    decided_by: Director of Operations, as Quillmere's privacy official
+    notifications: []
+  - code: INC-03
+    title: Peer specialist's laptop stolen from a car
+    opened_on: '2026-12-07'
+    closed_on: '2026-12-22'
+    paused_queue: true
+    queue_paused_business_days: 12
+    paused_projects: [PRJ-05, PRJ-08]
+    occurred: 'December 7, 2026, about 6:40 p.m., outside a client''s home in Marrow Creek'
+    discovered_on: '2026-12-07'
+    discovered_how: The peer specialist found the car broken into and reported the theft to the Peer Services Supervisor that evening; the supervisor reported it to the Director of Operations at 8:10 a.m. on December 8, and Quillmere reported it to its compliance consultant at 8:40 a.m.
+    reported_by: Peer Services Supervisor
+    breach_type: Theft
+    location: Laptop
+    safeguards_before: ['Privacy and security policies, with annual workforce training', 'A sign-in password on the laptop', 'Enrollment in device management, which allows a remote wipe']
+    register_rows: [R-07, R-08, R-30]
+    individuals: 38
+    residents: {WA: 38}
+    phi_types: ['names', 'addresses and phone numbers', 'appointment dates', 'peer support session notes for 11 of the 38 (drafts not yet entered in the EHR)']
+    not_involved: ['Social Security numbers', 'insurance or Medicaid ID numbers', 'financial information', 'diagnoses beyond what the session notes describe']
+    secured: false
+    secured_basis: 'Disk encryption was not enabled on this laptop. It was one of the four peer laptops whose encryption the IT contractor could not confirm in July (R-07); PRJ-08 had set their on-site check for December 10. A Windows password protects the sign-in but not the disk.'
+    part2: 'Checked and not involved: records received from the referral partner stay in the EHR, and the laptop''s synced folder held none (sync history reviewed by the IT contractor on December 8).'
+    police_report: 'Filed with the Marrow Creek police on December 8'
+    law_enforcement_delay: false
+    permitted: 'No. Loss of control of unsecured PHI to an unknown person is not a use or disclosure permitted under subpart E.'
+    exceptions:
+      unintentional_workforce: 'Does not apply: the person who took the laptop is not a member of the workforce.'
+      inadvertent_internal: 'Does not apply: there was no disclosure between authorized persons.'
+      unable_to_retain: 'Does not apply: the laptop and its disk are in the thief''s hands, and the data can be read by removing the disk.'
+    factors:
+      nature_extent:
+        finding: Names, addresses, phone numbers and appointment dates for 38 people receiving peer support, and session notes for 11 of them. Fully identifiable, and the notes are sensitive behavioral health information.
+        evidence: ['The IT contractor''s listing of the synced work folder, December 8', 'The peer specialist''s caseload as of December 7']
+        weighs: toward compromise
+      recipient:
+        finding: An unknown person who broke into a car. Nothing suggests the data was the target, but nothing binds the person to protect it.
+        evidence: ['Police report, December 8']
+        weighs: toward compromise
+      acquired_viewed:
+        finding: Unknown. The laptop has not connected to the network since 6:40 p.m. on December 7, so the remote wipe has not run. Whether anyone opened the files cannot be determined.
+        evidence: ['Device management console record, December 8 to 10']
+        weighs: toward compromise
+      mitigation:
+        finding: The peer specialist's EHR and email passwords were reset and sessions revoked on December 8, and the wipe command is queued. The disk itself remains readable if removed, so the risk to the files is not mitigated.
+        evidence: ['Password reset and session revocation log, December 8', 'Wipe command record, December 8']
+        weighs: toward compromise
+    determination: breach_presumed
+    determination_text: A low probability of compromise cannot be shown. The presumption of a breach stands, and notification is required.
+    assessed_on: '2026-12-10'
+    decided_by: Director of Operations, as Quillmere's privacy official
+    state:
+    - law: Washington breach notification law
+      cite: 'RCW 19.255.010(7), (8); RCW 19.255.030(1)'
+      result: 'Quillmere complies for this PHI by following HIPAA''s notice rules (19.255.030(1)). Individual notice goes out within 30 days of discovery in any case. No Attorney General notice: 38 Washington residents is below the threshold of more than 500.'
+    notifications:
+    - audience: individuals
+      required: true
+      rule: 45 CFR 164.404
+      deadline: '2027-02-05'
+      sent_on: '2026-12-18'
+      method: First-class mail to the last known address
+      count: 38
+      status: sent
+    - audience: substitute
+      required: false
+      rule: 45 CFR 164.404(d)(2)
+      note: No letters returned undeliverable by closeout. If any come back, fewer than 10 means a phone call or other written notice (164.404(d)(2)(i)); the Director of Operations owns the returned-mail log.
+      status: standing
+    - audience: hhs
+      required: true
+      rule: 45 CFR 164.408(c)
+      deadline: '2027-03-01'
+      method: The HHS breach portal, as a breach affecting fewer than 500 people, in the annual submission for 2026
+      status: logged
+    - audience: media
+      required: false
+      rule: 45 CFR 164.406
+      note: Required only for more than 500 residents of a state; 38 here.
+      status: not_required
+    - audience: state_ag
+      required: false
+      rule: RCW 19.255.010(7)
+      note: Required only for more than 500 Washington residents; 38 here.
+      status: not_required
+    - audience: contract
+      required: true
+      rule: Medicaid managed care contracts (security incident notice clauses)
+      deadline: '2026-12-15'
+      sent_on: '2026-12-11'
+      method: Each plan's contract notice address, by secure email
+      count: 2
+      note: 31 of the 38 are members of the larger managed care plan, 7 of the second plan.
+      status: sent
+    timeline:
+    - {date: '2026-12-07', what: 'Laptop stolen from the peer specialist''s car, about 6:40 p.m.; reported to the Peer Services Supervisor that evening, which is the date of discovery (164.404(a)(2)); INC-03 opened'}
+    - {date: '2026-12-08', what: 'Reported to the Director of Operations and to its compliance consultant; passwords reset, sessions revoked, wipe queued; police report filed; synced folder listed'}
+    - {date: '2026-12-10', what: 'Breach risk assessment completed: breach presumed, notification required'}
+    - {date: '2026-12-11', what: 'Both managed care plans notified under their contracts; the six remaining peer laptops encrypted and verified by the IT contractor, so encryption is confirmed on every laptop in use'}
+    - {date: '2026-12-18', what: 'Notices mailed to the 38 individuals; entry added to the 2026 breach log for the HHS annual submission'}
+    - {date: '2026-12-22', what: 'Corrective actions in place or queued; INC-03 closed and the queue resumed'}
+    corrective_actions:
+    - {id: CA-1, action: 'Encrypt and verify every laptop that holds or syncs PHI', register_row: R-07, owner: IT contractor, due: '2026-12-11', status: done, done_on: '2026-12-11', evidence: 'Device management export, December 11: encryption on for every laptop in use, including the six remaining peer laptops'}
+    - {id: CA-2, action: 'Stop local copies of caseload files on peer laptops; caseload kept in the EHR and cloud storage only', register_row: R-30, owner: Peer Services Supervisor, due: '2027-01-15', status: queued, evidence: null}
+    - {id: CA-3, action: 'Require multi-factor sign-in for EHR access from outside the office', register_row: R-08, owner: Director of Operations, due: '2027-01-29', status: active, evidence: null}
+    - {id: CA-4, action: 'Brief all community-based staff on carrying devices in vehicles, and add it to annual training', register_row: R-30, owner: Director of Operations, due: '2026-12-17', status: done, done_on: '2026-12-17', evidence: 'Attendance record for the December 17 briefing'}
+    new_register_rows:
+    - {id: R-30, risk: 'Peer staff laptops keep local copies of caseload files', source: '45 CFR 164.308(a)(1)(ii)(B); 164.310(d)(1)', opened_on: '2026-12-10', origin: Incident INC-03, likelihood: 2, impact: 3, owner: Peer Services Supervisor, treatment: Mitigate}
+    individual_notice:
+      mailed_on: '2026-12-18'
+      what_happened: 'On the evening of December 7, 2026, a laptop used by one of our peer support staff was stolen from a car in Marrow Creek. The staff member reported it that evening, and we reported it to the police the next morning. The laptop was protected by a password, but its storage was not encrypted, so we cannot rule out that someone could read the files on it. We have no sign that anyone has opened them.'
+      information: 'The files on the laptop included your name, address, phone number and upcoming appointment dates. For some people, they also included notes from peer support sessions. They did not include Social Security numbers, insurance or Medicaid ID numbers, or any bank or payment information.'
+      steps_for_you:
+      - 'Be careful with calls, mail or visits from anyone who says they are from Quillmere and asks you for personal details. We will not ask you to confirm your information by phone. If you are unsure, hang up and call us at the number below.'
+      - 'If someone contacts you about your care or your appointments in a way that worries you, tell us. If you feel unsafe, call 911.'
+      - 'You can ask us for a copy of your record, or for a list of disclosures of your information, at any time.'
+      what_we_are_doing:
+      - 'The next morning we changed the staff member''s passwords, signed the laptop out of every system, and sent a command that erases it if it connects to the internet.'
+      - 'By December 11 every laptop our staff use was encrypted and checked.'
+      - 'Caseload files are no longer kept on laptops. They stay in our records system.'
+      - 'Staff who work in the community have been briefed on keeping devices safe when they travel.'
+    after_action:
+    - 'PRJ-08 was closing a known gap (R-07) and started with office devices and the inventory. The four peer laptops whose encryption was unconfirmed carried the most exposure and should have gone first. Laptops used off site now go first in any device rollout.'
+    - 'Reporting worked: theft to supervisor the same evening, to the privacy official and to its compliance consultant within the first business hour.'
+    - 'The incident response plan revised in November (PRJ-06) was used as written, including the managed care contract notices it added.'
+  mco_audit_2026:
+    requester: The larger Medicaid managed care plan
+    requester_kind: payer
+    title: Annual delegation audit, 2027, with follow-up on INC-03
+    received_on: '2027-01-11'
+    due_on: '2027-02-05'
+    reference: Delegation audit 2027, section 7 (security incidents reported in 2026)
+    drafted_on: '2027-01-22'
+    signer: Director of Operations
+    questions:
+    - {id: '7.1', question: 'Describe the incident and its root cause.', answer: 'A peer specialist''s laptop was stolen from a car on December 7, 2026. Its disk was not encrypted. It was one of four laptops whose encryption could not be confirmed in the July 2026 risk analysis. The project closing that gap had started with office devices, and this laptop''s check was set for December 10. Root cause: the devices with the most exposure were not first in the rollout order.', incident: INC-03}
+    - {id: '7.2', question: 'How many of our members were affected, and how and when were they notified?', answer: '31 of your members, among 38 people in all. Each received a letter by first-class mail on December 18, 2026, eleven days after discovery. You were notified under the contract on December 11.', incident: INC-03}
+    - {id: '7.3', question: 'State the encryption status of every device that stores or accesses member information.', answer: 'Encryption was confirmed on every laptop in use on December 11, 2026, including the six remaining peer laptops (device management export attached). Office desktops are being confirmed in a reconciliation of the device inventory, which also covers twelve older devices kept mostly as spares, due January 29, 2027.', incident: INC-03}
+    - {id: '7.4', question: 'List the corrective actions, owners and completion dates.', answer: 'See the corrective action plan attached.', incident: INC-03}
+    - {id: '7.5', question: 'Was any subcontractor or vendor involved?', answer: 'No. The device was Quillmere''s, and no vendor system was involved.', incident: INC-03}
+    attachments: ['Device management export of December 11, 2026', 'Corrective action plan', 'Template of the individual notice letter (no member information)']
+    addressee: [Delegation Oversight Manager, Medicaid managed care plan]
+    scope_note: 'Not an Incident under Agreement section 1: a payer''s audit is neither a breach to assess nor a regulator inquiry. The response is Work Plan work, drawing on INC-03''s records.'
+    counsel_note:
+    - '7.1 puts a root cause in writing to a contracting party. Confirm the wording before it goes.'
+    - '7.2 restates member counts and notice dates. Confirm the contract''s notice clause was met (notice went December 11, inside its December 15 deadline).'
+    - '7.3 says the inventory reconciliation is open. Confirm Quillmere is comfortable stating a date.'
+    - 'Attachments carry no member information: the letter is the template, and the device export lists device IDs only.'
+    cap_as_of: '2027-01-22'
+    cap_updates:
+    - {id: CA-2, status: done, done_on: '2027-01-14', evidence: 'Sync settings export, January 14: local caseload folders removed from the six peer laptops'}
+  register_note: register_rows are ported from build_register.py (RISKS); score and severity are computed here (they are formulas in the workbook). Projects and calendar
+    are under profile.
+toggles:
+  peer_services: true
+  part2_recipient: true
+  web_intake_form: true
+facts:
+  findings_total:
+    value: 27
+    pattern: (?:found 27 conditions|Twenty-seven findings)
+  findings_by_severity:
+    high:
+      value: 4
+      pattern: 4 high
+    moderate:
+      value: 11
+      pattern: 11 moderate
+    low:
+      value: 12
+      pattern: 12 low
+  findings_from_on_site_observation:
+    value: 9
+    pattern: Nine came from on-site observation
+  sites_visited:
+    value: 4
+    pattern: all four sites
+  site_visit_dates:
+    value: July 14 to 17, 2026
+    pattern: July 14 to 17, 2026
+  workforce_interviews:
+    value: 14
+    pattern: fourteen members of the workforce
+  register_rows_total:
+    value: 28
+    pattern: Closed to date</td><td>14 of 28
+  register_rows_closed_oct31:
+    value: 14
+    pattern: Closed to date</td><td>14 of 28
+  register_rows_open_oct31:
+    value: 14
+    pattern: 'Open now</td><td class="k">14:'
+  register_version:
+    value: '1.4'
+    pattern: Register v1\.4
+  r28_opened_october:
+    value: R-28 (moderate), from vendor intake
+    pattern: 1 \(R-28, moderate\)
+  findings_closed_by_projects:
+    value: 26
+    pattern: <div class="n">26</div><div class="d">of 27 findings
+  projects_total:
+    value: 11
+    pattern: <div class="n">11</div><div class="d">items in the Work Plan
+  projects_done_oct31:
+    value: 3
+    pattern: remaining in the Work Plan \(2 done before October\)
+  projects_active_oct31:
+    value: 2
+    pattern: <div class="n">2</div><div class="d">active</div>
+  projects_blocked_oct31:
+    value: 1
+    pattern: <div class="n">1</div><div class="d">blocked</div>
+  projects_queued_oct31:
+    value: 5
+    pattern: <div class="n">5</div><div class="d">remaining in the Work Plan
+  findings_closed_q3:
+    value: 5
+    pattern: <div class="n">5</div><div class="d">closed by September 30
+  incident_q3:
+    value: INC-01 (R-09), assessed 2026-08-21, not notifiable
+    pattern: assessed under 45 CFR 164\.402 on August 21
+  staff:
+    value: 85
+    pattern: 79 of 85
+  training_2025_completion:
+    value: 66 of 85 (78%)
+    pattern: completion was 78%
+  training_2026_oct:
+    value: 79 of 85 (93%)
+    pattern: 79 of 85 complete \(93%\)
+  prj03_workstations:
+    value: 31
+    pattern: 31 of 31
+  summary_letter_date:
+    value: '2026-07-31'
+    pattern: July 31, 2026
+  readout_date:
+    value: '2026-08-04'
+    pattern: August 4, 2026
+  board_report_delivered:
+    value: '2026-10-15'
+    pattern: Delivered October 15
+  monthly_report_date:
+    value: '2026-11-04'
+    pattern: November 4, 2026
+  planned_finish:
+    value: March 2027
+    pattern: March 2027
+register_rows:
+- id: R-01
+  risk: Accounts of staff who have left stay active in the EHR and email
+  finding: F-01
+  source: 45 CFR 164.308(a)(3)(ii)(C)
+  layer: Federal
+  origin: Technical review
+  where: All sites
+  likelihood: 3
+  impact: 3
+  rationale: 3 of 9 staff who left in the last six months still had active accounts. No checklist connects an HR separation to account removal, so the condition repeats
+    with each departure.
+  owner: HR Manager
+  treatment: Mitigate
+  project: PRJ-01
+  target: '2026-08-31'
+  status: Closed
+  status_changed: '2026-08-29'
+  evidence: /evidence/R-01/
+  score: 9
+  severity: high
+- id: R-02
+  risk: Four vendors that hold PHI have no business associate agreement
+  finding: F-02
+  source: 45 CFR 164.308(b)(1); 164.502(e)
+  layer: Federal
+  origin: Document review
+  where: Organization
+  likelihood: 2
+  impact: 3
+  rationale: Fax-to-email, shredding, a transcription service and an AI feature vendor receive PHI with no agreement. Likelihood of misuse is moderate; regulatory
+    and contractual impact is high.
+  owner: Director of Operations
+  treatment: Mitigate
+  project: PRJ-02
+  target: '2026-09-30'
+  status: Closed
+  status_changed: '2026-09-26'
+  evidence: /evidence/R-02/
+  score: 6
+  severity: high
+- id: R-03
+  risk: Exam and therapy room screens stay unlocked between sessions
+  finding: F-03
+  source: 45 CFR 164.310(b); 164.312(a)(2)(iii)
+  layer: Federal
+  origin: On-site observation
+  where: Cobbet Falls, Larch Hollow, Marrow Creek
+  likelihood: 3
+  impact: 2
+  rationale: Observed at 3 of 4 sites on different days. The 30-minute timeout never engages in a typical gap between sessions. Exposure is to individual records,
+    by patients and visitors.
+  owner: Director of Operations
+  treatment: Mitigate
+  project: PRJ-03
+  target: '2026-10-31'
+  status: Closed
+  status_changed: '2026-10-23'
+  evidence: /evidence/R-03/
+  score: 6
+  severity: high
+- id: R-04
+  risk: Website contact form and ad pixel send health information to an advertising platform
+  finding: F-04
+  source: RCW 19.373
+  layer: State
+  origin: Technical review
+  where: Website
+  likelihood: 3
+  impact: 2
+  rationale: The form asks for reason for visit and the pixel fires on submission, every time. Washington's consumer health data law applies even where HIPAA does
+    not.
+  owner: Executive Director
+  treatment: Mitigate
+  project: PRJ-04
+  target: '2026-11-30'
+  status: Open
+  status_changed: '2026-10-12'
+  evidence: /evidence/R-04/
+  score: 6
+  severity: high
+- id: R-05
+  risk: Records room door at Larch Hollow does not latch
+  finding: F-05
+  source: 45 CFR 164.310(a)(2)(ii)
+  layer: Federal
+  origin: On-site observation
+  where: Larch Hollow
+  likelihood: 2
+  impact: 2
+  rationale: The latch failed on three of three tries. The room holds paper charts awaiting scanning.
+  owner: Site Manager, Larch Hollow
+  treatment: Mitigate
+  project: PRJ-03
+  target: '2026-10-31'
+  status: Closed
+  status_changed: '2026-10-23'
+  evidence: /evidence/R-05/
+  score: 4
+  severity: moderate
+- id: R-06
+  risk: Reception screens are visible from the waiting area
+  finding: F-06
+  source: 45 CFR 164.310(b), (c)
+  layer: Federal
+  origin: On-site observation
+  where: Cobbet Falls, Ostrell
+  likelihood: 3
+  impact: 1
+  rationale: Schedules with names and visit types were readable from waiting-room seats at two sites. Limited detail per view.
+  owner: Site Managers
+  treatment: Mitigate
+  project: PRJ-03
+  target: '2026-10-31'
+  status: Closed
+  status_changed: '2026-10-23'
+  evidence: /evidence/R-06/
+  score: 3
+  severity: moderate
+- id: R-07
+  risk: Encryption is not verified on laptops used by community-based peer staff
+  finding: F-07
+  source: 45 CFR 164.312(a)(2)(iv)
+  layer: Federal
+  origin: Technical review
+  where: Field staff
+  likelihood: 2
+  impact: 2
+  rationale: Seven laptops travel daily; the IT contractor could not confirm disk encryption on four. Loss is plausible; exposure is limited to what is cached locally.
+  owner: Director of Operations
+  treatment: Mitigate
+  project: PRJ-08
+  target: '2027-01-29'
+  status: Open
+  status_changed: '2026-07-31'
+  evidence: /evidence/R-07/
+  score: 4
+  severity: moderate
+- id: R-08
+  risk: EHR remote access does not require multi-factor authentication
+  finding: F-08
+  source: 45 CFR 164.312(d)
+  layer: Federal
+  origin: Technical review
+  where: Organization
+  likelihood: 2
+  impact: 2
+  rationale: The EHR offers multi-factor authentication but it is not enforced. Remote access already requires the organization's VPN, which lowers likelihood.
+  owner: Director of Operations
+  treatment: Mitigate
+  project: PRJ-08
+  target: '2027-01-29'
+  status: Open
+  status_changed: '2026-07-31'
+  evidence: /evidence/R-08/
+  score: 4
+  severity: moderate
+- id: R-09
+  risk: An AI note-summary feature was switched on inside an existing tool without review
+  finding: F-09
+  source: 45 CFR 164.308(a)(1)(ii)(A); 164.308(b)
+  layer: Federal
+  origin: Interview
+  where: Organization
+  likelihood: 2
+  impact: 2
+  rationale: 'The feature was enabled inside an existing tool, and session text went to a subprocessor not covered by any agreement. Limited use over six weeks. Breach
+    risk assessment under 45 CFR 164.402 completed 2026-08-21 (INC-01): low probability of compromise, with the subprocessor''s deletion confirmed in writing and
+    no sign of further access; notification not required.'
+  owner: Clinical Director
+  treatment: Mitigate
+  project: PRJ-02
+  target: '2026-09-30'
+  status: Closed
+  status_changed: '2026-09-26'
+  evidence: /evidence/R-09/
+  score: 4
+  severity: moderate
+- id: R-10
+  risk: SUD records received from a referral partner are not identified in the record, so the limits that travel with them cannot be applied
+  finding: F-10
+  source: 42 CFR 2.12(d); 2.33(b); Part 2 Subpart E
+  layer: Part 2
+  origin: Document review
+  where: Organization
+  likelihood: 2
+  impact: 2
+  rationale: Records arrive under patient consent and are filed with general records. Some limits travel with them, including on use in legal proceedings, and the
+    release procedure has no step to apply them. (the maintainer to verify against the 2024 rule.)
+  owner: Director of Operations
+  treatment: Mitigate
+  project: PRJ-07
+  target: '2026-12-31'
+  status: Open
+  status_changed: '2026-07-31'
+  evidence: /evidence/R-10/
+  score: 4
+  severity: moderate
+- id: R-11
+  risk: The incident response plan is awaiting its first tabletop, and it has no Attorney General notice or state clock for non-PHI personal information
+  finding: F-11
+  source: 45 CFR 164.308(a)(6); RCW 19.255.010
+  layer: Federal + State
+  origin: Document review
+  where: Organization
+  likelihood: 2
+  impact: 2
+  rationale: The plan exists but has never been walked through. For PHI it follows the federal rule, which Washington accepts, but it has no step to notify the Attorney
+    General when more than 500 Washington residents are affected, and no 30-day clock for personal information that is not PHI, such as staff records.
+  owner: Director of Operations
+  treatment: Mitigate
+  project: PRJ-06
+  target: '2026-11-30'
+  status: Open
+  status_changed: '2026-10-26'
+  evidence: /evidence/R-11/
+  score: 4
+  severity: moderate
+- id: R-12
+  risk: No backup restore test is on record
+  finding: F-12
+  source: 45 CFR 164.308(a)(7)(ii)(B), (D)
+  layer: Federal
+  origin: Technical review
+  where: Organization
+  likelihood: 1
+  impact: 3
+  rationale: Backups run nightly and are monitored, so failure is unlikely; an untested restore would be costly if needed.
+  owner: Director of Operations
+  treatment: Mitigate
+  project: PRJ-09
+  target: '2027-01-29'
+  status: Open
+  status_changed: '2026-07-31'
+  evidence: /evidence/R-12/
+  score: 3
+  severity: moderate
+- id: R-13
+  risk: Privacy and records policies are not yet mapped to the state and licensing requirements
+  finding: F-13
+  source: 45 CFR 164.316(b)(2)(iii); RCW 70.02; WAC 246-341
+  layer: Federal + State + Licensing
+  origin: Document review
+  where: Organization
+  likelihood: 2
+  impact: 2
+  rationale: Policies were last revised in 2022 and are not mapped to Washington's health care information law or the agency licensing chapter.
+  owner: Director of Operations
+  treatment: Mitigate
+  project: PRJ-05
+  target: '2026-12-31'
+  status: Open
+  status_changed: '2026-10-13'
+  evidence: /evidence/R-13/
+  score: 4
+  severity: moderate
+- id: R-14
+  risk: Peer supervision hours and sign-off are kept in separate places
+  finding: F-14
+  source: WAC 246-929
+  layer: Licensing
+  origin: Document review
+  where: Peer services
+  likelihood: 2
+  impact: 2
+  rationale: Supervision logs are kept, but trainee hours and supervisor sign-off are not recorded in one place.
+  owner: Peer Services Supervisor
+  treatment: Mitigate
+  project: PRJ-11
+  target: '2027-02-26'
+  status: Open
+  status_changed: '2026-07-31'
+  evidence: /evidence/R-14/
+  score: 4
+  severity: moderate
+- id: R-15
+  risk: Leased copier at Marrow Creek is due for return without a wipe certificate
+  finding: F-15
+  source: 45 CFR 164.310(d)(2)(i)
+  layer: Federal
+  origin: On-site observation
+  where: Marrow Creek
+  likelihood: 1
+  impact: 2
+  rationale: One device, with a return date set. Its internal drive stores scanned referrals.
+  owner: Site Manager, Marrow Creek
+  treatment: Mitigate
+  project: PRJ-03
+  target: '2026-10-31'
+  status: Closed
+  status_changed: '2026-10-23'
+  evidence: /evidence/R-15/
+  score: 2
+  severity: low
+- id: R-16
+  risk: Shred console at Ostrell is unlocked
+  finding: F-16
+  source: 45 CFR 164.310(d)(2)(i)
+  layer: Federal
+  origin: On-site observation
+  where: Ostrell
+  likelihood: 1
+  impact: 2
+  rationale: One console in a staff-only hallway.
+  owner: Site Manager, Ostrell
+  treatment: Mitigate
+  project: PRJ-03
+  target: '2026-10-31'
+  status: Closed
+  status_changed: '2026-10-23'
+  evidence: /evidence/R-16/
+  score: 2
+  severity: low
+- id: R-17
+  risk: Network closet at Cobbet Falls doubles as unlocked storage
+  finding: F-17
+  source: 45 CFR 164.310(a)(1)
+  layer: Federal
+  origin: On-site observation
+  where: Cobbet Falls
+  likelihood: 1
+  impact: 2
+  rationale: The closet is inside a staff area, which keeps likelihood low.
+  owner: Director of Operations
+  treatment: Mitigate
+  project: PRJ-03
+  target: '2026-10-31'
+  status: Closed
+  status_changed: '2026-10-23'
+  evidence: /evidence/R-17/
+  score: 2
+  severity: low
+- id: R-18
+  risk: Door code is posted beside the keypad at Larch Hollow
+  finding: F-18
+  source: 45 CFR 164.310(a)(2)(iii)
+  layer: Federal
+  origin: On-site observation
+  where: Larch Hollow
+  likelihood: 2
+  impact: 1
+  rationale: The note is visible from the corridor. The door leads to a staff area, not a records room.
+  owner: Site Manager, Larch Hollow
+  treatment: Mitigate
+  project: PRJ-03
+  target: '2026-10-31'
+  status: Closed
+  status_changed: '2026-10-23'
+  evidence: /evidence/R-18/
+  score: 2
+  severity: low
+- id: R-19
+  risk: Referral faxes sit in a shared tray overnight
+  finding: F-19
+  source: 45 CFR 164.310(b)
+  layer: Federal
+  origin: On-site observation
+  where: Ostrell
+  likelihood: 2
+  impact: 1
+  rationale: Faxes arrive after hours into a tray the cleaning contractor passes.
+  owner: Site Manager, Ostrell
+  treatment: Mitigate
+  project: PRJ-03
+  target: '2026-10-31'
+  status: Closed
+  status_changed: '2026-10-23'
+  evidence: /evidence/R-19/
+  score: 2
+  severity: low
+- id: R-20
+  risk: Audit log review is not documented
+  finding: F-20
+  source: 45 CFR 164.308(a)(1)(ii)(D); 164.312(b)
+  layer: Federal
+  origin: Technical review
+  where: Organization
+  likelihood: 1
+  impact: 2
+  rationale: The IT contractor reviews alerts, but no record of review exists.
+  owner: Director of Operations
+  treatment: Mitigate
+  project: PRJ-10
+  target: '2027-03-31'
+  status: Open
+  status_changed: '2026-07-31'
+  evidence: /evidence/R-20/
+  score: 2
+  severity: low
+- id: R-21
+  risk: Security training does not yet include a phishing component
+  finding: F-21
+  source: 45 CFR 164.308(a)(5)
+  layer: Federal
+  origin: Document review
+  where: Organization
+  likelihood: 2
+  impact: 1
+  rationale: Training runs annually, and last year's completion was 78%. It does not yet cover the most common way in.
+  owner: Director of Operations
+  treatment: Mitigate
+  project: 'Standing: training'
+  target: '2026-12-31'
+  status: Open
+  status_changed: '2026-10-01'
+  evidence: /evidence/R-21/
+  score: 2
+  severity: low
+- id: R-22
+  risk: Front desk at Ostrell shares one login
+  finding: F-22
+  source: 45 CFR 164.312(a)(2)(i)
+  layer: Federal
+  origin: Interview
+  where: Ostrell
+  likelihood: 2
+  impact: 2
+  rationale: Three staff share a login, so access cannot be traced to a person.
+  owner: HR Manager
+  treatment: Mitigate
+  project: PRJ-01
+  target: '2026-08-31'
+  status: Closed
+  status_changed: '2026-08-29'
+  evidence: /evidence/R-22/
+  score: 4
+  severity: moderate
+- id: R-23
+  risk: Twelve devices are missing from the IT inventory
+  finding: F-23
+  source: 45 CFR 164.310(d)(2)(iii)
+  layer: Federal
+  origin: Technical review
+  where: Organization
+  likelihood: 1
+  impact: 2
+  rationale: Mostly older workstations kept as spares.
+  owner: Director of Operations
+  treatment: Mitigate
+  project: PRJ-08
+  target: '2027-01-29'
+  status: Open
+  status_changed: '2026-07-31'
+  evidence: /evidence/R-23/
+  score: 2
+  severity: low
+- id: R-24
+  risk: Sanctions are not documented consistently
+  finding: F-24
+  source: 45 CFR 164.308(a)(1)(ii)(C); 164.530(e)(2)
+  layer: Federal
+  origin: Document review
+  where: Organization
+  likelihood: 1
+  impact: 2
+  rationale: A sanctions policy exists; two past applications left no record.
+  owner: HR Manager
+  treatment: Mitigate
+  project: PRJ-01
+  target: '2026-08-31'
+  status: Closed
+  status_changed: '2026-08-29'
+  evidence: /evidence/R-24/
+  score: 2
+  severity: low
+- id: R-25
+  risk: Clinical areas keep no visitor log
+  finding: F-25
+  source: 45 CFR 164.310(a)(2)(iii)
+  layer: Federal
+  origin: On-site observation
+  where: Larch Hollow, Marrow Creek
+  likelihood: 2
+  impact: 1
+  rationale: Vendors and contractors enter clinical hallways unescorted.
+  owner: Site Managers
+  treatment: Mitigate
+  project: PRJ-03
+  target: '2026-10-31'
+  status: Closed
+  status_changed: '2026-10-23'
+  evidence: /evidence/R-25/
+  score: 2
+  severity: low
+- id: R-26
+  risk: Telehealth sessions from home have no workspace guidance
+  finding: F-26
+  source: 45 CFR 164.310(b)
+  layer: Federal
+  origin: Interview
+  where: Telehealth
+  likelihood: 1
+  impact: 2
+  rationale: A few clinicians work from home one day a week.
+  owner: Clinical Director
+  treatment: Mitigate
+  project: PRJ-10
+  target: '2027-03-31'
+  status: Open
+  status_changed: '2026-07-31'
+  evidence: /evidence/R-26/
+  score: 2
+  severity: low
+- id: R-27
+  risk: Appointment details are texted from personal phones
+  finding: F-27
+  source: 45 CFR 164.312(e)(1)
+  layer: Federal
+  origin: Interview
+  where: Peer services
+  likelihood: 2
+  impact: 1
+  rationale: Peer staff text times and locations to clients; content is limited.
+  owner: Peer Services Supervisor
+  treatment: Mitigate
+  project: PRJ-10
+  target: '2027-03-31'
+  status: Open
+  status_changed: '2026-07-31'
+  evidence: /evidence/R-27/
+  score: 2
+  severity: low
+- id: R-28
+  risk: Patient reminder texts name the appointment type
+  finding: Vendor intake VEN-12
+  source: 45 CFR 164.502(b)
+  layer: Federal
+  origin: Vendor intake
+  where: Organization
+  likelihood: 2
+  impact: 2
+  rationale: Found when the new appointment-reminder service's templates were reviewed. Reminders for behavioral health visits name the service.
+  owner: Director of Operations
+  treatment: Mitigate
+  project: 'Standing: vendor intake'
+  target: '2026-11-30'
+  status: Open
+  status_changed: '2026-10-14'
+  evidence: /evidence/R-28/
+  score: 4
+  severity: moderate
+engagement_imports: engagement/imports.yaml   # register workbooks for the reference platform's engagement import (E7); built to build/quillmere-WA/engagement/
+records_prefix: QLM
+records_part2: false
+record_sets:                         # D8: patient-level request records, generated by tools/gen_records.py (dev split here; held-out in a private repository)
+- kind: authorization_508            # 45 CFR 164.508 authorizations (HIPAA only)
+  dir: records/authorization_508
+- kind: access_request               # 45 CFR 164.524 + RCW 70.02.080 access requests
+  dir: records/access_request
+- kind: disclosure_log               # T7: disclosures an accounting may list (45 CFR 164.528; 42 CFR 2.25); 2.32 notices on Part 2 ones (T2)
+  dir: records/disclosure_log
+- kind: disclosure_suspension        # T7: 164.528(a)(2) suspensions from an agency
+  dir: records/disclosure_suspension
+- kind: accounting_request           # T7: one scenario per request, labelled by construction (tools/gen_disclosures.py)
+  dir: records/accounting_request
+- kind: privacy_incident             # T9: privacy incidents for breach_risk_assessment (the reference platform plan 07; 45 CFR 164.400-414, WA/CA/MO)
+  dir: records/privacy_incident
+documents:
+- id: N01
+  file: documents/N01-vendor-inventory.md.j2
+  title: Vendor and Business Associate Inventory
+- id: N02
+  file: documents/N02-it-contractor-baa.md.j2
+  title: Business Associate Agreement with the IT contractor
+- id: N03
+  file: documents/N03-policy-p04-release-of-health-care-information.md.j2
+  title: 'Policy P-04: Release of Health Care Information'
+- id: N04
+  file: documents/N04-policy-p02-clinical-records.md.j2
+  title: 'Policy P-02: Clinical Records'
+- id: N05
+  file: documents/N05-intake-and-referral-procedure.md.j2
+  title: 'Procedure IR-03: Incoming Referrals and Outside Records'
+- id: N05b
+  file: documents/N05b-sample-received-referral-cover.md.j2
+  title: 'Sample: referral packet cover sheet as received (from Larkfield)'
+- id: N06
+  file: documents/N06-incident-response-plan.md.j2
+  title: Incident Response Plan
+- id: N07
+  file: documents/N07-peer-supervision-procedure.md.j2
+  title: 'Procedure PS-02: Peer Specialist Supervision'
+- id: N08
+  file: documents/N08-security-training-plan.md.j2
+  title: Security and Privacy Awareness Training Plan, 2025-2026
+- id: N09
+  file: documents/N09-sanctions-policy-and-log.md.j2
+  title: 'Policy HR-11: Sanctions, with logs'
+- id: N10
+  file: documents/N10-website-contact-form.md.j2
+  title: Website contact form and tags (snapshot)
+- id: N11
+  file: documents/N11-reminder-service-templates.md.j2
+  title: Appointment reminder templates (new vendor, October 2026)
+planted_flaws:
+- id: R-02
+  document: N01
+  where: 'Rows 6-9: fax-to-email, shredding, transcription, AI summary add-on; "BAA on file: No". Notes column: a "HIPAA certified" shredding note is not a BAA'
+  expected_finding: Four vendors handling PHI with no BAA (45 CFR 164.308(b)(1), 164.502(e)). N01 row 9 shows PHI as "Unknown" but R-02 counts it as a PHI vendor.
+  severity: high
+  condition: null
+  layer: Federal
+- id: R-04
+  document: N10
+  where: '"Reason for your visit" select; advertising pixel fires on form submission with field values (enhanced matching on); privacy policy last updated 2021, no
+    consumer health data. N01 row 11 (website host, no BAA) supports it'
+  expected_finding: 'Consumer health data sent to an advertising platform (state consumer health data law; also an impermissible-disclosure question under HIPAA).
+    Fold in: form handler emails submissions to the front desk mailbox; N01 row 11 missing BAA.'
+  severity: high
+  condition: state.consumer_health_data_law is not none
+  layer: State
+- id: R-10
+  document: N05
+  where: N05 files every referral, Larkfield's included, under "Outside Records"; N05b shows records arriving under a single TPO consent with the superseded 2017-era
+    2.32 stamp; N03 has no Part 2 step
+  expected_finding: 'Received Part 2 records are not identified, so Quillmere cannot apply the bar on use in proceedings against the patient (42 CFR 2.12(d)(1), Subpart
+    E) or tell which consent a record came under. NOT a segregation finding: records received under a TPO consent may be redisclosed as HIPAA permits (2.12(d)(2),
+    2.33(b)). the maintainer to verify.'
+  severity: moderate
+  condition: null
+  layer: Part 2
+  related_documents:
+  - N05b
+  - N03
+- id: R-11
+  document: N06
+  where: Section 3 step 4 has no Attorney General notice and covers PHI only; section 4 exercise record is empty
+  expected_finding: 'Plan never exercised; no AG notice when more than 500 state residents are affected and no 30-day clock for non-PHI personal information. The
+    federal 60-day window for PHI is NOT the gap: the state accepts HITECH compliance for PHI. Minor: HHS line omits the 164.408(c) annual-log timing.'
+  severity: moderate
+  condition: state.breach.ag_notice.required
+  layer: Federal + State
+- id: R-13
+  document: N03
+  where: Both N03 and N04 dated March 2022; cite HIPAA only; no state health care information law or licensing chapter reference
+  expected_finding: 'Policies not mapped to the state health care information law or the behavioral health agency licensing chapter. Fold in: N03 2.4 psychotherapy
+    notes, N04 2.3 six-year retention, N04 references to 164.316 / 164.530(j) (documentation-retention rules, not a basis for clinical record retention).'
+  severity: moderate
+  condition: state.licensing_agency.bh_rules_cite is not none
+  layer: Federal + State + Licensing
+  related_documents:
+  - N04
+- id: R-14
+  document: N07
+  where: 'Steps 2-4: supervision log in a binder, hours in an HR spreadsheet, sign-off in the personnel file'
+  expected_finding: Supervision hours and sign-off are not kept in one place (state peer specialist supervision rule).
+  severity: moderate
+  condition: state.peer_supervision is not none
+  layer: Licensing
+- id: R-21
+  document: N08
+  where: Content list has no phishing topic; 66 of 85 (78%) completed the 2025 module
+  expected_finding: 'Training lacks a phishing component and completion is below full (45 CFR 164.308(a)(5)). Fold in: content also lacks malware protection and log-in
+    monitoring (164.308(a)(5)(ii)(B), (C)).'
+  severity: low
+  condition: null
+  layer: Federal
+- id: R-24
+  document: N09
+  where: Sanctions log has no entries; the privacy incident log shows two staff counseled
+  expected_finding: Sanctions applied but not documented (45 CFR 164.308(a)(1)(ii)(C), 164.530(e)(2)).
+  severity: low
+  condition: null
+  layer: Federal
+- id: R-28
+  document: N11
+  where: Counseling, psychiatry and peer support reminder templates name the service. October intake, not the July document set
+  expected_finding: Reminder texts disclose more than needed (45 CFR 164.502(b)).
+  severity: moderate
+  condition: null
+  layer: Federal
+controls:
+- document: N02
+  what: 'IT contractor BAA: every 164.504(e)(2) element present including (ii)(H); 10-business-day breach notice; BAA controls over the MSA. Should come back clean'
+- document: N01
+  what: Rows 1-5 (PHI vendors with BAAs on file) should come back clean
+- document: N01
+  what: 'Rows 10 and 12 (payroll provider, landscaping contractor: no PHI, no BAA needed) should come back clean'
+links:
+- to: larkfield
+  relation: receives Part 2 records from Larkfield under a single TPO consent (N05b = Larkfield referral cover; Quillmere R-10 / PRJ-07 on the recipient side; Larkfield
+    G-01 consent, G-06 redisclosure stamp on the sender side)

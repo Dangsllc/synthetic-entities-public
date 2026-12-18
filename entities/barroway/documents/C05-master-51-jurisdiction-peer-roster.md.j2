@@ -1,0 +1,24 @@
+> **FICTIONAL.** **SOURCE DOCUMENT. NOT A TEMPLATE. GAPS ARE PLANTED ON PURPOSE.** Barroway Peer Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization; any resemblance to an actual organization, place or person is coincidental. This document was written from scratch with deliberate gaps against state peer credentialing, Medicaid, and 42 CFR Part 2 requirements. Do not adopt, adapt or rely on any part of it.
+
+> **Test fixture.** Part of a test set with planted compliance flaws and deliberate controls; not a template. Answer key: `entities/barroway/MAPPING.md` (document `C05`).
+
+# C05: Master 51-Jurisdiction Peer Workforce and Credential Roster
+
+Barroway Peer Services · Exported December 2026 from Credentialing Tracker (`data/roster.json`) · Owner: Credentialing Coordinator
+
+- **Total Peer Slots:** {{ data.roster | length }}
+- **Jurisdictions Covered:** 50 U.S. States + District of Columbia (51 total, including `VT` and `DC`)
+- **Launch Physical Hubs:** `S1-WA` (Reedhollow, WA) and `S2-OR` (Tarnbrook, OR)
+- **Planned Expansion Hubs:** `S3-CA` (Ferndrift, CA), `S4-IL` (Lindenreach, IL), `S5-MO` (Bramford, MO)
+
+| Staff ID | Home | Service States | Site | Track | Medicaid | Credential Title | Status | Expires | Peer Sup | Clin Sup | BGC Status | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+{% for r in data.roster -%}
+| {{ r.staff_id }} | {{ r.home_state }} | {{ r.service_states | join(', ') }} | {{ r.site_id }} | {{ r.track }} | {{ 'Yes' if r.medicaid_billing else 'No' }} | {{ r.credential_title }} | {{ r.credential_status }} | {{ r.expiration_date or 'N/A' }} | {{ r.assigned_peer_supervisor }} | {{ r.assigned_clinical_supervisor or 'None' }} | {{ r.background_check_status }} | {{ r.notes }} |
+{% endfor %}
+
+---
+
+> **Test fixture.** Part of a test set with planted compliance flaws and deliberate controls; not a template. Answer key: `entities/barroway/MAPPING.md` (document `C05`).
+
+> **FICTIONAL.** *SOURCE DOCUMENT (Barroway Peer Services, invented). Contains planted gaps. Not a template; do not use.*

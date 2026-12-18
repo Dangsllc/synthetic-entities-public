@@ -1,0 +1,176 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: LRK-RW-D005
+agent_id: regulatory_watch
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-11-03'
+workspace:
+  sentinel_enabled: false
+  profile:
+    org_type: covered_entity
+    target_frameworks:
+    - hipaa
+    - part2
+    extra_protected_phi: false
+    states_of_operation:
+    - WA
+    maturity_stage: foundation
+seed:
+  manuals:
+  - doc-01
+  events:
+  - event: ev-01
+    source: federal_register
+    document_number: FICT-2027-00161
+    source_url: https://federalregister.example/d/FICT-2027-00161
+    title: 'Drug Supply Chain Security: Product Identifiers (FICTIONAL)'
+    topics: &id001
+    - Pharmaceuticals
+    citations:
+    - title: 21
+      part: 205
+    published_on: '2027-10-12'
+    ingested_on: '2027-10-28'
+  - event: ev-02
+    source: federal_register
+    document_number: FICT-2027-00162
+    source_url: https://federalregister.example/d/FICT-2027-00162
+    title: Small Business Subcontracting Plans (FICTIONAL)
+    topics:
+    - Procurement
+    citations:
+    - title: 48
+      part: 19
+    published_on: '2027-10-22'
+    ingested_on: '2027-10-30'
+  - event: ev-03
+    source: federal_register
+    document_number: FICT-2027-00163
+    source_url: https://federalregister.example/d/FICT-2027-00163
+    title: 'Drug Supply Chain Security: Product Identifiers (FICTIONAL)'
+    topics: *id001
+    citations:
+    - title: 21
+      part: 205
+    published_on: '2027-10-20'
+    ingested_on: '2027-10-31'
+  - event: ev-04
+    source: federal_register
+    document_number: FICT-2027-00164
+    source_url: https://federalregister.example/d/FICT-2027-00164
+    title: Clean Air Act Permit Fees (FICTIONAL)
+    topics:
+    - Air quality
+    citations:
+    - title: 40
+      part: 70
+    published_on: '2027-10-23'
+    ingested_on: '2027-10-29'
+  - event: ev-05
+    source: federal_register
+    document_number: FICT-2027-00165
+    source_url: https://federalregister.example/d/FICT-2027-00165
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: &id002
+    - Patient access
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-10-17'
+    ingested_on: '2027-10-27'
+  - event: ev-06
+    source: ecfr
+    document_number: FICT-2027-00166
+    source_url: https://federalregister.example/d/FICT-2027-00166
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics: &id003
+    - Health records
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-10-16'
+    ingested_on: '2027-10-31'
+  - event: ev-07
+    source: federal_register
+    document_number: FICT-2027-00167
+    source_url: https://federalregister.example/d/FICT-2027-00167
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: *id002
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-10-12'
+    ingested_on: '2027-10-30'
+    published_at: '13:06'
+  - event: ev-08
+    source: federal_register
+    document_number: FICT-2027-00168
+    source_url: https://federalregister.example/d/FICT-2027-00168
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: *id002
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-10-25'
+    ingested_on: '2027-10-29'
+  - event: ev-09
+    source: federal_register
+    document_number: FICT-2027-00169
+    source_url: https://federalregister.example/d/FICT-2027-00169
+    title: Workforce Vaccination Recordkeeping (FICTIONAL)
+    topics:
+    - Workforce
+    citations:
+    - title: 29
+      part: 1910
+    published_on: '2027-10-14'
+    ingested_on: '2027-10-28'
+  - event: ev-10
+    source: federal_register
+    document_number: FICT-2027-00170
+    source_url: https://federalregister.example/d/FICT-2027-00170
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics: *id003
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-10-13'
+    ingested_on: '2027-10-30'
+  section_matches:
+  - event: ev-09
+    workspace: this
+    manual: doc-01
+    section: '4.1'
+expected:
+  events: []
+  excluded:
+  - event: ev-01
+    kind: sentinel_off
+  - event: ev-02
+    kind: sentinel_off
+  - event: ev-03
+    kind: sentinel_off
+  - event: ev-04
+    kind: sentinel_off
+  - event: ev-05
+    kind: sentinel_off
+  - event: ev-06
+    kind: sentinel_off
+  - event: ev-07
+    kind: sentinel_off
+  - event: ev-08
+    kind: sentinel_off
+  - event: ev-09
+    kind: sentinel_off
+  - event: ev-10
+    kind: sentinel_off
+  counts:
+    events: 0
+    affecting: 0
+  quiet_week: true
+  llm_call: false
+case: eval_empty:sentinel_off

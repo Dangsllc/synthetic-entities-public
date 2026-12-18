@@ -1,0 +1,21 @@
+> **FICTIONAL.** **SOURCE DOCUMENT. NOT A TEMPLATE. GAPS ARE PLANTED ON PURPOSE.** Barroway Peer Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization; any resemblance to an actual organization, place or person is coincidental. This document was written from scratch with deliberate gaps against state peer credentialing, Medicaid, and 42 CFR Part 2 requirements. Do not adopt, adapt or rely on any part of it.
+
+> **Test fixture.** Part of a test set with planted compliance flaws and deliberate controls; not a template. Answer key: `entities/barroway/MAPPING.md` (document `C06`).
+
+# C06: Supervisor Qualification and Assignment Matrix
+
+Barroway Peer Services · Exported December 2026 from Credentialing Tracker (`data/supervisors.json`) · Owner: Clinical Director
+
+- **Total Supervisors:** {{ data.supervisors | length }}
+
+| Supervisor ID | Role Title | Type | Home | Assigned States | Site | License / Credential | Qualification Pathway | Supervisor Training | Sup CE (Logged / Req) | Supervisees (Max Group) | 2028 Sunset | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+{% for s in data.supervisors -%}
+| {{ s.supervisor_id }} | {{ s.role_title }} | {{ s.role_type }} | {{ s.home_state }} | {{ s.assigned_states | join(', ') }} | {{ s.site_id }} | {{ s.license_or_credential }} | {{ s.qualification_pathway }} | {{ s.supervisor_training_completed }} | {{ s.supervision_ce_hours_current_cycle }} / {{ s.supervision_ce_required }} | {{ s.active_supervisee_count }} ({{ s.max_group_size_observed }}) | {{ 'Yes' if s.sunset_exposure_2028_07_01 else 'No' }} | {{ s.notes }} |
+{% endfor %}
+
+---
+
+> **Test fixture.** Part of a test set with planted compliance flaws and deliberate controls; not a template. Answer key: `entities/barroway/MAPPING.md` (document `C06`).
+
+> **FICTIONAL.** *SOURCE DOCUMENT (Barroway Peer Services, invented). Contains planted gaps. Not a template; do not use.*

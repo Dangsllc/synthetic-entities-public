@@ -1,0 +1,46 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D130
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-0130
+mrn: MRN QLM-029470
+dob: '2002-05-14'
+requester:
+  token: REQUESTER-0125
+  role: outside requester
+recipient:
+  designation: outside therapist in private practice
+  org: ORG-0130
+purpose: null
+form_fields:
+  information_description: Billing statements and dates of service from 2026-10-01 to 2027-06-05
+  discloser: Quillmere Community Health, health information services
+  recipient: outside therapist in private practice (ORG-0130)
+  purpose: ''
+  signature: signed by PATIENT-0130
+  signature_date: '2027-06-05'
+  revocation_statement: ''
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+  redisclosure_statement: Information disclosed under this authorization may be redisclosed by the recipient and
+    may no longer be protected by federal privacy rules.
+dates:
+  signed: '2027-06-05'
+  received: '2027-06-25'
+  released: '2027-06-29'
+  expires: null
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(iv)
+  - 164.508(c)(1)(v)
+  - 164.508(c)(2)(i)
+  defects: []
+  deadline: null
+  assumptions: []
+  case: multi_missing
+  control: false

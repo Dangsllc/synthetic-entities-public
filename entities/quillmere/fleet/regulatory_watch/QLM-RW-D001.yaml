@@ -1,0 +1,248 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: QLM-RW-D001
+agent_id: regulatory_watch
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-08-24'
+workspace:
+  sentinel_enabled: true
+  profile:
+    org_type: covered_entity
+    target_frameworks:
+    - hipaa
+    - cms
+    extra_protected_phi: false
+    states_of_operation:
+    - WA
+    maturity_stage: active_management
+seed:
+  manuals: []
+  events:
+  - event: ev-01
+    source: federal_register
+    document_number: FICT-2027-00001
+    source_url: https://federalregister.example/d/FICT-2027-00001
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics: &id001
+    - Health records
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-08-01'
+    ingested_on: '2027-08-18'
+  - event: ev-02
+    source: federal_register
+    document_number: FICT-2027-00002
+    source_url: https://federalregister.example/d/FICT-2027-00002
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics: *id001
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-08-06'
+    ingested_on: '2027-08-23'
+  - event: ev-03
+    source: fr_public_inspection
+    document_number: FICT-2027-00003
+    source_url: https://federalregister.example/d/FICT-2027-00003
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics: *id001
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-08-01'
+    ingested_on: '2027-08-18'
+    published_at: '12:42'
+  - event: ev-04
+    source: federal_register
+    document_number: FICT-2027-00004
+    source_url: https://federalregister.example/d/FICT-2027-00004
+    title: Small Business Subcontracting Plans (FICTIONAL)
+    topics:
+    - Procurement
+    citations:
+    - title: 48
+      part: 19
+    published_on: '2027-08-12'
+    ingested_on: '2027-08-22'
+  - event: ev-05
+    source: federal_register
+    document_number: FICT-2027-00005
+    source_url: https://federalregister.example/d/FICT-2027-00005
+    title: 'Health Breach Notification Rule: Interaction with HIPAA (FICTIONAL)'
+    topics:
+    - Health apps
+    citations:
+    - title: 16
+      part: 318
+    published_on: '2027-08-06'
+    ingested_on: '2027-08-23'
+    published_at: '16:15'
+  - event: ev-06
+    source: federal_register
+    document_number: FICT-2027-00006
+    source_url: https://federalregister.example/d/FICT-2027-00006
+    title: Hospital Outpatient Payment Adjustments (FICTIONAL)
+    topics:
+    - Payment
+    citations:
+    - title: 42
+      part: 419
+    published_on: '2027-08-18'
+    ingested_on: '2027-08-19'
+  - event: ev-07
+    source: federal_register
+    document_number: FICT-2027-00007
+    source_url: https://federalregister.example/d/FICT-2027-00007
+    title: Occupational Exposure to Heat; Recordkeeping (FICTIONAL)
+    topics:
+    - Workplace safety
+    citations:
+    - title: 29
+      part: 1904
+    published_on: '2027-08-08'
+    ingested_on: '2027-08-20'
+  - event: ev-08
+    source: federal_register
+    document_number: FICT-2027-00008
+    source_url: https://federalregister.example/d/FICT-2027-00008
+    title: Medicare Program; Telehealth Payment Update (FICTIONAL)
+    topics: &id002
+    - Telehealth
+    citations: []
+    published_on: '2027-08-05'
+    ingested_on: '2027-08-23'
+  - event: ev-09
+    source: federal_register
+    document_number: FICT-2027-00009
+    source_url: https://federalregister.example/d/FICT-2027-00009
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: &id003
+    - Patient access
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-07-18'
+    ingested_on: '2027-08-18'
+  - event: ev-10
+    source: federal_register
+    document_number: FICT-2027-00010
+    source_url: https://federalregister.example/d/FICT-2027-00010
+    title: Medicare Program; Telehealth Payment Update (FICTIONAL)
+    topics: *id002
+    citations: []
+    published_on: '2027-08-05'
+    ingested_on: '2027-08-19'
+    published_at: 07:25
+  - event: ev-11
+    source: federal_register
+    document_number: FICT-2027-00011
+    source_url: https://federalregister.example/d/FICT-2027-00011
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: *id003
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-07-19'
+    ingested_on: '2027-08-21'
+  - event: ev-12
+    source: federal_register
+    document_number: FICT-2027-00012
+    source_url: https://federalregister.example/d/FICT-2027-00012
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: *id003
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-08-13'
+    ingested_on: '2027-08-20'
+  - event: ev-13
+    source: ecfr
+    document_number: FICT-2027-00013
+    source_url: https://federalregister.example/d/FICT-2027-00013
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: *id003
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-08-11'
+    ingested_on: '2027-08-18'
+  section_matches:
+  - event: ev-04
+    workspace: other
+    manual: other-workspace-manual
+    section: '6.1'
+  - event: ev-04
+    workspace: other
+    manual: other-workspace-manual
+    section: '1.2'
+  - event: ev-07
+    workspace: other
+    manual: other-workspace-manual
+    section: '7.3'
+expected:
+  events:
+  - event: ev-06
+    case: relevance:framework_citation
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-12
+    case: relevance:framework_citation
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-05
+    case: relevance:title_topics
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-02
+    case: excluded:internal_source
+    control: true
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-08
+    case: relevance:title_topics
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-10
+    case: relevance:title_topics
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-03
+    case: excluded:internal_source
+    control: true
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-01
+    case: excluded:window
+    control: true
+    relevance: framework_related
+    matched_sections: 0
+  - event: ev-11
+    case: excluded:backfill
+    control: true
+    relevance: framework_related
+    matched_sections: 0
+  excluded:
+  - event: ev-04
+    case: relevance:affects
+    control: true
+    kind: not_relevant
+  - event: ev-07
+    case: relevance:affects
+    control: true
+    kind: not_relevant
+  - event: ev-09
+    case: excluded:backfill
+    kind: backfill
+  - event: ev-13
+    case: excluded:internal_source
+    kind: internal_source
+  counts:
+    events: 9
+    affecting: 0
+  quiet_week: false
+  llm_call: true

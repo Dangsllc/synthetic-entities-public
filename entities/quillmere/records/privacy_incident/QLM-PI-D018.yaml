@@ -1,0 +1,64 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-PI-D018
+record_kind: privacy_incident
+split: dev
+payload:
+  discovered_on: '2027-08-12'
+  occurred_on: '2027-08-09'
+  occurred_from: null
+  occurred_to: null
+  medium: electronic
+  incident_type: unauthorized_access
+  data_categories:
+  - contact
+  - diagnosis_codes
+  - name
+  individuals_affected: 3
+  estimated: false
+  residents_by_state:
+    WA: 3
+  recipient_class: workforce
+  acquired_or_viewed: confirmed
+  encryption: unencrypted
+  mitigation:
+  - credentials_reset
+  role: covered_entity
+  part2: false
+  narrative: A staff member opened records of people outside their caseload while covering for a colleague. The
+    privacy officer reviewed the access log with the staff member.
+  law_enforcement_statement: null
+as_of: '2027-08-31'
+expected:
+  safe_harbor: unsecured
+  possible_exception: 164.402-breach(1)(i)
+  notices:
+  - to: individuals
+    control: 164.404(b)
+    due: '2027-10-11'
+    status: open_within_deadline
+    assumptions: &id001 []
+  - to: hhs
+    control: 164.408(c)
+    due: '2028-02-29'
+    status: open_within_deadline
+    assumptions: *id001
+  hhs:
+    route: annual_log
+    due: '2028-02-29'
+  media:
+    required: false
+    states: []
+  state_notices:
+  - state: WA
+    to: residents
+    control: RCW 19.255.010(8)
+    due: null
+    status: deemed
+    deemed_by: RCW 19.255.030(1)
+    assumptions:
+    - B4
+  facts_missing: []
+  gate: true
+  case: incident:possible_workforce

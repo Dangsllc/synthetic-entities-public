@@ -1,0 +1,701 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+entity: quillmere
+kind: authorization_508
+split: dev
+state: WA
+generator:
+  tool: tools/gen_records.py
+  version: '3'
+  growth: '1'
+records: 189
+controls: 76
+flaws:
+- record_id: QLM-A508-D002
+  case: defect:expiration_before_signature
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(i)
+- record_id: QLM-A508-D003
+  case: multi_missing
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(ii)
+  - 164.508(c)(2)(iii)
+  defects: []
+- record_id: QLM-A508-D004
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D005
+  case: missing:discloser
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(ii)
+  defects: []
+- record_id: QLM-A508-D006
+  case: defect:compound_psychotherapy_notes
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(3)(ii)
+- record_id: QLM-A508-D007
+  case: defect:expired_before_release
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(i)
+- record_id: QLM-A508-D008
+  case: multi_missing
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(iv)
+  - 164.508(c)(1)(v)
+  - 164.508(c)(2)(i)
+  defects: []
+- record_id: QLM-A508-D010
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D011
+  case: defect:expired
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(i)
+- record_id: QLM-A508-D012
+  case: missing:signature_date
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(vi)
+  defects: []
+- record_id: QLM-A508-D013
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D014
+  case: defect:revoked
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(iii)
+- record_id: QLM-A508-D018
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D019
+  case: defect:expiration_before_signature
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(i)
+- record_id: QLM-A508-D022
+  case: missing:recipient
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(iii)
+  defects: []
+- record_id: QLM-A508-D023
+  case: missing:signature
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(vi)
+  defects: []
+- record_id: QLM-A508-D024
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D026
+  case: missing:recipient
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(iii)
+  defects: []
+- record_id: QLM-A508-D027
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D028
+  case: missing:purpose
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(iv)
+  defects: []
+- record_id: QLM-A508-D030
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D032
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D033
+  case: defect:revoked
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(iii)
+- record_id: QLM-A508-D037
+  case: missing:signature
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(vi)
+  defects: []
+- record_id: QLM-A508-D039
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D040
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D041
+  case: defect:expired_before_release
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(i)
+- record_id: QLM-A508-D043
+  case: missing:conditioning_statement
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(ii)
+  defects: []
+- record_id: QLM-A508-D044
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D045
+  case: missing:signature
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(vi)
+  defects: []
+- record_id: QLM-A508-D047
+  case: missing:signature_date
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(vi)
+  defects: []
+- record_id: QLM-A508-D048
+  case: defect:revoked
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(iii)
+- record_id: QLM-A508-D050
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D052
+  case: defect:expiration_before_signature
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(i)
+- record_id: QLM-A508-D053
+  case: defect:compound_psychotherapy_notes
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(3)(ii)
+- record_id: QLM-A508-D056
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D057
+  case: defect:expired
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(i)
+- record_id: QLM-A508-D059
+  case: missing:redisclosure_statement
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(iii)
+  defects: []
+- record_id: QLM-A508-D060
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D061
+  case: missing:redisclosure_statement
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(iii)
+  defects: []
+- record_id: QLM-A508-D062
+  case: missing:redisclosure_statement
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(iii)
+  defects: []
+- record_id: QLM-A508-D064
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D066
+  case: missing:information_description
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(i)
+  defects: []
+- record_id: QLM-A508-D067
+  case: missing:conditioning_statement
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(ii)
+  defects: []
+- record_id: QLM-A508-D069
+  case: missing:signature_date
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(vi)
+  defects: []
+- record_id: QLM-A508-D071
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D074
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D075
+  case: defect:revoked_before_release
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(iii)
+- record_id: QLM-A508-D076
+  case: multi_missing
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(ii)
+  - 164.508(c)(2)(iii)
+  defects: []
+- record_id: QLM-A508-D079
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D080
+  case: multi_missing
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(ii)
+  - 164.508(c)(2)(iii)
+  defects: []
+- record_id: QLM-A508-D083
+  case: missing:representative_authority
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(vi)
+  defects: []
+- record_id: QLM-A508-D084
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D087
+  case: defect:expired
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(i)
+- record_id: QLM-A508-D089
+  case: missing:expiration
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(v)
+  defects: []
+- record_id: QLM-A508-D090
+  case: missing:conditioning_statement
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(ii)
+  defects: []
+- record_id: QLM-A508-D091
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D093
+  case: missing:discloser
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(ii)
+  defects: []
+- record_id: QLM-A508-D094
+  case: multi_missing
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(iv)
+  - 164.508(c)(1)(v)
+  - 164.508(c)(2)(i)
+  defects: []
+- record_id: QLM-A508-D095
+  case: missing:purpose
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(iv)
+  defects: []
+- record_id: QLM-A508-D096
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D098
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D099
+  case: missing:representative_authority
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(vi)
+  defects: []
+- record_id: QLM-A508-D101
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D102
+  case: defect:revoked_before_release
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(iii)
+- record_id: QLM-A508-D103
+  case: defect:expired_before_release
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(i)
+- record_id: QLM-A508-D106
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D108
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D109
+  case: missing:expiration
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(v)
+  defects: []
+- record_id: QLM-A508-D110
+  case: missing:purpose
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(iv)
+  defects: []
+- record_id: QLM-A508-D111
+  case: missing:expiration
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(v)
+  defects: []
+- record_id: QLM-A508-D112
+  case: missing:representative_authority
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(vi)
+  defects: []
+- record_id: QLM-A508-D113
+  case: missing:revocation_statement
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(i)
+  defects: []
+- record_id: QLM-A508-D115
+  case: missing:information_description
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(i)
+  defects: []
+- record_id: QLM-A508-D116
+  case: missing:revocation_statement
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(i)
+  defects: []
+- record_id: QLM-A508-D117
+  case: defect:revoked_before_release
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(2)(iii)
+- record_id: QLM-A508-D118
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D120
+  case: missing:recipient
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(iii)
+  defects: []
+- record_id: QLM-A508-D121
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D122
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D126
+  case: defect:compound_psychotherapy_notes
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(b)(3)(ii)
+- record_id: QLM-A508-D128
+  case: missing:revocation_statement
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(i)
+  defects: []
+- record_id: QLM-A508-D129
+  case: missing:discloser
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(ii)
+  defects: []
+- record_id: QLM-A508-D130
+  case: multi_missing
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(iv)
+  - 164.508(c)(1)(v)
+  - 164.508(c)(2)(i)
+  defects: []
+- record_id: QLM-A508-D132
+  case: missing:information_description
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(1)(i)
+  defects: []
+- record_id: QLM-A508-D134
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D136
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D142
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D143
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D144
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D146
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D148
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D149
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D151
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D152
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D153
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D159
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D160
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D161
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D162
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D163
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D164
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D169
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D173
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D174
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D175
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D176
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D177
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D180
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(v)
+- record_id: QLM-A508-D182
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D186
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D188
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)
+- record_id: QLM-A508-D189
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 164.508(c)(1)(iv)

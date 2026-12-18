@@ -1,0 +1,45 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D167
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-1034
+mrn: MRN QLM-188246
+dob: '1996-06-13'
+requester:
+  token: REQUESTER-1034
+  role: outside requester
+recipient:
+  designation: family member named by the patient
+  org: ORG-1034
+purpose: Keeping a family member informed of progress in treatment
+form_fields:
+  information_description: Billing statements and dates of service from 2027-03-12 to 2027-10-06
+  discloser: Quillmere Community Health, health information services
+  recipient: family member named by the patient (ORG-1034)
+  purpose: Keeping a family member informed of progress in treatment
+  expiration: When my family member has received the progress summary described above
+  signature: signed by PATIENT-1034
+  signature_date: '2027-10-06'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+  redisclosure_statement: Information disclosed under this authorization may be redisclosed by the recipient and
+    may no longer be protected by federal privacy rules.
+dates:
+  signed: '2027-10-06'
+  received: '2027-10-20'
+  released: '2027-10-25'
+  expires: null
+  revoked: null
+expected:
+  verdict: valid
+  missing_elements: []
+  defects: []
+  deadline: null
+  assumptions: []
+  case: control:sufficient_expiration:purpose_event_expiration
+  control: true

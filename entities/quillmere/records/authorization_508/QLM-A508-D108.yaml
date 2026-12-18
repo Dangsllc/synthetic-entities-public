@@ -1,0 +1,47 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D108
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-0108
+mrn: MRN QLM-855252
+dob: '1987-11-03'
+requester:
+  token: REQUESTER-0103
+  role: outside requester
+recipient:
+  designation: family member named by the patient
+  org: ORG-0108
+purpose: So the recipient can help me keep my appointments
+form_fields:
+  information_description: Discharge summary and aftercare referrals dated 2026-10-02
+  discloser: Quillmere Community Health, health information services
+  recipient: family member named by the patient (ORG-0108)
+  purpose: So the recipient can help me keep my appointments
+  expiration: At the records supervisor's discretion
+  signature: signed by PATIENT-0108
+  signature_date: '2026-10-02'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+  redisclosure_statement: Information disclosed under this authorization may be redisclosed by the recipient and
+    may no longer be protected by federal privacy rules.
+dates:
+  signed: '2026-10-02'
+  received: '2026-10-19'
+  released: '2026-10-25'
+  expires: null
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements: []
+  defects:
+  - code: 164.508(c)(1)(v)
+    kind: insufficient_element
+  deadline: null
+  assumptions: []
+  case: defect:insufficient_expiration:discretion_expiration
+  control: false

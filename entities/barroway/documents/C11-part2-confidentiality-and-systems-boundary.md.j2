@@ -1,0 +1,28 @@
+> **FICTIONAL.** **SOURCE DOCUMENT. NOT A TEMPLATE. GAPS ARE PLANTED ON PURPOSE.** Barroway Peer Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization; any resemblance to an actual organization, place or person is coincidental. This document was written from scratch with deliberate gaps against state peer credentialing, Medicaid, and 42 CFR Part 2 requirements. Do not adopt, adapt or rely on any part of it.
+
+> **Test fixture.** Part of a test set with planted compliance flaws and deliberate controls; not a template. Answer key: `entities/barroway/MAPPING.md` (document `C11`).
+
+# C11: Part 2 Confidentiality Interface and Systems Boundary Note
+
+Barroway Peer Services · Scope Stub · Effective December 2026 · Owner: Compliance Lead
+
+## 1. Purpose and Scope Boundary
+This is a **boundary note**, not a HIPAA Privacy & Security Manual. Barroway's general HIPAA Notice of Privacy Practices, Security Risk Analysis, Incident Response Plan, and Vendor BAA binder are maintained separately outside this peer-credentialing assessment dossier (`C01` § 2). This note defines only how the **42 CFR Part 2 SUD peer track** intersects with peer workforce supervision, records, and systems.
+
+## 2. Systems Carrying Peer Credentialing & Supervision Data (Generic Vendors)
+- **Cloud EHR:** Clinical peer progress notes (partitioned MH vs. SUD Part 2 workspaces) and Plan of Care records.
+- **Telehealth Platform:** Virtual peer coaching sessions and real-time two-way audiovisual supervision meetings (`OAR 309-019-0130`, `1 TAC 354.3103(c)`).
+- **Credentialing Tracker:** Stores state peer credentials, expiration dates, supervisor assignments, and background screening flags (`data/roster.json`, `data/supervisors.json`).
+- **Learning Management System (LMS):** Tracks initial training completions and continuing education hours.
+- **HRIS:** General personnel records, hire dates, and performance reviews.
+
+## 3. SUD Part 2 Track Supervision & Onboarding Interface (Planted Interface Gaps)
+1. **Part 2 Applicability (`42 CFR 2.11`, `2.12`):** Barroway's `SUD-Part2` recovery track in `S1-WA`, `S2-OR`, and contracted SUD recovery programs holds itself out as providing SUD recovery support and referral coordination and participates in Medicaid/federal assistance, making that unit a federally assisted **Part 2 program**. Its `MH`-only track is governed by HIPAA and state mental health law only.
+2. **Planted Gap — SUD Supervision Notes Stored in General HRIS:** Weekly peer supervision logs for `PEER-WA-08` and `PEER-OR-02` (both `SUD-Part2` peers) include client-identifying SUD recovery case discussions and are uploaded directly to the corporate **HRIS** general personnel folder, which is accessible to non-Part-2 HR staff and lacks `42 CFR 2.16` security segmentation and `42 CFR 2.32` redisclosure/confidentiality protections.
+3. **Planted Gap — Pre-2024 Part 2 Onboarding Attestation:** Peer onboarding checklists at `S1-WA` and `S2-OR` still use a 2021 Part 2 training handout that omits the **2024 Part 2 Final Rule** updates (effective compliance date `2026-02-16`): single consent for treatment, payment, and health care operations (`42 CFR 2.31`), revised patient notice (`42 CFR 2.22`), updated redisclosure notice (`42 CFR 2.32`), and HIPAA-aligned breach notification (`42 CFR 2.16(b)`).
+
+---
+
+> **Test fixture.** Part of a test set with planted compliance flaws and deliberate controls; not a template. Answer key: `entities/barroway/MAPPING.md` (document `C11`).
+
+> **FICTIONAL.** *SOURCE DOCUMENT (Barroway Peer Services, invented). Contains planted gaps. Not a template; do not use.*

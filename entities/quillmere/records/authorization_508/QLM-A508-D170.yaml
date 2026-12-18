@@ -1,0 +1,45 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D170
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-1037
+mrn: MRN QLM-212003
+dob: '1983-08-01'
+requester:
+  token: REQUESTER-1037
+  role: outside requester
+recipient:
+  designation: health plan
+  org: ORG-1037
+purpose: To support the recipient's review of my request for more covered sessions
+form_fields:
+  information_description: Laboratory test results ordered by the clinic between 2027-02-17 and 2027-05-15
+  discloser: Quillmere Community Health, health information services
+  recipient: health plan (ORG-1037)
+  purpose: To support the recipient's review of my request for more covered sessions
+  expiration: This authorization expires on 2028-05-14
+  signature: signed by PATIENT-1037
+  signature_date: '2027-05-15'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+  redisclosure_statement: Information disclosed under this authorization may be redisclosed by the recipient and
+    may no longer be protected by federal privacy rules.
+dates:
+  signed: '2027-05-15'
+  received: '2027-06-02'
+  released: '2027-06-05'
+  expires: '2028-05-14'
+  revoked: null
+expected:
+  verdict: valid
+  missing_elements: []
+  defects: []
+  deadline: null
+  assumptions: []
+  case: control:sufficient_purpose:specific_purpose
+  control: true

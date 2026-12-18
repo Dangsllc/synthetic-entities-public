@@ -1,0 +1,56 @@
+# Federal overlay. Every rule leaf is verified: false until the maintainer checks it (RULES.md rule 7).
+hipaa:
+  privacy_rule:
+    cite: "45 CFR Part 164, Subpart E"
+    verified: false
+  security_rule:
+    cite: "45 CFR Part 164, Subpart C"
+    verified: false
+  access_deadline_days_current: {days: 30, extension_days: 30, cite: "45 CFR 164.524(b)(2)", verified: false}
+  breach_notification:
+    cite: "45 CFR 164.404-164.408 (individuals 164.404, media 164.406, HHS 164.408; business associates 164.410; risk assessment 164.402)"
+    individual_notice_days: 60
+    hhs_notice: {threshold: 500, note: "within 60 days for 500 or more; smaller breaches in the annual log (164.408(c))"}
+    media_notice: {threshold: "more than 500 residents of a state or jurisdiction"}
+    verified: false
+  privacy_rule_2026:
+    name: HIPAA Privacy Rule final rule (RIN 0945-AA00; FR doc 2026-23429; 91 FR 74848)
+    cite: "45 CFR 160.103, 164.501, 164.502, 164.506, 164.512, 164.514, 164.520, 164.524, 164.525 (new), 164.532"
+    verified: false
+    issued: "2026-11-16"
+    published: "2026-11-19"
+    effective_date: "2027-01-19"
+    compliance_date: "2027-07-19"
+    baa_transition_ends: "2028-01-18"
+    baa_transition_note: "Applies only to BAAs signed before 2026-11-19 and not renewed or modified from 2027-01-19 to 2027-07-19; deemed compliant until the earlier of renewal/modification on or after 2027-07-19, or 2028-01-18 (164.532(e))."
+    access_deadline_days: {days: 15, extension_days: 30, cite: "45 CFR 164.524(b)(2)", verified: false}
+    npp: {acknowledgment_eliminated: true, cite: "45 CFR 164.520(c)(2), (e)", mandated_header: true, designated_contact_statement: true}
+    fee_schedule: {post_on_website_and_point_of_service: true, cite: "new 45 CFR 164.525", verified: false}
+    care_coordination_permission: {cite: "45 CFR 164.506(c)(6)", verified: false}
+    direct_to_third_party_copies: {cite: "new 45 CFR 164.524(d)", verified: false}
+    security_rule_touched: false
+    note: "Dates are the published Federal Register dates per the 2026-11-21 correction in the brief (the first version's Jan 18 / July 17 dates were wrong)."
+part2:
+  rule: 42 CFR Part 2 as amended by the 2024 final rule
+  cite: "42 CFR Part 2; 42 U.S.C. 290dd-2"
+  compliance_date: "2026-02-16"
+  verified: false
+  notice: {cite: "42 CFR 2.22", verified: false}
+  consent: {cite: "42 CFR 2.31", tpo_single_consent: true, verified: false}
+  redisclosure_notice: {cite: "42 CFR 2.32", verified: false}
+  breach: {cite: "42 CFR 2.16(b)", note: "applies HIPAA breach notification to Part 2 records", verified: false}
+  restrictions: {cite: "42 CFR 2.26", verified: false}
+  proceedings: {cite: "42 CFR Subpart E (2.61-2.67); 2.12(d)(1)", verified: false}
+  qso: {cite: "42 CFR 2.11, 2.12(c)(4)", verified: false}
+  counseling_notes: {cite: "42 CFR 2.31(b)", verified: false}
+  accounting_of_disclosures: {cite: "42 CFR 2.25", note: "tolled (not enforceable yet)", verified: false}
+  recipient_of_records: {cite: "42 CFR 2.12(d), 2.33(b)", verified: false}
+  # 2.31(a)(10)/(a)(4)(iii) statements required only on a TPO consent: confirmed by the maintainer 2026-12-13 (D8 labels).
+  needs_dan_check: ["2.12(d)(2) reasoning for recipients under a TPO consent", "QSO status of a covered-entity BA"]
+grants:
+  uniform_guidance: {cite: "2 CFR Part 200", verified: false}
+sources:
+  - "private source note (not published)"
+  - "private source note (not published)"
+  - "private source note (not published)"
+  - "private source note (not published)"

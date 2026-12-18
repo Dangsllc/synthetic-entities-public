@@ -1,0 +1,44 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D080
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-0080
+mrn: MRN QLM-633520
+dob: '1992-11-18'
+requester:
+  token: REQUESTER-0076
+  role: outside requester
+recipient:
+  designation: family member named by the patient
+  org: ORG-0080
+purpose: So the recipient can help me keep my appointments
+form_fields:
+  information_description: Billing statements and dates of service from 2027-01-15 to 2027-05-03
+  discloser: Quillmere Community Health, health information services
+  recipient: family member named by the patient (ORG-0080)
+  purpose: So the recipient can help me keep my appointments
+  expiration: This authorization expires on 2027-10-30
+  signature: signed by PATIENT-0080
+  signature_date: '2027-05-03'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: ''
+dates:
+  signed: '2027-05-03'
+  received: '2027-06-08'
+  released: '2027-06-10'
+  expires: '2027-10-30'
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(ii)
+  - 164.508(c)(2)(iii)
+  defects: []
+  deadline: null
+  assumptions: []
+  case: multi_missing
+  control: false

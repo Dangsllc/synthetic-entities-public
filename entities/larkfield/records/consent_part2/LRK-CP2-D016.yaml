@@ -1,0 +1,45 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-CP2-D016
+record_kind: consent_part2
+split: dev
+part2: true
+patient: PATIENT-0016
+mrn: MRN LRK-126704
+dob: '1993-09-15'
+requester:
+  token: PATIENT-0016
+  role: patient
+recipient:
+  designation: outside primary care clinic
+  org: ORG-0016
+purpose: Coordination of care with the recipient
+form_fields:
+  patient_name: PATIENT-0016
+  discloser: Larkfield Recovery Services, all program staff
+  information_description: Billing statements and dates of service from 2027-04-17 to 2027-07-22; and SUD counseling
+    notes kept by the treating counselor
+  recipient: outside primary care clinic (ORG-0016)
+  purpose: Coordination of care with the recipient
+  revocation_statement: I may revoke this consent in writing at any time, except to the extent the program has already
+    acted on it. To revoke, give or send a written revocation to the program's front desk.
+  expiration: This consent expires on 2027-10-20
+  signature: signed by PATIENT-0016
+  signature_date: '2027-07-22'
+dates:
+  signed: '2027-07-22'
+  received: '2027-08-27'
+  released: '2027-09-05'
+  expires: '2027-10-20'
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements: []
+  defects:
+  - code: 2.31(b)(2)
+    kind: counseling_notes_combined
+  deadline: null
+  assumptions: []
+  case: defect:counseling_notes_combined
+  control: false

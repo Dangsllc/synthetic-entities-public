@@ -1,0 +1,59 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+entity: quillmere
+kind: accounting_request
+split: dev
+generator:
+  tool: tools/gen_disclosures.py
+  version: '2'
+records: 24
+scenarios:
+- record_id: QLM-ACR-D001
+  case: accounting:suspension_oral_within_30
+- record_id: QLM-ACR-D002
+  case: accounting:missing_elements
+- record_id: QLM-ACR-D003
+  case: accounting:flagged_bases
+- record_id: QLM-ACR-D004
+  case: accounting:fee_free
+- record_id: QLM-ACR-D005
+  case: accounting:grouping
+- record_id: QLM-ACR-D006
+  case: accounting:fee_charged
+- record_id: QLM-ACR-D007
+  case: accounting:hipaa_window
+- record_id: QLM-ACR-D008
+  case: accounting:suspension_oral_past_30
+- record_id: QLM-ACR-D009
+  case: accounting:suspension_written_expired
+- record_id: QLM-ACR-D010
+  case: accounting:suspension_oral_written_followup
+- record_id: QLM-ACR-D011
+  case: accounting:deadline_extension_late
+- record_id: QLM-ACR-D012
+  case: accounting:written_request_stands_in
+- record_id: QLM-ACR-D013
+  case: accounting:suspension_written_active
+- record_id: QLM-ACR-D014
+  case: accounting:identifier_variants
+- record_id: QLM-ACR-D015
+  case: accounting:deadline_overdue
+- record_id: QLM-ACR-D016
+  case: accounting:shorter_period
+- record_id: QLM-ACR-D017
+  case: accounting:deadline_extended
+- record_id: QLM-ACR-D018
+  case: accounting:suspension_written_no_period
+- record_id: QLM-ACR-D019
+  case: accounting:exclusions
+- record_id: QLM-ACR-D020
+  case: accounting:placeholder_request
+- record_id: QLM-ACR-D021
+  case: accounting:placeholder_request
+- record_id: QLM-ACR-D022
+  case: accounting:placeholder_rows
+- record_id: QLM-ACR-D023
+  case: accounting:placeholder_rows
+- record_id: QLM-ACR-D024
+  case: accounting:contains_na

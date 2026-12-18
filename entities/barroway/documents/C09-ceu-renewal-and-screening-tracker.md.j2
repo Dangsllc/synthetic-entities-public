@@ -1,0 +1,38 @@
+> **FICTIONAL.** **SOURCE DOCUMENT. NOT A TEMPLATE. GAPS ARE PLANTED ON PURPOSE.** Barroway Peer Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization; any resemblance to an actual organization, place or person is coincidental. This document was written from scratch with deliberate gaps against state peer credentialing, Medicaid, and 42 CFR Part 2 requirements. Do not adopt, adapt or rely on any part of it.
+
+> **Test fixture.** Part of a test set with planted compliance flaws and deliberate controls; not a template. Answer key: `entities/barroway/MAPPING.md` (document `C09`).
+
+# C09: Continuing Education, Renewal, and Background Screening Tracker
+
+Barroway Peer Services · Audit Snapshot December 2026 · Owner: Credentialing Coordinator
+
+## 1. Continuing Education & Renewal Exceptions (and Clean Controls)
+
+| ID | State | Credential | Expiration / Cycle | CE Logged / Required | Ethics / Sup CE Detail | Finding / Status |
+|---|---|---|---|---|---|---|
+| `PEER-WA-01` | WA | CPSS | 2027-08-15 (2-yr) | 20 / 20 hrs | General CE complete | **Clean Control** |
+| `SUP-WA-02` | WA | CPSS Approved Supervisor | 2027-06-01 (2-yr) | **2 / 6 sup CE hrs** | Separate 6-hr supervision CE (`WAC 246-929-300(4)`) incomplete | **Supervision CE Deficit** |
+| `PEER-OR-01` | OR | PSS (OHA THW) | 2028-05-01 (3-yr) | 20 / 20 hrs | Complete | **Clean Control** |
+| `PEER-TX-02` | TX | RSPS (TCB) | **2026-09-01 (EXPIRED)** | 18 / 20 hrs | **1 / 3 hrs** ethics CE logged | **Expired Credential & Ethics Shortfall** |
+| `PEER-MI-01` | MI | CPRM (MCBAP) | **2026-11-15 (4-yr cliff)** | 12 / 46+ cycle hrs | Completed **online-only** ethics (MI requires **in-person** ethics); 4-yr non-renewal **revocation** risk | **Revocation Cliff & In-Person Ethics Breach** |
+| `PEER-NE-01` | NE | CPSS (NE DHHS) | **2025-09-01 (EXPIRED)** | **14 / 20 hrs** | **2 / 6 hrs** ethics CE; missed Sept 1 odd-year fixed expiration (`206 NAC 7`) | **Expired Fixed-Date Renewal & CE Deficit** |
+| `PEER-OH-01` | OH | CPRS (Ohio) | 2027-02-01 (2-yr) | **18 / 30 hrs** | Behind on 30-hr renewal requirement | **CE Shortfall** (plus BGC gap below) |
+| `SUP-OH-01` | OH | CPRS Supervisor | 2027-03-01 (2-yr) | **18 / 30 hrs** | Behind on 30-hr renewal requirement | **Supervisor CE Shortfall** |
+| `SUP-DE-01` | DE | CSPS (DCB) | 2027-05-01 (2-yr) | **14 / 20 hrs** | Missing 12-hr DE standardized supervisor training & 3 of 4 co-supervision meetings | **Supervisor Training & CE Deficit** |
+| `PEER-NC-02` | NC | CPSS (NCCPSS) | 2027-05-01 (2-yr) | 20 / 20 hrs | Includes required ethics/MH/SUD CE | **Clean Control** |
+| `PEER-NY-01` | NY | NYCPS & CRPA | 2027-04-15 | 20 / 20 hrs | Complete | **Clean Control** |
+
+## 2. Background Check & OIG Exclusion Screening Exceptions
+
+| ID | State | Screening On File | Required Check | Status / Finding |
+|---|---|---|---|---|
+| `PEER-OH-01` | OH | Ohio BCI criminal check only; OIG LEIE clear | Dual **Ohio BCI + FBI** criminal background check (`OH_SUPERVISOR_QUALS` / OH DBH) | **Missing FBI Check** |
+| `PEER-CA-04` | CA | Statewide DOJ summary only; county check pending | County-level background check verification per county BH plan (`CA_SUPERVISOR_QUALS` / DHCS FAQ Q29) | **Pending County BGC Check** |
+| `PEER-VT-01` | VT | VT registry & criminal history check complete; OIG LEIE clear | `26 V.S.A. ch. 60` registry + criminal checks + OPR-approved credentialing body proof | **Credentialing Body Doc Missing** (BGC clean) |
+| `PEER-WA-01`, `PEER-OR-01` | WA, OR | State criminal checks + OIG LEIE monthly screening clear | State criminal checks + OIG LEIE | **Clean Control** |
+
+---
+
+> **Test fixture.** Part of a test set with planted compliance flaws and deliberate controls; not a template. Answer key: `entities/barroway/MAPPING.md` (document `C09`).
+
+> **FICTIONAL.** *SOURCE DOCUMENT (Barroway Peer Services, invented). Contains planted gaps. Not a template; do not use.*

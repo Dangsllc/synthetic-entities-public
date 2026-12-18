@@ -1,0 +1,6 @@
+slug: fake-arch
+title: Fake archetype
+constant_practices: ["keeps paper binders"]
+documents: [{id: policy, title: Policy}]
+vendors: [{role: ehr, generic_name: "cloud EHR"}]
+typical_gaps: [{id: no-risk-analysis, description: "no risk analysis"}]

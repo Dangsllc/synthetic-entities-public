@@ -1,0 +1,47 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D087
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-0087
+mrn: MRN QLM-688953
+dob: '1988-08-09'
+requester:
+  token: REQUESTER-0083
+  role: outside requester
+recipient:
+  designation: outside therapist in private practice
+  org: ORG-0087
+purpose: So the recipient can continue counseling that began here
+form_fields:
+  information_description: Billing statements and dates of service from 2026-06-30 to 2026-11-25
+  discloser: Quillmere Community Health, health information services
+  recipient: outside therapist in private practice (ORG-0087)
+  purpose: So the recipient can continue counseling that began here
+  expiration: This authorization expires on 2026-10-27
+  signature: signed by PATIENT-0087
+  signature_date: '2026-04-30'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+  redisclosure_statement: Information disclosed under this authorization may be redisclosed by the recipient and
+    may no longer be protected by federal privacy rules.
+dates:
+  signed: '2026-04-30'
+  received: '2026-12-09'
+  released: '2026-12-13'
+  expires: '2026-10-27'
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements: []
+  defects:
+  - code: 164.508(b)(2)(i)
+    kind: expired
+  deadline: null
+  assumptions: []
+  case: defect:expired
+  control: false

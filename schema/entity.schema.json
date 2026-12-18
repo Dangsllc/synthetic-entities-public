@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "entity.schema.json",
+  "title": "Entity",
+  "type": "object",
+  "required": ["slug", "name", "archetype", "fictional_notice", "supported_states", "documents", "planted_flaws"],
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "name": {"type": "string", "minLength": 1},
+    "archetype": {"type": "string", "minLength": 1},
+    "fictional_notice": {"type": "string", "minLength": 1},
+    "supported_states": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^([A-Z]{2}|none)$"}
+    },
+    "profile": {"type": "object"},
+    "multistate": {"type": "boolean"},
+    "toggles": {"type": "object", "additionalProperties": {"type": "boolean"}},
+    "toggle_values": {"type": "object"},
+    "facts": {"type": "object"},
+    "examples_dir": {"type": ["string", "null"]},
+    "register_rows": {"type": "array"},
+    "data_files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "file", "output"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "file": {"type": "string", "minLength": 1},
+          "output": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "engagement_imports": {"type": "string", "pattern": "^engagement/[a-z0-9_-]+\\.yaml$"},
+    "baa_documents": {"type": "string", "pattern": "^baas/documents$"},
+    "revisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["document", "version", "file"],
+        "additionalProperties": false,
+        "properties": {
+          "document": {"type": "string"},
+          "version": {"type": "integer", "minimum": 2},
+          "file": {"type": "string", "pattern": "^revisions/.+\\.v[0-9]+\\.md(\\.j2)?$"},
+          "closes": {"type": "array", "items": {"type": "string"}},
+          "opens": {"type": "array", "items": {"type": "object", "required": ["id", "where", "expected_finding", "severity"]}},
+          "persists_as": {"type": "object", "additionalProperties": {"type": "string"}},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    "records_prefix": {"type": "string", "pattern": "^[A-Z]{2,5}$"},
+    "records_part2": {"type": "boolean"},
+    "record_sets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["kind", "dir"],
+        "additionalProperties": false,
+        "properties": {
+          "kind": {"enum": ["consent_part2", "authorization_508", "access_request", "disclosure_log",
+                            "disclosure_suspension", "accounting_request", "privacy_incident"]},
+          "dir": {"type": "string", "pattern": "^records/[a-z0-9_]+$"},
+          "state": {"type": "string", "pattern": "^[A-Z]{2}$"}
+        }
+      }
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "file"],
+        "properties": {
+          "id": {"type": "string"},
+          "file": {"type": "string", "minLength": 1},
+          "title": {"type": "string"}
+        }
+      }
+    },
+    "planted_flaws": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "document", "expected_finding"],
+        "properties": {
+          "id": {"type": "string"},
+          "document": {"type": "string"},
+          "where": {"type": "string"},
+          "expected_finding": {"type": "string"},
+          "severity": {"type": "string"},
+          "condition": {"type": ["string", "boolean", "null"]},
+          "state": {"type": ["string", "array"]},
+          "control_anchors": {"type": "array", "items": {"type": "string"}},
+          "category": {"type": "string"},
+          "test_type": {"type": "string"}
+        }
+      }
+    },
+    "controls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["document"],
+        "properties": {"document": {"type": "string"}, "what": {"type": "string"}}
+      }
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["to"],
+        "properties": {"to": {"type": "string"}, "relation": {"type": "string"}}
+      }
+    }
+  }
+}

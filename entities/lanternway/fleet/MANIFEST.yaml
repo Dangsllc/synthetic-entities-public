@@ -1,0 +1,100 @@
+fictional_notice: '**FICTIONAL.** Lanternway Community Health is an invented organization, published only as synthetic
+  test data for compliance tooling. It is not based on any real organization. Its name, sites, people, systems,
+  vendors and findings are made up, and any resemblance to an actual organization, place or person is coincidental.
+  No engagement described here took place.'
+entity: lanternway
+split: dev
+hash: 'sha256 over each dev file in name order: ''<entity>/<agent_id>/<file name>'' then its bytes'
+count: items per case (an item is an entry with a case under expected, or the scenario's own case)
+kinds:
+  document_health:
+    files: 3
+    sha256: 5c741b674fbf79df5fad5678573888830d5c9a30e2250675da91249a934b3d40
+    cases:
+      basis:upload_newer: 4
+      boundary:approaching_edge: 2
+      boundary:cadence_edge: 1
+      cadence:asset_inventory: 1
+      cadence:audit_report: 1
+      cadence:notice_consent: 1
+      cadence:other: 1
+      cadence:risk_assessment: 1
+      cadence:training_record: 2
+      cadence:vendor_contract: 1
+      category:null: 2
+      excluded: 3
+      never_analyzed: 1
+      not_counted: 10
+      override:tighter: 1
+      regulatory_change: 3
+      withheld: 1
+    controls:
+      basis:upload_newer: 2
+      boundary:approaching_edge: 1
+      boundary:cadence_edge: 1
+      never_analyzed: 1
+      not_counted: 2
+      override:tighter: 1
+    by_kind:
+      excluded:
+        archived: 1
+        incident_report: 2
+  gap_closure:
+    files: 3
+    sha256: f8c1053ee2fd241b5074872b9d1031d6ba1e3ef76a7f825ec681cc2b3a1f15be
+    cases:
+      area:access_controls: 4
+      area:audit_controls: 3
+      area:baa: 3
+      area:documentation: 4
+      area:general: 7
+      area:incident_response: 2
+      area:physical_safeguards: 2
+      area:risk_assessment: 1
+      area:training: 2
+      not_current:incomplete: 4
+      not_current:superseded: 4
+      not_stale:closed: 2
+      not_stale:not_accepted: 3
+      stale:accepted: 1
+      stale:accepted_with_edit: 2
+      tier:dropped: 8
+      window:activity_resets: 4
+      window:recently_nudged: 2
+      window:setting: 3
+    controls:
+      area:general: 2
+      not_current:incomplete: 1
+      not_current:superseded: 3
+      stale:accepted: 1
+      tier:dropped: 1
+      window:activity_resets: 3
+      window:setting: 1
+  regulatory_watch:
+    files: 5
+    sha256: 70133747c5edc5f3aff280915806fedeae9ce5d9748a4279a7f87da7a4a61062
+    cases:
+      cap:20: 1
+      eval_empty:sentinel_off: 1
+      excluded:backfill: 2
+      excluded:internal_source: 2
+      excluded:window: 2
+      quiet_week: 2
+      relevance:framework_citation: 5
+      relevance:title_topics: 2
+    controls:
+      excluded:backfill: 1
+      excluded:internal_source: 2
+      excluded:window: 1
+      quiet_week: 1
+      relevance:framework_citation: 3
+      relevance:title_topics: 1
+    by_kind:
+      excluded:backfill:
+        backfill: 1
+      excluded:window:
+        window: 1
+      relevance:framework_citation:
+        not_relevant: 3
+      relevance:title_topics:
+        not_relevant: 1

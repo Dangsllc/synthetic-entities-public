@@ -1,0 +1,25 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-DL-D017
+record_kind: disclosure_log
+split: dev
+patient: PATIENT-2007
+mrn: MRN LRK-893433
+scenario: LRK-ACR-D007
+payload:
+  disclosed_on: '2026-06-05'
+  basis: '164.508'
+  part2: true
+  via_ehr: false
+  patient_identifier: MRN LRK-893433
+  recipient_name: Outside therapist in private practice
+  recipient_address: Mailing address on file with the records office
+  description: Treatment plan summary
+  purpose_statement: Coordination of care
+  written_request_ref: ''
+part2_notice: null
+expected:
+  defects: []
+  case: disclosure:part2_miscoded
+  control: true

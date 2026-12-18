@@ -1,0 +1,44 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D059
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-0059
+mrn: MRN QLM-467221
+dob: '1955-05-15'
+requester:
+  token: REQUESTER-0055
+  role: outside requester
+recipient:
+  designation: employee assistance program
+  org: ORG-0059
+purpose: So the recipient can support my return-to-work plan
+form_fields:
+  information_description: Billing statements and dates of service from 2027-04-26 to 2027-07-08
+  discloser: Quillmere Community Health, health information services
+  recipient: employee assistance program (ORG-0059)
+  purpose: So the recipient can support my return-to-work plan
+  expiration: This authorization expires on 2028-01-04
+  signature: signed by PATIENT-0059
+  signature_date: '2027-07-08'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+dates:
+  signed: '2027-07-08'
+  received: '2027-07-15'
+  released: '2027-07-16'
+  expires: '2028-01-04'
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements:
+  - 164.508(c)(2)(iii)
+  defects: []
+  deadline: null
+  assumptions: []
+  case: missing:redisclosure_statement
+  control: false

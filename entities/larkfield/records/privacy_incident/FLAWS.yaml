@@ -1,0 +1,35 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+entity: larkfield
+kind: privacy_incident
+split: dev
+generator:
+  tool: tools/gen_incidents.py
+  version: '1'
+records: 12
+scenarios:
+- record_id: LRK-PI-D001
+  case: incident:hhs_499
+- record_id: LRK-PI-D002
+  case: incident:ca_30_before
+- record_id: LRK-PI-D003
+  case: incident:media_501
+- record_id: LRK-PI-D004
+  case: incident:possible_same_entity
+- record_id: LRK-PI-D005
+  case: incident:key_compromised
+- record_id: LRK-PI-D006
+  case: incident:due_60_after
+- record_id: LRK-PI-D007
+  case: incident:other_state
+- record_id: LRK-PI-D008
+  case: incident:encryption_unknown
+- record_id: LRK-PI-D009
+  case: incident:le_oral
+- record_id: LRK-PI-D010
+  case: incident:secured_device
+- record_id: LRK-PI-D011
+  case: incident:hhs_500
+- record_id: LRK-PI-D012
+  case: incident:paper_three_states

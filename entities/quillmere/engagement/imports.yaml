@@ -1,0 +1,152 @@
+# FICTIONAL. Quillmere Community Health (invented organization). See entity.yaml for the full notice.
+# Register imports for the reference platform's engagement state (fleet E7 / M1 register_import.py, M2 monthly_report.py).
+# Each import is a full workbook: the previous import's state plus the changes listed. build.py writes
+# build/quillmere-WA/engagement/register-<as_of>.xlsx for each, in register_import.SCHEMA's columns, and
+# expected.json with the events and November report values below. Labels are written by hand from the
+# storyline and recomputed by tests/test_engagement.py; change both together.
+#
+# November storyline (events the example README sends to the November report):
+#   11-12  Incident response tabletop held; PRJ-06 done, R-11 closed.
+#   11-13  PRJ-07 starts on the freed track. PRJ-05 waits on the Director of Operations' sign-off.
+#          The mid-month workbook loses R-27's row by mistake (a filter left on when saving).
+#   11-18  The texting vendor's BAA review is filed; R-28 closes.
+#   11-19  The 2026 Privacy Rule is published; R-29 opened 11-20 and PRJ-12 queued for it.
+#   11-23  PRJ-08 starts while PRJ-05 is blocked.
+#   11-24  The follow-up site visit finds a workstation left unlocked at the front desk; R-05 reopens.
+#   11-30  The backup restore test fails part-way; R-12 rescored (likelihood 1 -> 2). R-27 is back.
+#          PRJ-11's work is folded into PRJ-05 (R-14 now closes with PRJ-05); PRJ-11 is removed.
+#          A quarterly access review (from R-01) is added to the calendar, due 11-30.
+
+terms:   # PUT /engagement/terms before the first import (from the engagement facts and the Work Plan)
+  start_date: "2026-07-01"          # Billing Month 1 = July 2026 (October is Billing Month 4)
+  level: build                      # two tracks
+  assessment_start: true
+  client_delay_business_days: 10
+  work_plan_planned_finish: "2027-03-01"   # Work Plan: "Planned finish: March 2027"
+
+imports:
+- as_of: "2026-10-31"
+  version: "1.4, as of 2026-10-31 (quarterly review held 2026-10-28)"
+  base: entity                      # entity.yaml register_rows, profile.projects, profile.calendar, unchanged
+  expected:
+    counts: {risks: 28, projects: 11, calendar: 9}
+
+- as_of: "2026-11-13"
+  version: "1.5, as of 2026-11-13"
+  confirm_removals: false           # 1 of 28 risks removed: under register_import's 50% guard
+  risks:
+    R-11: {status: Closed, status_changed: "2026-11-12"}
+  remove_risks: [R-27]
+  projects:
+    PRJ-06: {state: Done, closed: "2026-11-12", evidence: /evidence/PRJ-06/}
+    PRJ-07: {state: Active, started: "2026-11-13"}
+    PRJ-05: {state: Blocked, blocked_on: "Director of Operations sign-off on the records retention schedule",
+             blocked_item_owner: Director of Operations, blocked_since: "2026-11-13"}
+  calendar:
+    "Monthly report against the Work Plan": {next_due: "2026-12-04"}
+    "Workforce training, annual module": {next_due: "2027-10-31"}
+  expected:
+    counts: {risks: 27, projects: 11, calendar: 9}
+    risk_events:
+    - {code: R-11, kind: closed, occurred_on: "2026-11-12", old: Moderate, new: Moderate}
+    - {code: R-27, kind: removed, occurred_on: "2026-11-13", old: Low, new: null}
+    project_events:
+    - {code: PRJ-05, from: active, to: blocked, occurred_on: "2026-11-13"}
+    - {code: PRJ-06, from: active, to: done, occurred_on: "2026-11-12"}
+    - {code: PRJ-07, from: queued, to: active, occurred_on: "2026-11-13"}
+
+- as_of: "2026-11-30"
+  version: "1.6, as of 2026-11-30"
+  confirm_removals: false           # 1 of 12 projects removed
+  restore_risks: [R-27]             # the row comes back exactly as it was on 10-31
+  risks:
+    R-28: {status: Closed, status_changed: "2026-11-18", evidence: /evidence/R-28/}
+    R-05: {status: Open, status_changed: "2026-11-24"}
+    R-12: {likelihood: 2, rationale: "The November restore test stopped part-way; restores aren't proven yet."}
+    R-14: {project: PRJ-05}
+  add_risks:
+  - id: R-29
+    risk: "The notice of privacy practices and the access procedure don't yet reflect the 2026 Privacy Rule (compliance 2027-07-19)."
+    finding: ""
+    source: "Rule change: HIPAA Privacy Rule final rule, published 2026-11-19"
+    layer: Federal
+    origin: Rule change
+    where: Policy set
+    likelihood: 2
+    impact: 2
+    rationale: "Compliance is eight months out and both documents need board approval."
+    owner: Director of Operations
+    treatment: Mitigate
+    project: PRJ-12
+    target: "2027-05-28"
+    status: Open
+    status_changed: "2026-11-20"
+    evidence: /evidence/R-29/
+  projects:
+    PRJ-08: {state: Active, started: "2026-11-23"}
+    PRJ-05: {risks: "R-13, R-14"}     # PRJ-11's work folded in
+  remove_projects: [PRJ-11]
+  add_projects:
+  - id: PRJ-12
+    project: "2026 Privacy Rule updates: notice, access procedure, fee schedule"
+    risks: R-29
+    done_state: "Revised notice and access procedure approved and posted; fee schedule posted; staff briefed"
+    owner: Director of Operations
+    planned_months: 3
+    state: Queued
+    started: null
+    blocked_on: null
+    blocked_item_owner: null
+    blocked_since: null
+    closed: null
+    evidence: /evidence/PRJ-12/
+  add_calendar:
+  - {item: "Access review, quarterly (from R-01)", cadence: Quarterly, next_due: "2026-11-30",
+     owner: Director of Operations, record: Access review log}
+  expected:
+    counts: {risks: 29, projects: 11, calendar: 10}
+    risk_events:
+    - {code: R-05, kind: reopened, occurred_on: "2026-11-24", old: Moderate, new: Moderate}
+    - {code: R-12, kind: rescored, occurred_on: "2026-11-30", old: Moderate, new: High}   # Status changed didn't move: the as-of date
+    - {code: R-27, kind: restored, occurred_on: "2026-11-30", old: null, new: Low}
+    - {code: R-28, kind: closed, occurred_on: "2026-11-18", old: Moderate, new: Moderate}
+    - {code: R-29, kind: opened, occurred_on: "2026-11-20", old: null, new: Moderate}
+    project_events:
+    - {code: PRJ-08, from: queued, to: active, occurred_on: "2026-11-23"}
+    - {code: PRJ-11, from: queued, to: removed, occurred_on: "2026-11-30"}
+    - {code: PRJ-12, from: null, to: queued, occurred_on: "2026-11-30"}
+
+reports:    # monthly_report.compute(year, month, today=...) after the listed imports, with that report's
+            # incidents_seed (built from profile.incidents: opened_on <= today; closed_on kept only if <= today) POSTed first
+- month: "2026-10"
+  imports: ["2026-10-31"]
+  today: "2026-11-04"
+  expected:
+    stale_warning: false
+    work_plan: {done_this_month: 1, done_before: 2, active: 2, blocked: 1, remaining: 5}
+    pace: {projected_finish: "2027-03", planned_finish: "2027-03", on_plan: true, months_over_plan: 0, section_2_2_notice: false, paused_by_incident: false}
+    incidents: {count: 1, open: 0, queue_paused_business_days: 1, items: [{code: INC-02, opened_on: "2026-10-09", closed_on: "2026-10-09", paused_queue: true}]}   # opened and closed 10-09
+- month: "2026-11"
+  imports: ["2026-10-31", "2026-11-13"]
+  today: "2026-12-02"
+  expected:
+    stale_warning: true             # last import 11-13: more than a week before the month ended
+    incidents: {count: 0, open: 0, queue_paused_business_days: 0, items: []}
+- month: "2026-11"
+  imports: ["2026-10-31", "2026-11-13", "2026-11-30"]
+  today: "2026-12-02"
+  expected:
+    stale_warning: false
+    work_plan: {done_this_month: 1, done_before: 3, active: 2, blocked: 2, remaining: 3}
+    blocked:
+    - {code: PRJ-04, waited_business_days: 33, over: true}    # since 10-12; Veterans Day and Thanksgiving excluded
+    - {code: PRJ-05, waited_business_days: 10, over: false}   # exactly at the 10-day bracket: not over
+    pace: {projected_finish: "2027-05", planned_finish: "2027-03", on_plan: false, months_over_plan: 2, section_2_2_notice: true, paused_by_incident: false}
+    incidents: {count: 0, open: 0, queue_paused_business_days: 0, items: []}   # INC-03 is discovered 12-07, after this report
+    register:
+      closed: {count: 2, codes: "R-11, R-28"}
+      opened: {count: 2, codes: [R-05, R-29]}    # opened + reopened; a restore is not an opening
+      rescored: {count: 1}
+      open_now: {count: 14, by_severity: {High: 2, Moderate: 7, Low: 5}}
+      closed_to_date: {count: 15, of: 29}
+    calendar_due: ["Access review, quarterly (from R-01)"]

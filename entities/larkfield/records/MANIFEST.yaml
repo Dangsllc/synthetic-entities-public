@@ -1,0 +1,132 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic
+  test data for compliance tooling. It is not based on any real organization. Its name, sites, people, systems,
+  vendors and findings are made up, and any resemblance to an actual organization, place or person is coincidental.
+  No engagement described here took place.'
+entity: larkfield
+split: dev
+hash: 'sha256 over each dev file in name order: ''<entity>/<kind>/<file name>'' then its bytes'
+kinds:
+  consent_part2:
+    files: 192
+    sha256: 7167c93b673e7ace9a505c8ac678b8f6b7df907cbeeec16a39e6d675fde4d093
+    cases:
+      control:patient_request_purpose: 6
+      control:plain: 7
+      control:sufficient_expiration:event_expiration: 14
+      control:sufficient_expiration:purpose_event_expiration: 14
+      control:sufficient_purpose:narrow_purpose: 14
+      control:sufficient_purpose:specific_purpose: 14
+      control:tpo_single_consent: 7
+      defect:counseling_notes_combined: 3
+      defect:expiration_before_signature: 3
+      defect:expired: 3
+      defect:expired_before_release: 3
+      defect:insufficient_expiration:discretion_expiration: 14
+      defect:insufficient_expiration:no_event_expiration: 14
+      defect:insufficient_purpose:no_purpose: 14
+      defect:insufficient_purpose:wider_purpose: 14
+      defect:revoked: 3
+      defect:revoked_before_release: 3
+      missing:discloser: 3
+      missing:expiration: 3
+      missing:information_description: 3
+      missing:patient_name: 3
+      missing:purpose: 3
+      missing:recipient: 3
+      missing:revocation_statement: 3
+      missing:signature: 3
+      missing:signature_date: 3
+      missing_tpo:hipaa_redisclosure_statement: 3
+      missing_tpo:redisclosure_statement: 3
+      missing_tpo:refusal_consequences_statement: 3
+      multi_missing: 6
+    defects:
+      2.31(a)(5): 28
+      2.31(a)(7): 28
+      2.31(b)(2): 3
+      2.31(c)(1): 9
+      2.31(c)(3): 6
+    missing_elements:
+      2.31(a)(1): 3
+      2.31(a)(10)(i): 3
+      2.31(a)(10)(ii): 3
+      2.31(a)(2): 6
+      2.31(a)(3): 3
+      2.31(a)(4)(i): 3
+      2.31(a)(4)(iii): 3
+      2.31(a)(5): 6
+      2.31(a)(6): 6
+      2.31(a)(7): 6
+      2.31(a)(8): 3
+      2.31(a)(9): 6
+  access_request:
+    files: 22
+    sha256: 67a98dc1b91890a347f6c9e5f61360ac84bbfb50a0bfaa543b2d8e15076cd282
+    cases:
+      access:extension_beyond_max: 2
+      access:extension_late: 2
+      access:late: 2
+      access:open_overdue: 2
+      access:second_extension: 2
+      control:on_time: 3
+      control:open_within: 3
+      control:placeholder_identifier_stored: 3
+      control:valid_extension: 3
+    defects:
+      164.524(b)(2)(ii): 1
+      164.524(b)(2)(ii)(A): 1
+      164.524(b)(2)(ii)(A)@2027-07-19: 1
+      164.524(b)(2)(ii)(B): 1
+      164.524(b)(2)(ii)(B)@2027-07-19: 1
+      164.524(b)(2)(ii)@2027-07-19: 1
+  disclosure_log:
+    files: 23
+    sha256: 2ba3529f4f95171b31f02c6ed0660003cece8c19e6d631be1e184d989098da08
+    cases:
+      disclosure:part2_kept_exclusions: 2
+      disclosure:part2_miscoded: 1
+      notice:control:statement_1_copy: 12
+      notice:control:statement_1_explanation: 1
+      notice:control:statement_2_explanation: 1
+      notice:part2_consent_scope_missing: 2
+      notice:part2_notice_incomplete:2.32(a)(1)(i): 1
+      notice:part2_notice_incomplete:2.32(a)(1)(ii): 1
+      notice:part2_notice_incomplete:2.32(a)(1)(iii): 1
+      notice:part2_notice_missing: 1
+    defects:
+      2.32(a): 1
+      2.32(a)(1)(i): 1
+      2.32(a)(1)(ii): 1
+      2.32(a)(1)(iii): 1
+      2.32(b): 2
+  disclosure_suspension:
+    files: 0
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    cases: {}
+  accounting_request:
+    files: 9
+    sha256: 576f9d892f525674f610d7c6b0d55ace9255074f2095608f2e7bcad4218802ed
+    cases:
+      accounting:part2_consent_ehr: 1
+      accounting:part2_kept_exclusions: 1
+      accounting:part2_miscoded: 1
+      accounting:part2_missing_element: 1
+      accounting:part2_notices: 3
+      accounting:part2_tpo: 1
+      accounting:part2_window: 1
+  privacy_incident:
+    files: 12
+    sha256: 254dc111fcc1f3bf59cbfbf080e48947e6c375273ce26a00a6ff0251776168d9
+    cases:
+      incident:ca_30_before: 1
+      incident:due_60_after: 1
+      incident:encryption_unknown: 1
+      incident:hhs_499: 1
+      incident:hhs_500: 1
+      incident:key_compromised: 1
+      incident:le_oral: 1
+      incident:media_501: 1
+      incident:other_state: 1
+      incident:paper_three_states: 1
+      incident:possible_same_entity: 1
+      incident:secured_device: 1

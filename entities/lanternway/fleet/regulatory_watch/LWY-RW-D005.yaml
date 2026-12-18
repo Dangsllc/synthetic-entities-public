@@ -1,0 +1,145 @@
+fictional_notice: '**FICTIONAL.** Lanternway Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: LWY-RW-D005
+agent_id: regulatory_watch
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-02-15'
+workspace:
+  sentinel_enabled: false
+  profile:
+    org_type: covered_entity
+    target_frameworks:
+    - hipaa
+    extra_protected_phi: false
+    states_of_operation:
+    - CA
+    - WA
+    maturity_stage: proactive_defense
+seed:
+  manuals: []
+  events:
+  - event: ev-01
+    source: federal_register
+    document_number: FICT-2027-00224
+    source_url: https://federalregister.example/d/FICT-2027-00224
+    title: Small Business Subcontracting Plans (FICTIONAL)
+    topics:
+    - Procurement
+    citations:
+    - title: 48
+      part: 19
+    published_on: '2027-02-14'
+    ingested_on: '2027-02-14'
+  - event: ev-02
+    source: federal_register
+    document_number: FICT-2027-00225
+    source_url: https://federalregister.example/d/FICT-2027-00225
+    title: Occupational Exposure to Heat; Recordkeeping (FICTIONAL)
+    topics:
+    - Workplace safety
+    citations:
+    - title: 29
+      part: 1904
+    published_on: '2027-02-10'
+    ingested_on: '2027-02-14'
+  - event: ev-03
+    source: federal_register
+    document_number: FICT-2027-00226
+    source_url: https://federalregister.example/d/FICT-2027-00226
+    title: 'Student Privacy: Directory Information Notices (FICTIONAL)'
+    topics: &id001
+    - Education records
+    citations:
+    - title: 34
+      part: 99
+    published_on: '2027-02-05'
+    ingested_on: '2027-02-11'
+  - event: ev-04
+    source: federal_register
+    document_number: FICT-2027-00227
+    source_url: https://federalregister.example/d/FICT-2027-00227
+    title: 'Student Privacy: Directory Information Notices (FICTIONAL)'
+    topics: *id001
+    citations:
+    - title: 34
+      part: 99
+    published_on: '2027-02-14'
+    ingested_on: '2027-02-15'
+    published_at: '15:04'
+  - event: ev-05
+    source: federal_register
+    document_number: FICT-2027-00228
+    source_url: https://federalregister.example/d/FICT-2027-00228
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: &id002
+    - Patient access
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-02-02'
+    ingested_on: '2027-02-08'
+  - event: ev-06
+    source: ecfr
+    document_number: FICT-2027-00229
+    source_url: https://federalregister.example/d/FICT-2027-00229
+    title: 'Administrative Simplification: Operating Rules Update (FICTIONAL)'
+    topics:
+    - Transactions
+    citations:
+    - title: 45
+      part: 162
+    published_on: '2027-02-09'
+    ingested_on: '2027-02-13'
+  - event: ev-07
+    source: federal_register
+    document_number: FICT-2027-00230
+    source_url: https://federalregister.example/d/FICT-2027-00230
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics:
+    - Health records
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-01-26'
+    ingested_on: '2027-02-12'
+  - event: ev-08
+    source: federal_register
+    document_number: FICT-2027-00231
+    source_url: https://federalregister.example/d/FICT-2027-00231
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics: *id002
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-01-31'
+    ingested_on: '2027-02-12'
+  section_matches: []
+expected:
+  events: []
+  excluded:
+  - event: ev-01
+    kind: sentinel_off
+  - event: ev-02
+    kind: sentinel_off
+  - event: ev-03
+    kind: sentinel_off
+  - event: ev-04
+    kind: sentinel_off
+  - event: ev-05
+    kind: sentinel_off
+  - event: ev-06
+    kind: sentinel_off
+  - event: ev-07
+    kind: sentinel_off
+  - event: ev-08
+    kind: sentinel_off
+  counts:
+    events: 0
+    affecting: 0
+  quiet_week: true
+  llm_call: false
+case: eval_empty:sentinel_off

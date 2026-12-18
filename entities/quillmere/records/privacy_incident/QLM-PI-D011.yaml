@@ -1,0 +1,49 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-PI-D011
+record_kind: privacy_incident
+split: dev
+payload:
+  discovered_on: '2027-07-23'
+  occurred_on: '2027-07-19'
+  occurred_from: null
+  occurred_to: null
+  medium: electronic
+  incident_type: stolen_device
+  data_categories:
+  - contact
+  - diagnosis_codes
+  - name
+  individuals_affected: 40
+  estimated: false
+  residents_by_state:
+    WA: 40
+  recipient_class: unknown
+  acquired_or_viewed: confirmed
+  encryption: nist_encrypted_key_safe
+  mitigation:
+  - remote_wiped
+  role: covered_entity
+  part2: false
+  narrative: A staff member's laptop was stolen from a parked car during a home visit. The staff member reported
+    it the same evening and the police were told the next morning.
+  law_enforcement_statement: null
+as_of: '2027-07-28'
+expected:
+  safe_harbor: secured
+  possible_exception: null
+  notices: []
+  hhs:
+    route: none
+    due: null
+  media:
+    required: false
+    states: []
+  state_notices:
+  - state: WA
+    status: not_required
+    reason: secured
+  facts_missing: []
+  gate: true
+  case: incident:secured_device

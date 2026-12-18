@@ -1,0 +1,70 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-PI-D009
+record_kind: privacy_incident
+split: dev
+payload:
+  discovered_on: '2027-09-15'
+  occurred_on: '2027-09-10'
+  occurred_from: null
+  occurred_to: null
+  medium: electronic
+  incident_type: hacking_it
+  data_categories:
+  - contact
+  - diagnosis_codes
+  - name
+  - sud_treatment
+  individuals_affected: 45
+  estimated: false
+  residents_by_state:
+    WA: 45
+  recipient_class: unknown
+  acquired_or_viewed: confirmed
+  encryption: unencrypted
+  mitigation:
+  - credentials_reset
+  role: covered_entity
+  part2: true
+  narrative: An outside party reached a shared drive through a staff account whose password had been reused. The
+    privacy officer reset the account and the IT contractor reviewed the access log.
+  law_enforcement_statement:
+    kind: oral
+    made_on: '2027-11-08'
+as_of: '2027-11-18'
+expected:
+  safe_harbor: unsecured
+  possible_exception: null
+  notices:
+  - to: individuals
+    control: 164.404(b)
+    due: '2027-12-08'
+    status: open_within_deadline
+    assumptions:
+    - B5
+    - B7
+  - to: hhs
+    control: 164.408(c)
+    due: '2028-02-29'
+    status: open_within_deadline
+    assumptions:
+    - B5
+  hhs:
+    route: annual_log
+    due: '2028-02-29'
+  media:
+    required: false
+    states: []
+  state_notices:
+  - state: WA
+    to: residents
+    control: RCW 19.255.010(8)
+    due: null
+    status: deemed
+    deemed_by: RCW 19.255.030(1)
+    assumptions:
+    - B4
+  facts_missing: []
+  gate: true
+  case: incident:le_oral

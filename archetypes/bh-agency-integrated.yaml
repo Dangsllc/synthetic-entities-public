@@ -1,0 +1,64 @@
+# Segment pattern: community behavioral health agency with integrated primary care (ops leader carries compliance).
+# Generalized from the Quillmere fixture; segment patterns only. FICTIONAL.
+slug: bh-agency-integrated
+title: Community behavioral health agency with integrated primary care
+constant_practices:
+  - One operations leader carries compliance, privacy officer and security officer on paper, alongside facilities and billing; no compliance officer
+  - Nonprofit with several small sites plus telehealth
+  - Revenue mixes Medicaid managed care (MCO contracts with flow-down terms), a county behavioral health contract and a federal grant (2 CFR 200)
+  - A security risk analysis, policy set and incident response plan exist but were written years ago and cite HIPAA only
+  - Vendors are managed by inventory, with agreements arriving ad hoc
+  - Annual security training runs, with completion below full
+  - Clinicians and staff adopt tools on their own, including AI features inside existing tools
+size_range: {staff: [40, 150], sites: [2, 6]}
+toggles:
+  - id: peer_services
+    description: Peer specialists supervised by a peer services lead (state certification and supervision records)
+    default: true
+    turns_on: {regimes: [state-peer-supervision], documents: [peer-supervision-procedure], vendors: []}
+  - id: part2_recipient
+    description: Receives SUD records from a Part 2 program under patient consent (the agency does not provide SUD treatment)
+    default: true
+    turns_on: {regimes: [part2-recipient], documents: [intake-referral-procedure, received-referral-cover-sample], vendors: [fax-to-email service]}
+  - id: web_intake_form
+    description: Public website with an appointment-request form and an advertising or analytics tag
+    default: true
+    turns_on: {regimes: [state-consumer-health-data], documents: [website-form-snapshot], vendors: [website host and marketing contractor]}
+documents:
+  - {id: vendor-inventory, title: Vendor and business associate inventory}
+  - {id: it-contractor-baa, title: Business associate agreement with the IT contractor}
+  - {id: release-policy, title: Release of health care information policy}
+  - {id: clinical-records-policy, title: Clinical records policy}
+  - {id: intake-referral-procedure, title: Incoming referrals and outside records procedure}
+  - {id: received-referral-cover-sample, title: Sample cover sheet of a referral received from a Part 2 program}
+  - {id: incident-response-plan, title: Incident response plan with exercise record}
+  - {id: peer-supervision-procedure, title: Peer specialist supervision procedure}
+  - {id: security-training-plan, title: Security and privacy awareness training plan}
+  - {id: sanctions-policy-and-log, title: Sanctions policy with sanctions and privacy incident logs}
+  - {id: website-form-snapshot, title: Website contact form and tag configuration snapshot}
+  - {id: reminder-templates, title: Appointment reminder text templates (new vendor intake)}
+vendors:
+  - {role: ehr, generic_name: cloud EHR}
+  - {role: billing, generic_name: practice-management and billing vendor}
+  - {role: it, generic_name: IT managed services contractor}
+  - {role: office-suite, generic_name: cloud email and office suite}
+  - {role: telehealth, generic_name: telehealth platform}
+  - {role: fax, generic_name: fax-to-email service}
+  - {role: shredding, generic_name: document shredding company}
+  - {role: transcription, generic_name: transcription service}
+  - {role: ai-addon, generic_name: AI note-summary feature (add-on inside an existing tool)}
+  - {role: web, generic_name: website host and marketing contractor}
+  - {role: reminders, generic_name: appointment-reminder texting service}
+  - {role: payroll, generic_name: payroll provider}
+typical_gaps:
+  - {id: phi-vendors-no-baa, description: Vendors that hold PHI (fax, shredding, transcription, AI add-on) have no business associate agreement}
+  - {id: web-form-pixel, description: Website intake form and advertising pixel send health information outside HIPAA's PHI exemption (state consumer health data law)}
+  - {id: part2-records-unidentified, description: Part 2 records received under consent are filed with general records, so the limits that travel with them cannot be applied}
+  - {id: irp-never-exercised, description: Incident response plan has never been walked through and lacks the state AG notice and the non-PHI clock}
+  - {id: policies-not-mapped-to-state, description: Privacy and records policies are dated and cite HIPAA only; not mapped to the state health information law or licensing chapter}
+  - {id: peer-supervision-scattered, description: Peer supervision hours and sign-off are kept in separate places}
+  - {id: training-no-phishing, description: Training lacks a phishing component and completion is below full}
+  - {id: sanctions-undocumented, description: Sanctions applied but not recorded in the sanctions log}
+  - {id: reminder-texts-name-service, description: Appointment reminder texts name the type of visit}
+  - {id: shadow-ai, description: AI feature switched on inside an existing tool without review}
+  - {id: physical-and-device, description: Typical observed items, such as unlocked screens, unverified laptop encryption, unenforced MFA, unmanaged devices}

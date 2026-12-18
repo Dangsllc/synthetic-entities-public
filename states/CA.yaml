@@ -1,0 +1,213 @@
+# California overlay. FICTIONAL-library fixture data, not legal advice.
+# Every cite is UNVERIFIED (verified: false) until the maintainer checks it.
+# Provenance: [KB] = read from a file in the reference platform's knowledge base (path under `sources`);
+#             [WEB]  = from a web search/page summary (leginfo.legislature.ca.gov returned 403 to the fetcher,
+#                      so web text came via california.public.law or search summaries, not the official site).
+# This posture (CA as a protective, shield-law state) moves with legislation and federal action; re-verify before use.
+code: CA
+name: California
+
+confidentiality_statute:
+  name: Confidentiality of Medical Information Act (CMIA)
+  cite: "Cal. Civ. Code 56 et seq. (56-56.37)"
+  summary: >-
+    [KB] Applies to providers of health care, plans and contractors; 56.10(a) bars disclosure
+    without authorization; 56.06 deems certain data businesses and health apps to be providers.
+    the reference platform's wiki says it is more stringent than HIPAA and has a private right of action (README, not statute text).
+  verified: false
+
+minor_consent:
+  age: 12
+  scope: >-
+    [WEB] Minor 12+ may consent to outpatient mental health treatment/counseling and residential
+    shelter services if, in the professional's opinion, mature enough to participate intelligently
+    (H&S 124260; Fam. Code 6924 aligned from 2024-07-01 via AB 665). Parent/guardian involvement
+    is expected unless the professional finds involvement inappropriate (exact exception wording
+    not confirmed). Minors cannot consent to psychotropic drugs or psychosurgery under 6924(f)
+    without a parent. Medi-Cal carve-out under W&I 14029.8 reported by one source; not verified.
+    [KB] CMIA 56.05(s) cross-references Fam. Code 6924-6930 and H&S 121020 and 124260 as "sensitive services".
+  cite: "Cal. Health & Safety Code 124260; Cal. Fam. Code 6924"
+  verified: false
+
+parent_access_rule:
+  summary: >-
+    [WEB] H&S 123115(a): a minor's representative (parent) has no right of access to records the
+    minor may inspect under 123110 (i.e. care the minor lawfully consented to), and a provider may deny
+    a parent's request if access would harm the provider's relationship with the minor or the minor's
+    safety or psychological well-being (not liable absent bad faith). Access is also barred for records
+    of services under Fam. Code 6924-6930 and H&S 121020, 124260 obtained at or above the consent age.
+    [KB] CMIA 56.106(d) preserves the psychotherapist's 123115(a) authority to deny a parent's request.
+    Posture: a minor's own consented care, including gender-identity-related mental health care, is
+    substantially protected from parental access.
+  cite: "Cal. Health & Safety Code 123115; 123110; Cal. Civ. Code 56.106(d), 56.05(s)"
+  verified: false
+
+shield_law:
+  exists: true
+  summary: >-
+    [KB] CMIA 56.109(a)-(c): providers, plans and contractors shall not release medical information
+    about gender-affirming health or mental health care (or a person allowing a child to receive it) in
+    response to subpoenas/requests, including foreign subpoenas, based on another state's law that
+    interferes with the right to such care or creates civil or criminal liability for it, and shall not
+    cooperate with out-of-state agencies or (to the extent federal law permits) federal law enforcement
+    on lawful-in-California care; exceptions for California criminal investigations and licensure/accreditation
+    audits (56.109(d)-(e)). 56.108 is the parallel provision for abortion; 56.110 restricts EHR/HIE sharing
+    for abortion data. [WEB] SB 107 (2022, eff. 2023-01-01) amended Fam. Code 3421/3424, added 3453.5,
+    Pen. Code 819 and amended 1326 (jurisdiction, non-enforcement of out-of-state removal laws, law
+    enforcement non-cooperation); operative text of the subpoena provisions not retrieved. Which bill
+    enacted 56.109 was not confirmed from the reference platform's file. Shield statutes are contested and subject to federal
+    preemption/enforcement risk, and the posture moves.
+  cite: "Cal. Civ. Code 56.109; SB 107 (Stats. 2022); Cal. Fam. Code 3421, 3424, 3453.5; Cal. Pen. Code 819, 1326"
+  verified: false
+
+sensitive_ehr_rule:
+  summary: >-
+    [KB] CMIA 56.101(c) (AB 352 per lead's brief, bill number not shown in the reference platform's file): a business
+    under 56.06 that electronically stores medical information on sensitive services on behalf of a provider,
+    plan, contractor or employer must by 2024-07-01 build capabilities to limit user access, block disclosure
+    to persons outside California, segregate, and auto-disable out-of-state access for information on
+    gender-affirming care, abortion and abortion-related services, and contraception. Caveat: 56.101(c)(4)
+    says the subdivision does not apply to a contractor, plan or provider of health care as defined in 56.05,
+    so the duty falls on EHR-hosting businesses (the EHR vendor), not directly on the clinic. A clinic
+    would still depend on the vendor meeting it. 56.101(b) separately requires EHRs to preserve integrity
+    and keep an automatic audit trail of changes. 56.110(d) gives a safe-harbor for 56.110 compliance
+    efforts until 2027-01-31 (abortion data only).
+  cite: "Cal. Civ. Code 56.101(b)-(c), 56.110"
+  verified: false
+
+breach:
+  window_days: 30
+  ag_notice:
+    required: true
+    threshold: 500        # more than 500 California residents; sample copy of notice
+    window_days: 15       # calendar days after notifying consumers
+    method: "electronic submission of a single sample notice copy to the AG"
+  phi_follows_hipaa: true   # HIPAA covered entity deemed to meet content rule in 1798.82(d) if it complies with HITECH 13402(f); rest of section still applies
+  cite: "Cal. Civ. Code 1798.82(a)(2)(A), (e), (f); also Health & Safety Code 1280.15 for licensed facilities (not in the reference platform, unverified)"
+  summary: >-
+    [KB] ca_breach_notice.json: disclosure within 30 calendar days of discovery or notification
+    (a)(2)(A); 1798.82(f) sample copy to AG for more than 500 CA residents within 15 calendar days of
+    notifying consumers; (e) HIPAA covered entities deemed compliant with (d) content if complying
+    with HITECH 13402(f), but not exempt from other provisions. "Medical information" defined in (i)(2).
+    The 30-day window reflects the version in the reference platform's file (a recent amendment); older sources said "most expedient time".
+  verified: false
+
+consumer_health_data_law:
+  name: CCPA/CPRA (no separate consumer-health-data statute identified); CMIA 56.05/56.06 extend to mental-health and reproductive/sexual-health digital services
+  cite: "Cal. Civ. Code 1798.100 et seq.; 1798.145(c), 1798.146; Cal. Civ. Code 56.05, 56.06"
+  summary: >-
+    [KB] CCPA 1798.145(c)(1) and 1798.146 exempt CMIA medical information and HIPAA PHI, and providers
+    governed by CMIA or covered entities, from the CCPA. CCPA "business" (1798.140(d)) means a
+    for-profit entity; CCPA regs 7001(v) say many nonprofits are "nonbusinesses". Net: a nonprofit
+    HIPAA-covered clinic is largely outside CCPA, but non-PHI data (website visitors, donors, marketing
+    lists) is not automatically outside it if the entity is a "business"; for a nonprofit it is likely
+    not. CMIA 56.05 defines "mental health application information" and "reproductive or sexual health
+    application information" for digital services. No WA My Health My Data analogue confirmed.
+  verified: false
+
+web_privacy_law:
+  name: California Consumer Privacy Act (CCPA, as amended by CPRA) and CCPA regulations
+  cite: "Cal. Civ. Code 1798.100-1798.199.100; Cal. Code Regs. tit. 11, 7000-7304"
+  summary: >-
+    [KB] Applies to for-profit "businesses" meeting thresholds (1798.140(d)); regs 7001(v) treat many
+    nonprofits as nonbusinesses. Entities and data under CMIA/HIPAA are carved out by 1798.145(c) and 1798.146.
+    Threshold figures for "business" were not extracted. Applicability to a given fictional entity depends on
+    its tax status.
+  verified: false
+
+telehealth_rule:
+  summary: >-
+    [WEB] Bus. & Prof. Code 2290.5 defines telehealth modalities and requires the provider to obtain and
+    document patient consent before first telehealth service (consent need not be repeated for later
+    visits per Board of Psychology summary of the 2014 version). Section amended again by Stats. 2025
+    ch. 413; what changed was not retrieved. Provider must be licensed in California for CA patients.
+  cite: "Cal. Bus. & Prof. Code 2290.5"
+  verified: false
+
+licensing_agency:
+  name: California Department of Health Care Services (DHCS)
+  bh_rules_cite: "Cal. Health & Safety Code 11832, 11834.01, 11834.30 (SUD facility licensing; chapter numbering conflicts between sources); DHCS Behavioral Health Information Notices"
+  note: >-
+    [WEB] DHCS has sole authority to license residential SUD treatment facilities. Outpatient/community
+    mental health programs are governed through county behavioral health plans and Medi-Cal certification,
+    and some facility types through the Department of Social Services or Public Health; this was not researched.
+    Title 9 CCR chapters for SUD licensing not confirmed.
+  verified: false
+
+access_deadline_days:
+  days: 15
+  unit: calendar days; the last day rolls forward past a weekend or CCP 135 judicial holiday (2026-12-16, adopted)
+  inspection_unit: weekdays; holiday list open (2026-12-16, pinned, confirmed false)
+  inspection_confirmed: false
+  holidays: >-
+    CCP 135 judicial holidays, observed (Gov. Code 6701(a) Sunday to Monday for Jan 1, Feb 12, Mar 31, Jul 4, Nov 11,
+    Dec 25; 6701(b) Nov 11 Saturday to Friday): Jan 1, 3rd Mon Jan, Feb 12, 3rd Mon Feb, Mar 31, last Mon May, Jun 19,
+    Jul 4, 1st Mon Sep, 4th Fri Sep, Nov 11, Thanksgiving and the day after, Dec 25. Mirrors the reference platform's
+    records_rules.ca_judicial_holidays; tools/gen_records.py ca_judicial_holidays. Not modelled:
+    days the President appoints, Judicial Council alternative days.
+  inspection_working_days: 5
+  extension: null         # 123110 has no extension or delay provision for inspection or copies (text read 2026-12-14)
+  controls: {inspect: "HSC 123110(a)", copy: "HSC 123110(b)(1)"}   # codes used in D8 access_request labels
+  cite: "Cal. Health & Safety Code 123110(a), (b)(1)"
+  summary: >-
+    [WEB] 123110(a): inspection within five working days after receipt of a written request; (b)(1)
+    copies transmitted within 15 days. Summary route under 123130 (10 working days) is separate.
+    [KB] CMIA 56.07(c) cross-references 123110. HIPAA 30-day limit also applies; the stricter governs.
+    Text read from california.public.law, not the official site.
+    [WEB, 2026-12-14] Re-read for D8 (page "updated Jan. 1, 2024"): (a) "within five working days after receipt of
+    the request"; (b)(1) "transmitted within 15 days after receiving the request"; no extension provision anywhere in
+    123110; 123105 defines no "working days". Gov. Code 6700 (holidays) could not be retrieved, so D8 CA records avoid
+    any date that could be a CA holiday rather than rely on a list. D8 combines this with 164.524(b)(2) as WA does:
+    the earliest date governs, a tie names both controls, and with no CA extension no extension is available.
+    [maintainer, 2026-12-16] "adopt (b)(1), pin (a)": (b)(1) is 15 calendar days with the last day rolled past a
+    weekend or judicial holiday; (a) is five weekdays with the holiday list left open (confirmed: false). HIPAA's
+    164.524(b)(2)(i)@2027-07-19 15 days never rolls, so from 2027-07-19 a rolled CA day can only move extended_max.
+    D8 CA records still keep every window clear of possible holidays, so no current label depends on the roll.
+  verified: false
+
+medicaid_chw_benefit:
+  exists: true
+  summary: >-
+    [WEB] Medi-Cal covers community health worker services as a preventive service under SPA 22-0001
+    (approved 2022-07-26, effective 2022-07-01, 42 CFR 440.130(c)); medically necessary services, with
+    qualifying populations and provider qualifications set in DHCS All Plan Letter 22-016 (rev. 2023-09-18)
+    and later guidance (APL 24-006). Details on eligibility, rates and billing not read.
+  cite: "Medi-Cal State Plan Amendment 22-0001; DHCS APL 22-016; DHCS CHW page"
+  verified: false
+
+peer_supervision: null   # not researched; no CA file found in the reference platform's peer_supervision wiki checked
+
+harm_reduction:
+  supply_distribution_authorized: false
+  naloxone_standing_order: true
+  summary: >-
+    [WEB] Cal. Health & Safety Code 11364.7(a)(1) makes delivering or furnishing drug paraphernalia a misdemeanor
+    "except as authorized by law"; (a)(2) shields "a public entity, its agents, or employees" from prosecution for
+    distributing hypodermic needles or syringes to participants in exchange projects authorized by the public entity,
+    and other materials a local or state health department deems necessary to prevent communicable disease or
+    overdose. There is no general exemption for a private nonprofit acting on its own, hence false: a nonprofit's
+    protection depends on acting as an agent of a public entity or within a program authorized under H&S 121349.1
+    (CDPH or a city/county may authorize syringe exchange). Drug-checking equipment: CDPH says AB 2136 (eff.
+    2025-01-01) removed testing equipment from the paraphernalia definition (H&S 11014.5, not read). Naloxone: CDPH
+    issues a statewide standing order under Cal. Civ. Code 1714.22(c)(1)-(2) that community organizations (not
+    individuals) may apply to use; OTC naloxone no longer needs it but the order adds liability protection (CDPH pages
+    via search summaries; 1714.22 text NOT read, the fetcher got 404/TLS errors). 11364.7 and 121349.1 read from
+    california.public.law (mirrors leginfo; 11364.7 version updated 2025-01-01), not the official site.
+  cite: "Cal. Health & Safety Code 11364.7(a); 121349.1; 11014.5 (AB 2136, 2024); Cal. Civ. Code 1714.22(c)"
+  verified: false
+
+sources:
+  - "[WEB] https://california.public.law/codes/ca_health_and_safety_code_section_11364.7 ; https://california.public.law/codes/ca_health_and_safety_code_section_121349.1 ; https://www.cdph.ca.gov/Programs/CCDPHP/sapb/Pages/Naloxone-Standing-Order.aspx (search summary) ; https://www.cdph.ca.gov/Programs/CID/DOA/CDPH%20Document%20Library/AB-2136-Drug-Checking-DCL.pdf (search summary) (harm_reduction)"
+  - "private source note (not published)"
+  - "private source note (not published)"
+  - "private source note (not published)"
+  - "private source note (not published)"
+  - "private source note (not published)"
+  - "[KB] registers/ca_*.proposed.json exist but were not mined; unreviewed"
+  - "[WEB] https://california.public.law/codes/ca_health_and_safety_code_section_123110"
+  - "[WEB] https://california.public.law/codes/ca_health_and_safety_code_section_123115"
+  - "[WEB] https://www.dhcs.ca.gov/Documents/BHIN-24-046-Minor-Consent-to-Outpatient-Mental-Health-Treatment-or-Counseling.pdf ; https://www.dhcs.ca.gov/Documents/AB-665-FAQ.pdf ; https://california.public.law/codes/ca_health_and_safety_code_section_124260 (search summary)"
+  - "[WEB] https://legiscan.com/CA/text/SB107/id/2605932 ; https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/sb_107_wiener_sjud_29.10d_analysis_updated.pdf (SB 107, via search)"
+  - "[WEB] https://law.justia.com/codes/california/2020/code-bpc/division-2/chapter-5/article-12/section-2290-5/ ; https://psychology.ca.gov/laws_regs/ab809.html (older text of 2290.5; 2025 amendment not read)"
+  - "[WEB] https://www.dhcs.ca.gov/providers-partners/community-health-workers/ ; https://www.dhcs.ca.gov/formsandpubs/laws/Documents/SPA-22-0001-Approval.pdf"
+  - "[WEB] https://www.dhcs.ca.gov/providers-partners/facility-licensing/ ; https://www.dhcs.ca.gov/provgovpart/Documents/BHIN-25-003.pdf"

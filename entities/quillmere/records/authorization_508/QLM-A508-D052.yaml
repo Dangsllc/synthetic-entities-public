@@ -1,0 +1,47 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D052
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-0052
+mrn: MRN QLM-411788
+dob: '1992-01-26'
+requester:
+  token: REQUESTER-0048
+  role: outside requester
+recipient:
+  designation: family member named by the patient
+  org: ORG-0052
+purpose: So the recipient can help me keep my appointments
+form_fields:
+  information_description: Laboratory test results ordered by the clinic between 2026-01-21 and 2026-09-29
+  discloser: Quillmere Community Health, health information services
+  recipient: family member named by the patient (ORG-0052)
+  purpose: So the recipient can help me keep my appointments
+  expiration: This authorization expires on 2026-09-02
+  signature: signed by PATIENT-0052
+  signature_date: '2026-09-29'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+  redisclosure_statement: Information disclosed under this authorization may be redisclosed by the recipient and
+    may no longer be protected by federal privacy rules.
+dates:
+  signed: '2026-09-29'
+  received: '2026-10-14'
+  released: '2026-10-14'
+  expires: '2026-09-02'
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements: []
+  defects:
+  - code: 164.508(b)(2)(i)
+    kind: expiration_before_signature
+  deadline: null
+  assumptions: []
+  case: defect:expiration_before_signature
+  control: false

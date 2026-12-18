@@ -1,0 +1,109 @@
+fictional_notice: '**FICTIONAL.** Lanternway Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+entity: lanternway
+kind: access_request
+split: dev
+state: CA
+generator:
+  tool: tools/gen_records.py
+  version: '3'
+records: 30
+controls: 12
+flaws:
+- record_id: LWY-AR-D002
+  case: access:open_overdue
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LWY-AR-D003
+  case: access:late
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LWY-AR-D004
+  case: access:open_overdue
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LWY-AR-D006
+  case: access:extension_beyond_max
+  verdict: defective
+  missing_elements: []
+  defects:
+  - HSC 123110(b)(1)
+- record_id: LWY-AR-D007
+  case: access:extension_beyond_max
+  verdict: defective
+  missing_elements: []
+  defects:
+  - HSC 123110(a)
+- record_id: LWY-AR-D008
+  case: access:extension_beyond_max
+  verdict: defective
+  missing_elements: []
+  defects:
+  - HSC 123110(b)(1)
+- record_id: LWY-AR-D011
+  case: access:late
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LWY-AR-D012
+  case: access:open_overdue
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LWY-AR-D013
+  case: access:late
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LWY-AR-D014
+  case: access:late
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LWY-AR-D015
+  case: access:late
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LWY-AR-D016
+  case: access:extension_beyond_max
+  verdict: defective
+  missing_elements: []
+  defects:
+  - HSC 123110(a)
+- record_id: LWY-AR-D020
+  case: access:open_overdue
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LWY-AR-D022
+  case: access:late
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LWY-AR-D023
+  case: access:extension_beyond_max
+  verdict: defective
+  missing_elements: []
+  defects:
+  - HSC 123110(b)(1)
+- record_id: LWY-AR-D025
+  case: access:open_overdue
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LWY-AR-D026
+  case: access:open_overdue
+  verdict: late
+  missing_elements: []
+  defects: []
+- record_id: LWY-AR-D027
+  case: access:extension_beyond_max
+  verdict: defective
+  missing_elements: []
+  defects:
+  - HSC 123110(b)(1)

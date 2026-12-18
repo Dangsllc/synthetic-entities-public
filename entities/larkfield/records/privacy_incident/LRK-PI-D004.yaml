@@ -1,0 +1,66 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-PI-D004
+record_kind: privacy_incident
+split: dev
+payload:
+  discovered_on: '2027-05-09'
+  occurred_on: '2027-05-09'
+  occurred_from: null
+  occurred_to: null
+  medium: paper
+  incident_type: misdirected_disclosure
+  data_categories:
+  - contact
+  - diagnosis_codes
+  - name
+  - sud_treatment
+  individuals_affected: 1
+  estimated: false
+  residents_by_state:
+    WA: 1
+  recipient_class: covered_entity_or_ba
+  acquired_or_viewed: confirmed
+  encryption: not_applicable
+  mitigation:
+  - returned_destroyed_attested
+  role: covered_entity
+  part2: true
+  narrative: A summary meant for one recipient was sent to another by mistake. The recipient contacted the front
+    desk about it.
+  law_enforcement_statement: null
+as_of: '2027-05-26'
+expected:
+  safe_harbor: unsecured
+  possible_exception: 164.402-breach(1)(ii)
+  notices:
+  - to: individuals
+    control: 164.404(b)
+    due: '2027-07-08'
+    status: open_within_deadline
+    assumptions: &id001
+    - B5
+  - to: hhs
+    control: 164.408(c)
+    due: '2028-02-29'
+    status: open_within_deadline
+    assumptions: *id001
+  hhs:
+    route: annual_log
+    due: '2028-02-29'
+  media:
+    required: false
+    states: []
+  state_notices:
+  - state: WA
+    to: residents
+    control: RCW 19.255.010(8)
+    due: null
+    status: deemed
+    deemed_by: RCW 19.255.030(1)
+    assumptions:
+    - B4
+  facts_missing: []
+  gate: true
+  case: incident:possible_same_entity

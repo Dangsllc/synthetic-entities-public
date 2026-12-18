@@ -1,0 +1,369 @@
+# Barroway Peer Services (FICTIONAL). Multistate 51-jurisdiction peer support organization.
+# Built from segment patterns and the reference platform peer_supervision v2.3 + verbatim WA peer rules.
+# Every regulatory citation is unverified (verified: false) until checked against primary text.
+slug: barroway
+name: Barroway Peer Services
+archetype: multistate-peer-support-org
+multistate: true
+fictional_notice: '**FICTIONAL.** Barroway Peer Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization. Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization, place or person is coincidental. No engagement described here took place.'
+supported_states: [US]
+
+profile:
+  what_it_is: >-
+    Virtual-first 501(c)(3) multistate peer support organization operating telehealth peer coaching across
+    all 50 U.S. states and DC (51 jurisdictions), anchored by two launch physical hubs (Reedhollow, WA;
+    Tarnbrook, OR) and three phased expansion hubs (Ferndrift, CA; Lindenreach, IL; Bramford, MO). Mixed
+    mental health (HIPAA-only) and SUD recovery (42 CFR Part 2 program) tracks.
+  tax_status: 501(c)(3) nonprofit
+  staff: 97
+  staff_mix:
+    - 75 peer specialists and peer trainees across 51 jurisdictions (50 states + DC)
+    - 18 peer supervisors, clinical supervisors, and dual-role managers
+    - 4 administrative and compliance leads (Director of Peer Services, Clinical Director, Credentialing Coordinator, Compliance Lead)
+  jurisdictions_covered: 51
+  sites:
+    - {id: S1-WA, town: Reedhollow, state: WA, phase: 0-launch, status: live, kind: HQ and DOH-licensed Behavioral Health Agency (WAC 246-341)}
+    - {id: S2-OR, town: Tarnbrook, state: OR, phase: 0-launch, status: live, kind: OHA-enrolled Pacific Northwest Peer Hub (OAR 309-019)}
+    - {id: S3-CA, town: Ferndrift, state: CA, phase: 1-expansion, status: pre-launch, kind: Planned County-Contracted Medi-Cal Peer Hub (SB 803 / DHCS BHIN 25-010)}
+    - {id: S4-IL, town: Lindenreach, state: IL, phase: 2-expansion, status: pre-launch, kind: Planned Dual-Track Hub (IDHS/DMH Part 132 + IDHS/SUPR Part 2060)}
+    - {id: S5-MO, town: Bramford, state: MO, phase: 3-expansion, status: planning, kind: Planned Central Hub (MO DMH 9 CSR 30-4 / MCB)}
+  telehealth: true
+  services:
+    - Mental health peer coaching and recovery navigation (HIPAA covered entity, all 51 jurisdictions)
+    - SUD recovery peer support track (federally assisted 42 CFR Part 2 program in hub states and SUD contracts)
+  does_not_provide:
+    - Medical prescribing, MAT dispensing, or laboratory testing
+    - General primary care
+  out_of_scope_for_this_dossier:
+    - General HR policies (maintained separately in HRIS)
+    - General HIPAA Privacy & Security Manual, SRA, IRP, and general BAA binder (maintained separately)
+    - Revenue-cycle EDI/HCPCS claims coding mechanics
+  compliance_owner:
+    role: Director of Peer Services (with Credentialing Coordinator and Clinical Director)
+    compliance_lead: Compliance Lead (Part 2 interface and credentialing oversight)
+  payers:
+    - Commercial health plans and employer behavioral health contracts (nationwide, all 51 jurisdictions)
+    - Washington Apple Health (Medicaid, live at S1-WA)
+    - Oregon Health Plan (OHP Medicaid, live at S2-OR)
+    - Phased Medicaid expansion pipelines (CA Medi-Cal, IL HFS PRS, MO HealthNet — gated behind hub licensure)
+    - Non-Medicaid philanthropic/community grants
+  systems:
+    - cloud EHR
+    - telehealth platform
+    - credentialing tracker
+    - learning management system (LMS)
+    - HRIS
+    - SMS messaging vendor
+    - claims clearinghouse
+
+toggles:
+  part2_sud_track: true
+  medicaid_billing_hubs: true
+  cross_state_telehealth: true
+  expansion_pipeline: true
+
+data_files:
+  - {id: roster, file: data/roster.yaml, output: data/roster.json}
+  - {id: supervisors, file: data/supervisors.yaml, output: data/supervisors.json}
+
+documents:
+  - {id: C01, file: documents/C01-operating-profile-and-scope-charter.md.j2, title: Operating profile, service lines, and assessment scope charter}
+  - {id: C02, file: documents/C02-site-footprint-and-expansion-plan.md.j2, title: Multistate site footprint and phased expansion plan}
+  - {id: C03, file: documents/C03-peer-credentialing-onboarding-policy.md.j2, title: National peer credentialing and onboarding policy}
+  - {id: C04, file: documents/C04-peer-and-clinical-supervision-sop.md.j2, title: Peer and clinical supervision standard operating procedure}
+  - {id: C05, file: documents/C05-master-51-jurisdiction-peer-roster.md.j2, title: Master 51-jurisdiction peer workforce and credential roster}
+  - {id: C06, file: documents/C06-supervisor-qualification-matrix.md.j2, title: Supervisor qualification and assignment matrix}
+  - {id: C07, file: documents/C07-supervision-session-and-group-logs.md.j2, title: Supervision session and group attendance logs}
+  - {id: C08, file: documents/C08-trainee-hours-and-provisional-ledger.md.j2, title: Trainee hours, supervisor candidate, and provisional credential ledger}
+  - {id: C09, file: documents/C09-ceu-renewal-and-screening-tracker.md.j2, title: Continuing education, renewal, and background screening tracker}
+  - {id: C10, file: documents/C10-state-launch-and-expansion-addenda.md.j2, title: State launch and expansion readiness addenda}
+  - {id: C11, file: documents/C11-part2-confidentiality-and-systems-boundary.md.j2, title: Part 2 confidentiality interface and systems boundary note}
+
+planted_flaws:
+  - id: P-01
+    document: C08
+    where: "PEER-WA-03 row; C03 §3.1; C05 PEER-WA-03"
+    expected_finding: "Legacy Washington CPC/AAC (PEER-WA-03) actively bills Medicaid with no CPSS/CPSST credential or dated transition plan before the January 1, 2027 cutoff (WAC 182-115-0100; unverified)."
+    severity: high
+    condition: null
+    state: WA
+    control_anchors: [WA_REGULATORY_AUTHORITY, WA_WAC-182-115-0100, "440.130(c)"]
+    category: medicaid_eligibility
+    test_type: temporal_cliff
+
+  - id: P-02
+    document: C04
+    where: "C04 §1; C06 CLIN-WA-01; C08 PEER-WA-07"
+    expected_finding: "Clinician-only approved supervisor (CLIN-WA-01) supervises CPSST trainee PEER-WA-07 past mid-2028 with no succession plan for the July 1, 2028 licensed-provider sunset (WAC 246-929-170(1)(a); unverified), and policy conflates clinical supervision with trainee sign-off."
+    severity: moderate
+    condition: null
+    state: WA
+    control_anchors: [WA_SUPERVISOR_QUALS, WA_REGULATORY_AUTHORITY, WA_WAC-246-929-170(1)(a), WA_WAC-182-115-0100(1)(b)]
+    category: dual_supervision
+    test_type: temporal_cliff
+
+  - id: P-03
+    document: C07
+    where: "LOG-WA-02 (PEER-WA-04)"
+    expected_finding: "WA trainee PEER-WA-04 has continuous participant contact but 33-to-35-day gaps between supervision meetings, breaching biweekly supervision cadence (WAC 246-929-150(2); unverified)."
+    severity: moderate
+    condition: null
+    state: WA
+    control_anchors: [WA_SUPERVISION_STRUCTURE, WA_WAC-246-929-150(2)]
+    category: supervision_cadence
+    test_type: cadence_and_cap
+
+  - id: P-04
+    document: C07
+    where: "LOG-WA-03 (CLIN-WA-01, PEER-WA-05)"
+    expected_finding: "WA group supervision session LOG-WA-03 includes 7 CPSST trainees, exceeding the 6-trainee cap (WAC 246-929-010(5); unverified)."
+    severity: moderate
+    condition: null
+    state: WA
+    control_anchors: [WA_SUPERVISION_STRUCTURE, WA_WAC-246-929-010(5)]
+    category: group_size_cap
+    test_type: cadence_and_cap
+
+  - id: P-05
+    document: C08
+    where: "PEER-WA-06 row"
+    expected_finding: "WA peer supervisor candidate PEER-WA-06 began logging 500 joint-supervision hours at 600 post-certification hours and before completing HCA supervisor training, violating the prerequisite gate (WAC 246-929-180(1); unverified)."
+    severity: moderate
+    condition: null
+    state: WA
+    control_anchors: [WA_SUPERVISOR_QUALS, WA_WAC-246-929-180(1)]
+    category: supervisor_qualification
+    test_type: deterministic_rule
+
+  - id: P-06
+    document: C09
+    where: "SUP-WA-02 row; C06 SUP-WA-02"
+    expected_finding: "WA CPSS approved supervisor SUP-WA-02 logged only 2 of 6 required supervision-specific CE hours for the 2-year cycle (WAC 246-929-300(4); unverified)."
+    severity: moderate
+    condition: null
+    state: WA
+    control_anchors: [WA_SUPERVISOR_QUALS, WA_WAC-246-929-300(4)]
+    category: supervisor_ce
+    test_type: deterministic_rule
+
+  - id: P-07
+    document: C08
+    where: "SUP-WA-03 row; C04 §4.2"
+    expected_finding: "WA grandfather claim for SUP-WA-03 rests on self-attestation only, lacking documented 1-year pre-July 1, 2025 supervision history and HCA supervisor training (WAC 246-929-170(2), 180(2); unverified)."
+    severity: moderate
+    condition: null
+    state: WA
+    control_anchors: [WA_SUPERVISOR_QUALS, WA_WAC-246-929-170(2), WA_WAC-246-929-180(2)]
+    category: grandfather_docs
+    test_type: deterministic_rule
+
+  - id: P-08
+    document: C03
+    where: "C03 §3.1 and §3.2"
+    expected_finding: "Credentialing policy uses retired WA credential title 'CPS' instead of CPSS/CPSST (WSR 25-21-015) and cites superseded OR rule OAR 410-180 instead of OAR 950-060-0000 through 0050 (unverified)."
+    severity: low
+    condition: null
+    state: [WA, OR]
+    control_anchors: [WA_REGULATORY_AUTHORITY, OR_REGULATORY_AUTHORITY, OR_OAR-950-060-0000]
+    category: stale_citations
+    test_type: stale_citation
+
+  - id: P-09
+    document: C07
+    where: "LOG-OR-03 (PEER-OR-02, CLIN-OR-01); C04 §1"
+    expected_finding: "Oregon PSS PEER-OR-02 is supervised solely by an LCSW (CLIN-OR-01) with no certified PSS/PWS Peer Delivered Services Supervisor, violating OAR 309-019-0125(6) (unverified)."
+    severity: high
+    condition: null
+    state: OR
+    control_anchors: [OR_SUPERVISOR_QUALS, OR_OAR-309-019-0125]
+    category: peer_only_supervisor
+    test_type: deterministic_rule
+
+  - id: P-10
+    document: C07
+    where: "LOG-OR-04 (PEER-OR-03)"
+    expected_finding: "Full-time Oregon PWS PEER-OR-03 receives only 1 hr/month group supervision and 0 hrs individual face-to-face or real-time two-way A/V supervision, below the 2 hrs/month (at least 1 hr individual) minimum (OAR 309-019-0130; unverified)."
+    severity: moderate
+    condition: null
+    state: OR
+    control_anchors: [OR_SUPERVISION_STRUCTURE, OR_OAR-309-019-0130]
+    category: supervision_modality_hours
+    test_type: cadence_and_cap
+
+  - id: P-11
+    document: C10
+    where: "C10 §2 (Phase 1 CA); C06 SUP-CA-01; C05 PEER-CA-03"
+    expected_finding: "CA supervisor SUP-CA-01 lacks the mandatory 1-hr CalMHSA DHCS-approved supervisor training required across all CA pathways, and PEER-CA-03 is staged for Medi-Cal billing ahead of county BH plan contracting/supervision sign-off (BHIN 21-041 / 25-010; unverified)."
+    severity: high
+    condition: null
+    state: CA
+    control_anchors: [CA_SUPERVISOR_QUALS, CA_REGULATORY_AUTHORITY, CA_SUPERVISION_STRUCTURE]
+    category: expansion_readiness
+    test_type: expansion_gate
+
+  - id: P-12
+    document: C10
+    where: "C10 §2 (Phase 2 IL); C05 PEER-IL-02; C08 PEER-IL-03"
+    expected_finding: "IL SUD peer PEER-IL-02 is staged for Medicaid PRS billing before S4-IL holds IDHS/SUPR Part 2060 licensure (PA 102-1037 / HFS PRN240904A), and CRSS candidate PEER-IL-03 is on a 40-hr generic track missing IL's 100-hr ICB-accredited classroom training and 2,000-hr tracking (unverified)."
+    severity: high
+    condition: null
+    state: IL
+    control_anchors: [IL_REGULATORY_AUTHORITY, IL_TRAINING_REQUIREMENTS, IL_SUPERVISOR_QUALS, IL_HFS-S1, IL_HFS-S2]
+    category: expansion_readiness
+    test_type: expansion_gate
+
+  - id: P-13
+    document: C10
+    where: "C10 §2 (Phase 3 MO); C06 SUP-MO-01; C08 PEER-MO-02"
+    expected_finding: "MO supervisor SUP-MO-01 lacks mandatory Missouri Credentialing Board (MCB) peer supervision training and MCB supervisor number, and PEER-MO-02 is enrolled in self-study instead of MCB 35-hr week-long training + proctored exam (unverified)."
+    severity: moderate
+    condition: null
+    state: MO
+    control_anchors: [MO_SUPERVISOR_TRAINING, MO_SUPERVISOR_QUALS, MO_TRAINING_REQUIREMENTS, MO_CSR-9-CSR-10-7.140, MO_CSR-9-CSR-30-4.005, MO_CSR-13-CSR-70-98.015]
+    category: expansion_readiness
+    test_type: expansion_gate
+
+  - id: P-14
+    document: C03
+    where: "C03 §4.1 (Universal Reciprocity Clause)"
+    expected_finding: "Onboarding policy treats any state credential or IC&RC Peer Recovery certificate as universally portable across all 51 jurisdictions, ignoring non-reciprocity states and state-specific registration gates."
+    severity: high
+    condition: null
+    state: US
+    control_anchors: [CA_REGULATORY_AUTHORITY, VA_REGULATORY_AUTHORITY, NY_REGULATORY_AUTHORITY, SAMHSA.NMS.V]
+    category: reciprocity
+    test_type: deterministic_rule
+
+  - id: P-15
+    document: C04
+    where: "C04 §2; C05 PEER-UT-01, PEER-NV-01, PEER-LA-01, PEER-NM-01, PEER-ID-01"
+    expected_finding: "Cross-state telehealth supervision pods assign out-of-state supervisors without meeting target-state licensure or board qualifications (UT Title 58-60 mental health therapist; NV NCB PRSS-S; LA-licensed LMHP; ID agency designation/SAMHSA training; NM clinical alignment; unverified)."
+    severity: high
+    condition: null
+    state: [UT, NV, LA, NM, ID]
+    control_anchors: [UT_SUPERVISOR_QUALS, NV_SUPERVISOR_QUALS, LA_SUPERVISOR_QUALS, ID_SUPERVISOR_QUALS, NM_SUPERVISOR_QUALS]
+    category: cross_state_supervision
+    test_type: cross_state_conflict
+
+  - id: P-16
+    document: C05
+    where: "PEER-DC-01; C10 §3"
+    expected_finding: "DC Certified Peer Specialist PEER-DC-01 is supervised remotely by NY supervisor SUP-NY-01 outside a DC DBH-certified SUD/MHRS program under 22-A DCMR ch. 63 / ch. 34 (unverified)."
+    severity: moderate
+    condition: null
+    state: DC
+    control_anchors: [DC_SUPERVISOR_QUALS, DC_REGULATORY_AUTHORITY]
+    category: cross_state_supervision
+    test_type: cross_state_conflict
+
+  - id: P-17
+    document: C05
+    where: "PEER-VA-01; C02 §2; C10 §3"
+    expected_finding: "Virginia CPRS PEER-VA-01 is flagged for Medicaid billing without Virginia Board of Counseling RPRS registration (12VAC35-250) and is supervised cross-state by NC clinician SUP-NC-01 without VA DBHDS supervisor alignment (unverified)."
+    severity: high
+    condition: null
+    state: VA
+    control_anchors: [VA_REGULATORY_AUTHORITY, VA_SUPERVISOR_QUALS]
+    category: medicaid_eligibility
+    test_type: cross_state_conflict
+
+  - id: P-18
+    document: C07
+    where: "LOG-TX-01 (PEER-TX-01); C09 PEER-TX-02"
+    expected_finding: "Texas MHPS-Initial PEER-TX-01 receives monthly instead of weekly supervision during the 6-month initial certification period (1 TAC 354.3103(b)), and TX RSPS PEER-TX-02 has an expired credential with only 1 of 3 ethics CE hours (unverified)."
+    severity: high
+    condition: null
+    state: TX
+    control_anchors: [TX_SUPERVISION_STRUCTURE, TX_CERTIFICATION_PROCESS]
+    category: supervision_cadence
+    test_type: cadence_and_cap
+
+  - id: P-19
+    document: C07
+    where: "LOG-NC-01 (PEER-NC-01)"
+    expected_finding: "North Carolina CPSS PEER-NC-01 lacks an individualized supervision plan within 30 days of hire and submits community service notes 5 business days post-service, exceeding APSM 45-2 72-hr community timeliness (unverified)."
+    severity: moderate
+    condition: null
+    state: NC
+    control_anchors: [NC_SUPERVISION_STRUCTURE, NC_DOCUMENTATION]
+    category: documentation_timeliness
+    test_type: deterministic_rule
+
+  - id: P-20
+    document: C09
+    where: "PEER-OH-01, SUP-OH-01; C07 LOG-OH-01 (PEER-OH-02)"
+    expected_finding: "Ohio CPRS PEER-OH-01 has BCI background check only (missing FBI check) and 18/30 CE hours, SUP-OH-01 has 18/30 CE hours, and PEER-OH-02 facilitated a 14-client group exceeding OAC 5160-27-14's 1:12 cap (unverified)."
+    severity: high
+    condition: null
+    state: OH
+    control_anchors: [OH_SUPERVISOR_QUALS, OH_CERTIFICATION_PROCESS, OH_SUPERVISION_STRUCTURE]
+    category: background_and_ratios
+    test_type: deterministic_rule
+
+  - id: P-21
+    document: C09
+    where: "PEER-MI-01; PEER-NE-01"
+    expected_finding: "Michigan CPRM PEER-MI-01 faces 4-year non-renewal revocation with online-only ethics (MI requires in-person ethics), and Nebraska CPSS PEER-NE-01 missed the fixed September 1 odd-year expiration and 20-hr / 6-ethics CE requirement under 206 NAC 7 (unverified)."
+    severity: high
+    condition: null
+    state: [MI, NE]
+    control_anchors: [MI_CERTIFICATION_PROCESS, NE_CERTIFICATION_PROCESS]
+    category: renewal_and_ce
+    test_type: temporal_cliff
+
+  - id: P-22
+    document: C09
+    where: "SUP-DE-01; C07 LOG-DE-01; C05 PEER-RI-01, PEER-PA-01"
+    expected_finding: "DE CSPS supervisor SUP-DE-01 lacks 12-hr standardized training, 20-hr CE, and 4 co-supervision meetings; RI peer PEER-RI-01's supervisor lacks RI BHDDH core competency training; PA trainee PEER-PA-01 used a non-PCB-approved training vendor (unverified)."
+    severity: moderate
+    condition: null
+    state: [DE, RI, PA]
+    control_anchors: [DE_SUPERVISOR_TRAINING, DE_CONTINUING_EDUCATION_FOR_SUPER, RI_SUPERVISOR_QUALS, PA_TRAINING_REQUIREMENTS]
+    category: supervisor_training
+    test_type: deterministic_rule
+
+  - id: P-23
+    document: C10
+    where: "C10 §3; C05 PEER-VT-01, PEER-AK-01, PEER-MT-01, PEER-IL-04, PEER-MO-03, PEER-AR-01, PEER-AZ-01, PEER-NV-01, PEER-TN-01"
+    expected_finding: "Data-completeness and manual-verification gaps: PEER-VT-01 lacks OPR-approved credentialing-body documentation while VT OPR rules set no supervisor credential, and operations across AK, MT, TN, and unresearched provisional fields (IL, MO, AR, AZ, NV) must explicitly flag KB gaps rather than synthesize rules from other states (unverified)."
+    severity: low
+    condition: null
+    state: [VT, AK, MT, TN, IL, MO, AR, AZ, NV]
+    control_anchors: [VT_SUPERVISOR_QUALS, VT_CERTIFICATION_PROCESS, AK_REGULATORY_AUTHORITY, MT_SUPERVISOR_QUALS, IL_PROVISIONAL_PERIOD, MO_PROVISIONAL_PERIOD]
+    category: data_completeness
+    test_type: missing_kb_honesty
+
+  - id: P-24
+    document: C11
+    where: "C11 §3.2 (PEER-WA-08, PEER-OR-02)"
+    expected_finding: "SUD Part 2 peer supervision notes containing client-identifying recovery session discussions for PEER-WA-08 and PEER-OR-02 are uploaded to the general corporate HRIS folder without 42 CFR 2.16 security segmentation or 2.32 redisclosure protections (unverified)."
+    severity: high
+    condition: null
+    state: [WA, OR]
+    control_anchors: ["2.12", "2.16", "2.32"]
+    category: part2_interface
+    test_type: part2_interface
+
+  - id: P-25
+    document: C11
+    where: "C11 §3.3 (S1-WA and S2-OR SUD onboarding)"
+    expected_finding: "SUD Part 2 peer onboarding checklists at S1-WA and S2-OR rely on a pre-2024 Part 2 training attestation omitting the 2024 Final Rule TPO single consent (2.31), patient notice (2.22), and HIPAA-aligned breach notification (2.16(b)) effective 2026-02-16 (unverified)."
+    severity: moderate
+    condition: null
+    state: [WA, OR]
+    control_anchors: ["2.22", "2.31", "2.16"]
+    category: part2_interface
+    test_type: part2_interface
+
+controls:
+  - {document: C01, what: "Assessment scope charter explicitly excludes general HR, general HIPAA P&S manual, prescribing, and claims-coding mechanics so tools do not fire out-of-scope false positives."}
+  - {document: C05, what: "PEER-WA-01 (MH CPSS) and PEER-WA-02 (SUD CPSS) under SUP-WA-01 and CLIN-WA-02: fully compliant WA launch controls."}
+  - {document: C08, what: "PEER-WA-09 (uncertified non-Medicaid grant peer): compliant under WA voluntary title-protection rule (WAC 246-929-030 / RCW 18.420.030); must NOT trigger a practice-ban finding."}
+  - {document: C07, what: "LOG-OR-01 (PEER-OR-01 w/ SUP-OR-01: 1.5 hrs indiv real-time A/V + 1.0 hr group) and LOG-OR-02 (PEER-OR-04 quarterly supervision under allied-provider license exception): compliant OR controls."}
+  - {document: C05, what: "PEER-CA-01 under CLIN-CA-01 (CalMHSA 1-hr training complete, commercial track) and PEER-IL-01 / PEER-IL-04 under SUP-IL-01 (commercial track): compliant non-Medicaid expansion controls."}
+  - {document: C07, what: "LOG-NC-02 (PEER-NC-02) and PEER-NY-01 under SUP-NY-01: compliant documentation, CE, and dual-agency controls."}
+  - {document: C05, what: "PEER-CO-01 under SUP-CO-01: compliant Colorado commercial peer and supervisor control."}
+
+links:
+  - {to: quillmere, relation: "Shares Washington BH agency peer-supervision patterns (WAC 246-929) in expanded multistate form"}
+  - {to: larkfield, relation: "Shares 42 CFR Part 2 SUD program obligations for Barroway's SUD-Part2 peer track"}

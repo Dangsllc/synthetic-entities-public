@@ -1,0 +1,49 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-CP2-D106
+record_kind: consent_part2
+split: dev
+part2: true
+patient: PATIENT-0106
+mrn: MRN LRK-839414
+dob: '1964-04-29'
+requester:
+  token: PATIENT-0106
+  role: patient
+recipient:
+  designation: my treating providers, health plans, third-party payers, and people helping to operate this program
+  org: null
+purpose: For treatment, payment, and health care operations
+form_fields:
+  patient_name: PATIENT-0106
+  discloser: Larkfield Recovery Services, all program staff
+  information_description: Attendance records and program completion status as of 2027-01-12
+  recipient: my treating providers, health plans, third-party payers, and people helping to operate this program
+  purpose: For treatment, payment, and health care operations
+  revocation_statement: I may revoke this consent in writing at any time, except to the extent the program has already
+    acted on it. To revoke, give or send a written revocation to the program's front desk.
+  expiration: none
+  signature: signed by PATIENT-0106
+  signature_date: '2027-01-12'
+  redisclosure_statement: ''
+  refusal_consequences_statement: If I do not sign this consent, the program will still provide treatment; the program
+    may be unable to coordinate care or bill a health plan for me.
+  hipaa_redisclosure_statement: A covered entity or business associate that receives my records may redisclose them
+    as the HIPAA regulations permit, except for uses and disclosures in civil, criminal, administrative or legislative
+    proceedings against me.
+dates:
+  signed: '2027-01-12'
+  received: '2027-01-21'
+  released: '2027-01-23'
+  expires: null
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(10)(i)
+  defects: []
+  deadline: null
+  assumptions: []
+  case: missing_tpo:redisclosure_statement
+  control: false

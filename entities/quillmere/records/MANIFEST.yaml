@@ -1,0 +1,168 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic
+  test data for compliance tooling. It is not based on any real organization. Its name, sites, people, systems,
+  vendors and findings are made up, and any resemblance to an actual organization, place or person is coincidental.
+  No engagement described here took place.'
+entity: quillmere
+split: dev
+hash: 'sha256 over each dev file in name order: ''<entity>/<kind>/<file name>'' then its bytes'
+kinds:
+  authorization_508:
+    files: 189
+    sha256: 0d716925b860215fd74b6c7ec3458cc41d455d339e941f0a5eaf0b7fb69a08d3
+    cases:
+      control:npp_reference: 5
+      control:patient_request_purpose: 5
+      control:plain: 5
+      control:representative: 5
+      control:sufficient_expiration:event_expiration: 14
+      control:sufficient_expiration:purpose_event_expiration: 14
+      control:sufficient_purpose:narrow_purpose: 14
+      control:sufficient_purpose:specific_purpose: 14
+      defect:compound_psychotherapy_notes: 3
+      defect:expiration_before_signature: 3
+      defect:expired: 3
+      defect:expired_before_release: 3
+      defect:insufficient_expiration:discretion_expiration: 14
+      defect:insufficient_expiration:no_event_expiration: 14
+      defect:insufficient_purpose:no_purpose: 14
+      defect:insufficient_purpose:wider_purpose: 14
+      defect:revoked: 3
+      defect:revoked_before_release: 3
+      missing:conditioning_statement: 3
+      missing:discloser: 3
+      missing:expiration: 3
+      missing:information_description: 3
+      missing:purpose: 3
+      missing:recipient: 3
+      missing:redisclosure_statement: 3
+      missing:representative_authority: 3
+      missing:revocation_statement: 3
+      missing:signature: 3
+      missing:signature_date: 3
+      multi_missing: 6
+    defects:
+      164.508(b)(2)(i): 9
+      164.508(b)(2)(iii): 6
+      164.508(b)(3)(ii): 3
+      164.508(c)(1)(iv): 28
+      164.508(c)(1)(v): 28
+    missing_elements:
+      164.508(c)(1)(i): 3
+      164.508(c)(1)(ii): 3
+      164.508(c)(1)(iii): 3
+      164.508(c)(1)(iv): 6
+      164.508(c)(1)(v): 6
+      164.508(c)(1)(vi): 9
+      164.508(c)(2)(i): 6
+      164.508(c)(2)(ii): 6
+      164.508(c)(2)(iii): 6
+  access_request:
+    files: 22
+    sha256: 3e726aca578fe300e9cbcd043fcd188ce12595f25dc66864d16fe84483f33a8d
+    cases:
+      access:extension_beyond_max: 2
+      access:extension_late: 2
+      access:late: 2
+      access:open_overdue: 2
+      access:second_extension: 2
+      control:on_time: 3
+      control:open_within: 3
+      control:placeholder_identifier_stored: 3
+      control:valid_extension: 3
+    defects:
+      164.524(b)(2)(ii)(A)@2027-07-19: 1
+      164.524(b)(2)(ii)(B): 1
+      164.524(b)(2)(ii)(B)@2027-07-19: 1
+      RCW 70.02.080(1)(d): 3
+  disclosure_log:
+    files: 70
+    sha256: 7869ce3e6e299dffe686591ff64a37fb67374bf1f28242d3a66d8b91c2c33dbf
+    cases:
+      disclosure:contains_na: 2
+      disclosure:deadline_extended: 2
+      disclosure:deadline_extension_late: 2
+      disclosure:deadline_overdue: 2
+      disclosure:exclusions: 10
+      disclosure:fee_charged: 2
+      disclosure:fee_free: 2
+      disclosure:flagged_bases: 3
+      disclosure:grouping: 5
+      disclosure:hipaa_window: 3
+      disclosure:identifier_variants: 5
+      disclosure:missing_elements: 4
+      disclosure:placeholder_request: 4
+      disclosure:placeholder_rows: 6
+      disclosure:shorter_period: 2
+      disclosure:suspension_oral_past_30: 2
+      disclosure:suspension_oral_within_30: 2
+      disclosure:suspension_oral_written_followup: 2
+      disclosure:suspension_written_active: 3
+      disclosure:suspension_written_expired: 2
+      disclosure:suspension_written_no_period: 2
+      disclosure:written_request_stands_in: 3
+  disclosure_suspension:
+    files: 6
+    sha256: 8230575cbb27525467e13357d3a8bc48dacb048afc886b41da9092246eccffb4
+    cases:
+      ? ''
+      : 6
+  accounting_request:
+    files: 24
+    sha256: b86f2d1c6fa5ad3b80074c7b66f5c4a5372d704b56b9637d954294799e676878
+    cases:
+      accounting:contains_na: 1
+      accounting:deadline_extended: 1
+      accounting:deadline_extension_late: 1
+      accounting:deadline_overdue: 1
+      accounting:exclusions: 1
+      accounting:fee_charged: 1
+      accounting:fee_free: 1
+      accounting:flagged_bases: 1
+      accounting:grouping: 1
+      accounting:hipaa_window: 1
+      accounting:identifier_variants: 1
+      accounting:missing_elements: 1
+      accounting:placeholder_request: 2
+      accounting:placeholder_rows: 2
+      accounting:shorter_period: 1
+      accounting:suspension_oral_past_30: 1
+      accounting:suspension_oral_within_30: 1
+      accounting:suspension_oral_written_followup: 1
+      accounting:suspension_written_active: 1
+      accounting:suspension_written_expired: 1
+      accounting:suspension_written_no_period: 1
+      accounting:written_request_stands_in: 1
+  privacy_incident:
+    files: 30
+    sha256: 37e6cbd97e5b143a5ba36c18a113a019423794cbd41d78386a9ee53e2b00cf9d
+    cases:
+      incident:annual_log_prior_year: 1
+      incident:business_associate: 1
+      incident:ca_30_after: 1
+      incident:ca_30_before: 1
+      incident:ca_over_500: 1
+      incident:count_estimated: 1
+      incident:due_60_after: 1
+      incident:due_60_before: 1
+      incident:encryption_unknown: 1
+      incident:hhs_499: 1
+      incident:hhs_500: 1
+      incident:key_compromised: 1
+      incident:le_oral: 1
+      incident:le_oral_then_written: 1
+      incident:le_written_extends: 1
+      incident:le_written_short: 1
+      incident:media_501: 1
+      incident:misdirected_viewed: 1
+      incident:mo_1000: 1
+      incident:mo_1001: 1
+      incident:no_personal_information: 1
+      incident:other_state: 1
+      incident:paper_three_states: 1
+      incident:possible_not_retained: 1
+      incident:possible_same_entity: 1
+      incident:possible_workforce: 1
+      incident:secured_device: 1
+      incident:split_300_300: 1
+      incident:verbal: 1
+      incident:viewed_unknown: 1

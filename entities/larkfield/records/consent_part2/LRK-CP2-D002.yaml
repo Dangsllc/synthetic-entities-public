@@ -1,0 +1,49 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-CP2-D002
+record_kind: consent_part2
+split: dev
+part2: true
+patient: PATIENT-0002
+mrn: MRN LRK-015838
+dob: '1982-03-18'
+requester:
+  token: PATIENT-0002
+  role: patient
+recipient:
+  designation: my treating providers, health plans, third-party payers, and people helping to operate this program
+  org: null
+purpose: For treatment, payment, and health care operations
+form_fields:
+  patient_name: PATIENT-0002
+  discloser: Larkfield Recovery Services, all program staff
+  information_description: Discharge summary and aftercare referrals dated 2027-02-21
+  recipient: my treating providers, health plans, third-party payers, and people helping to operate this program
+  purpose: For treatment, payment, and health care operations
+  revocation_statement: I may revoke this consent in writing at any time, except to the extent the program has already
+    acted on it. To revoke, give or send a written revocation to the program's front desk.
+  expiration: end of the treatment
+  signature: signed by PATIENT-0002
+  signature_date: '2027-02-21'
+  redisclosure_statement: Records disclosed under this consent may be redisclosed by the recipient and may no longer
+    be protected by 42 CFR Part 2.
+  refusal_consequences_statement: If I do not sign this consent, the program will still provide treatment; the program
+    may be unable to coordinate care or bill a health plan for me.
+  hipaa_redisclosure_statement: A covered entity or business associate that receives my records may redisclose them
+    as the HIPAA regulations permit, except for uses and disclosures in civil, criminal, administrative or legislative
+    proceedings against me.
+dates:
+  signed: '2027-02-21'
+  received: '2027-03-22'
+  released: '2027-03-24'
+  expires: null
+  revoked: null
+expected:
+  verdict: valid
+  missing_elements: []
+  defects: []
+  deadline: null
+  assumptions: []
+  case: control:tpo_single_consent
+  control: true

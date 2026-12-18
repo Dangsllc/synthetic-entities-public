@@ -1,0 +1,183 @@
+# FICTIONAL-library archetype. Built only from archetypes/_sources/lgbtq-community-health-segment-notes.md
+# (segment pattern) and general public knowledge of how such organizations work. No client facts.
+# Federal claims about the 2026 HIPAA Privacy Rule (dates, 164.506(c)(6), 15-day access, fee schedule) are
+# UNVERIFIED and are referenced only through proposed federal.* keys (see entities/lanternway/DESIGN-NOTES.md).
+slug: lgbtq-community-health
+title: LGBTQ+ / gender-affirming community health organization (community nonprofit, BH-led, multi-site plus telehealth)
+
+constant_practices:
+  - Community nonprofit; grew on grants faster than its administrative and compliance functions grew.
+  - Several small sites plus telehealth; staff work across sites and from home.
+  - Compliance is carried by an operations leader (director of operations or equivalent) alongside facilities, HR, IT and grants; no dedicated compliance officer.
+  - HIPAA privacy and security officer designations exist on paper, often held by the same person.
+  - Services are free or low-cost under grants alongside billed services (Medicaid managed care, commercial insurance, care-coordination or CHW billing through a clearinghouse).
+  - Funding is a blend of federal pass-through (housing, community development), state health department grants, local health district contracts and individual donors; each grant carries its own terms (2 CFR 200 where federal money flows through).
+  - Records involve sensitive categories by design (gender identity, gender-affirming care, HIV status, sexual history, DV-survivor status), so subpoenas, out-of-state requests and parental requests are real operational events.
+  - Clients and the public reach the organization through a website with an online intake or contact form, SMS reminders and email newsletters; the web stack is maintained by a contractor or volunteer.
+  - Clinical work by licensed clinicians plus pre-licensure associates under clinical supervision.
+  - Policies are adapted from templates, peer organizations or funder samples, and revised when a funder or payer asks.
+  - Workforce training is tracked in an LMS or spreadsheet; onboarding covers HIPAA basics; payer-specific training (FWA) is often missing.
+  - Vendors are adopted program by program (a texting tool for youth, a form plugin for intake) without central BAA review.
+
+size_range: {staff: [20, 200], sites: [2, 6]}
+
+toggles:
+  - id: bh_counseling
+    description: Outpatient counseling by licensed clinicians and pre-licensure associates (individual, group, telehealth).
+    default: true
+    turns_on: {regimes: [state_bh_licensure, clinical_supervision, psychotherapy_notes], documents: [psychotherapy-notes-policy, telehealth-consent, supervision-log], vendors: [ehr, telehealth]}
+  - id: gender_affirming_letters
+    description: Assessment and support letters for gender-affirming medical care (written by licensed clinicians).
+    default: true
+    turns_on: {regimes: [shield_law, sensitive_records], documents: [letter-procedure, out-of-state-request-procedure], vendors: []}
+  - id: case_mgmt_navigation
+    description: Case management and navigation (insurance enrollment, legal name and gender-marker changes, benefits), often billed as care coordination or CHW services.
+    default: true
+    turns_on: {regimes: [community_partner_disclosures, medicaid_fwa], documents: [file-checklist], vendors: [clearinghouse]}
+  - id: housing_dv
+    description: Housing assistance and/or DV-survivor support funded through federal pass-through (CoC/ESG-type) or state DV funds.
+    default: true
+    turns_on: {regimes: [vawa, hmis, uniform_guidance_2cfr200], documents: [vawa-procedure, hmis-consent, grant-terms-map], vendors: [hmis_system]}
+  - id: youth_dropin
+    description: Youth drop-in space with peer groups and access to counseling.
+    default: true
+    turns_on: {regimes: [minors, mandated_reporting, parent_access], documents: [minor-consent], vendors: [sms_messaging]}
+  - id: hiv_prep_outreach
+    description: HIV testing, PrEP navigation and outreach (typically referral to a prescriber; testing via point-of-care kits or a partner lab).
+    default: true
+    turns_on: {regimes: [sensitive_records, state_hiv_confidentiality], documents: [], vendors: []}
+  - id: harm_reduction
+    description: >-
+      Harm reduction at the drop-in and by outreach: naloxone distribution and overdose-response education,
+      safer-use supplies (drug-checking strips, safer-smoking and wound-care supplies, sharps containers) and
+      education. No syringe exchange; no SUD diagnosis, treatment or referral for treatment is held out, so the
+      service alone does not make the organization a Part 2 program (42 CFR 2.11 "program").
+    default: false
+    turns_on: {regimes: [state_paraphernalia_exemption, naloxone_standing_order], documents: [dropin-harm-reduction-procedure], vendors: []}
+  - id: peer_recovery
+    description: >-
+      Peer recovery support. Not a boolean: values none | part2_program | referral_only. part2_program makes the
+      organization (or a unit) a federally assisted Part 2 program; referral_only means SUD clients are referred
+      out under consent and Part 2 records may be received back. The entity schema types toggles as booleans,
+      so entities carry the value under top-level toggle_values (see DESIGN-NOTES; schema change requested).
+    default: false
+    values: [none, part2_program, referral_only]
+    default_value: none
+    turns_on:
+      part2_program: {regimes: [part2_program], documents: [part2-notice, part2-consent], vendors: []}
+      referral_only: {regimes: [part2_recipient], documents: [sud-referral-procedure], vendors: []}
+  - id: clinical_tier
+    description: >-
+      Primary care, HRT prescribing, labs; controlled-substance telehealth prescribing; optionally 340B or
+      FQHC look-alike status. Off by default to keep the archetype in the BH/community ICP.
+    default: false
+    optional: [340b]
+    turns_on: {regimes: [primary_care, hrt_prescribing, clia_labs, controlled_substance_telehealth], documents: [], vendors: [e_rx, lab_interface, pharmacy]}
+
+documents:
+  - {id: npp-current, title: Notice of Privacy Practices (current, pre-2026-rule version)}
+  - {id: npp-2027, title: Notice of Privacy Practices (draft rewrite for the 2026 Privacy Rule)}
+  - {id: minor-consent, title: Minor consent to counseling form}
+  - {id: telehealth-consent, title: Telehealth informed consent}
+  - {id: hmis-consent, title: HMIS client consent and release}
+  - {id: vawa-procedure, title: VAWA confidentiality and survivor-records procedure}
+  - {id: psychotherapy-notes-policy, title: Psychotherapy notes policy}
+  - {id: out-of-state-request-procedure, title: Subpoenas and out-of-state records requests procedure}
+  - {id: baa-inventory, title: Vendor and BAA inventory}
+  - {id: grant-terms-map, title: Grant terms map (privacy, data and reporting terms by funder)}
+  - {id: file-checklist, title: Client file checklist}
+  - {id: supervision-log, title: Clinical supervision log (associates)}
+  - {id: training-records, title: Workforce training records}
+  - {id: sms-optin-policy, title: SMS opt-in and messaging policy}
+  - {id: web-privacy-intake, title: Website privacy policy and online intake form description}
+  - {id: risk-analysis-memo, title: Security risk analysis status memo}
+  - {id: sud-referral-procedure, title: SUD referral and received Part 2 records procedure}
+  - {id: records-access-procedure, title: Client access to records procedure and fees}
+  - {id: breach-procedure, title: Incident and breach response procedure}
+  - {id: letter-procedure, title: Gender-affirming care letter procedure}
+  - {id: dropin-harm-reduction-procedure, title: Youth drop-in and harm reduction procedure}
+
+vendors:
+  - {role: ehr, generic_name: cloud EHR}
+  - {role: telehealth, generic_name: telehealth video platform}
+  - {role: sms_messaging, generic_name: SMS messaging vendor}
+  - {role: donation_processor, generic_name: online donation processor}
+  - {role: email_marketing, generic_name: email newsletter service}
+  - {role: web_intake, generic_name: website form plugin}
+  - {role: web_analytics, generic_name: website analytics and advertising tag}
+  - {role: clearinghouse, generic_name: claims clearinghouse}
+  - {role: it_msp, generic_name: IT managed services provider}
+  - {role: lms, generic_name: learning management system}
+  - {role: hmis_system, generic_name: community HMIS (operated by the local continuum of care lead)}
+  - {role: e_rx, generic_name: e-prescribing service, toggle: clinical_tier}
+  - {role: lab_interface, generic_name: reference lab interface, toggle: clinical_tier}
+  - {role: pharmacy, generic_name: contract pharmacy, toggle: clinical_tier}
+
+# layer: federal = expected wherever the archetype applies; state = expected only when the state key is set.
+typical_gaps:
+  - id: no-risk-analysis
+    description: No current, enterprise-wide security risk analysis (last one predates new sites, telehealth or new vendors).
+    layer: federal
+    cite_key: federal.hipaa.security_rule
+  - id: stale-npp
+    description: NPP not updated for the 2026 Privacy Rule (content changes, including any community-partner disclosures the organization relies on).
+    layer: federal
+    cite_key: federal.hipaa.privacy_rule_2026
+  - id: stale-web-privacy-policy
+    description: Website privacy policy out of date or silent on health data collected through intake forms.
+    layer: state
+    state_key: state.web_privacy_law
+    note: Also feeds the pixel gaps below.
+  - id: incomplete-baas
+    description: Vendors handling PHI (SMS, form plugin, analytics, IT MSP) with no BAA or an unsigned one.
+    layer: federal
+    cite_key: federal.hipaa_baa
+  - id: no-fwa-training
+    description: No fraud, waste and abuse training for staff who bill Medicaid managed care; exclusion screening only at hire.
+    layer: federal
+    cite_key: federal.medicaid_fwa
+  - id: no-ai-use-policy
+    description: AI tools (note-taking, drafting) in use with no AI use policy and no place in the risk analysis.
+    layer: federal
+    cite_key: federal.hipaa.security_rule
+  - id: intake-pixel-hipaa
+    description: Analytics or advertising tag on intake pages receives form contents (impermissible disclosure; no BAA).
+    layer: federal
+    cite_key: federal.hipaa_tracking
+  - id: intake-pixel-state
+    description: Intake pixel sends health data to a third party without the consent or authorization a state health-data or medical-confidentiality law requires.
+    layer: state
+    state_key: state.consumer_health_data_law
+  - id: out-of-state-subpoena
+    description: Subpoena procedure treats all valid-looking requests alike; no screening of out-of-state requests about gender-affirming care.
+    layer: state
+    state_key: state.shield_law.exists
+  - id: minor-consent-age
+    description: Minor consent form hard-codes an age that doesn't match the state's minor-consent age, or grants parents access the state withholds.
+    layer: state
+    state_key: state.minor_consent.age
+  - id: access-deadline
+    description: Records-access procedure uses the old 30-day clock where a shorter state or federal deadline applies; no posted fee schedule.
+    layer: state
+    state_key: state.access_deadline_days
+    also_federal_key: federal.hipaa.privacy_rule_2026.access_deadline_days
+  - id: breach-window
+    description: Breach procedure uses the HIPAA 60-day outer limit and omits state notice windows and AG notice.
+    layer: state
+    state_key: state.breach
+  - id: sensitive-ehr
+    description: EHR vendor agreement doesn't address a state sensitive-data segregation duty (where the duty sits on the EHR host).
+    layer: state
+    state_key: state.sensitive_ehr_rule
+  - id: vawa-hmis-pii
+    description: A victim service provider's housing program enters survivor identifying information into a shared HMIS.
+    layer: federal
+    cite_key: federal.vawa.hmis_pii
+  - id: harm-reduction-authority
+    description: Safer-use supplies distributed with no reference to the state's authorization or paraphernalia exemption (and its scope), or naloxone handed out with no standing order or protocol named.
+    layer: state
+    state_key: state.harm_reduction.supply_distribution_authorized
+  - id: part2-received-records
+    description: Part 2 records received from a referral partner handled as ordinary records (no proceedings restriction or redisclosure notice).
+    layer: federal
+    cite_key: federal.part2.recipient_of_records

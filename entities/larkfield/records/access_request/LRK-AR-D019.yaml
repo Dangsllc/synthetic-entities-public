@@ -1,0 +1,51 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-AR-D019
+record_kind: access_request
+split: dev
+part2: true
+patient: PATIENT-0155
+mrn: MRN LRK-227445
+dob: '1971-03-11'
+requester:
+  token: PATIENT-0155
+  role: patient
+recipient:
+  designation: the individual
+  org: null
+purpose: Individual's right of access
+form_fields:
+  request_in_writing: true
+  request_type: copy
+  format_requested: electronic copy by secure portal
+  records_requested: Copy of records for the past 12 months
+  delivery_to: the individual
+dates:
+  received: '2027-03-15'
+  extension_notices:
+  - sent: '2027-04-15'
+    new_due: '2027-04-25'
+    reason_stated: true
+  responded: '2027-04-24'
+  as_of: null
+expected:
+  verdict: defective
+  missing_elements: []
+  defects:
+  - code: 164.524(b)(2)(ii)(A)
+    kind: extension_notice_after_deadline
+  deadline:
+    due: '2027-04-14'
+    due_control: 164.524(b)(2)(i)
+    due_controls:
+    - 164.524(b)(2)(i)
+    extended_max: '2027-05-14'
+    extended_control: 164.524(b)(2)(ii)
+    effective_due: '2027-04-14'
+    status: late
+    rule_version: current
+    state_rule: unresolved
+  assumptions: []
+  case: access:extension_late
+  control: false

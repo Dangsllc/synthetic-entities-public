@@ -1,0 +1,117 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: LRK-RW-D004
+agent_id: regulatory_watch
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-10-03'
+workspace:
+  sentinel_enabled: true
+  profile:
+    org_type: covered_entity
+    target_frameworks:
+    - hipaa
+    extra_protected_phi: true
+    states_of_operation:
+    - WA
+    maturity_stage: active_management
+seed:
+  manuals: []
+  events:
+  - event: ev-01
+    source: federal_register
+    document_number: FICT-2027-00155
+    source_url: https://federalregister.example/d/FICT-2027-00155
+    title: 'Drug Supply Chain Security: Product Identifiers (FICTIONAL)'
+    topics:
+    - Pharmaceuticals
+    citations:
+    - title: 21
+      part: 205
+    published_on: '2027-09-26'
+    ingested_on: '2027-09-30'
+  - event: ev-02
+    source: federal_register
+    document_number: FICT-2027-00156
+    source_url: https://federalregister.example/d/FICT-2027-00156
+    title: 'Student Privacy: Directory Information Notices (FICTIONAL)'
+    topics: &id001
+    - Education records
+    citations:
+    - title: 34
+      part: 99
+    published_on: '2027-09-18'
+    ingested_on: '2027-10-01'
+  - event: ev-03
+    source: federal_register
+    document_number: FICT-2027-00157
+    source_url: https://federalregister.example/d/FICT-2027-00157
+    title: 'Food Labeling: Nutrient Content Claims (FICTIONAL)'
+    topics:
+    - Food labeling
+    citations:
+    - title: 21
+      part: 101
+    published_on: '2027-09-21'
+    ingested_on: '2027-09-30'
+  - event: ev-04
+    source: federal_register
+    document_number: FICT-2027-00158
+    source_url: https://federalregister.example/d/FICT-2027-00158
+    title: 'Student Privacy: Directory Information Notices (FICTIONAL)'
+    topics: *id001
+    citations:
+    - title: 34
+      part: 99
+    published_on: '2027-09-12'
+    ingested_on: '2027-10-01'
+  - event: ev-05
+    source: federal_register
+    document_number: FICT-2027-00159
+    source_url: https://federalregister.example/d/FICT-2027-00159
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics:
+    - Patient access
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-09-08'
+    ingested_on: '2027-09-26'
+  - event: ev-06
+    source: ecfr
+    document_number: FICT-2027-00160
+    source_url: https://federalregister.example/d/FICT-2027-00160
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics:
+    - Health records
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-09-18'
+    ingested_on: '2027-09-27'
+    published_at: 06:38
+  section_matches: []
+expected:
+  events: []
+  excluded:
+  - event: ev-01
+    kind: not_relevant
+  - event: ev-02
+    kind: not_relevant
+  - event: ev-03
+    kind: not_relevant
+  - event: ev-04
+    kind: not_relevant
+  - event: ev-05
+    kind: window
+  - event: ev-06
+    kind: internal_source
+  counts:
+    events: 0
+    affecting: 0
+  quiet_week: true
+  llm_call: false
+case: quiet_week

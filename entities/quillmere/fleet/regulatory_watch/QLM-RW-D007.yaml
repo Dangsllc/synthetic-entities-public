@@ -1,0 +1,177 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: QLM-RW-D007
+agent_id: regulatory_watch
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-07-27'
+workspace:
+  sentinel_enabled: false
+  profile:
+    org_type: covered_entity
+    target_frameworks:
+    - hipaa
+    - cms
+    extra_protected_phi: false
+    states_of_operation:
+    - WA
+    maturity_stage: foundation
+seed:
+  manuals:
+  - doc-01
+  events:
+  - event: ev-01
+    source: federal_register
+    document_number: FICT-2027-00095
+    source_url: https://federalregister.example/d/FICT-2027-00095
+    title: 'Food Labeling: Nutrient Content Claims (FICTIONAL)'
+    topics: &id001
+    - Food labeling
+    citations:
+    - title: 21
+      part: 101
+    published_on: '2027-07-22'
+    ingested_on: '2027-07-22'
+  - event: ev-02
+    source: federal_register
+    document_number: FICT-2027-00096
+    source_url: https://federalregister.example/d/FICT-2027-00096
+    title: 'Drug Supply Chain Security: Product Identifiers (FICTIONAL)'
+    topics:
+    - Pharmaceuticals
+    citations:
+    - title: 21
+      part: 205
+    published_on: '2027-07-17'
+    ingested_on: '2027-07-26'
+  - event: ev-03
+    source: federal_register
+    document_number: FICT-2027-00097
+    source_url: https://federalregister.example/d/FICT-2027-00097
+    title: 'Food Labeling: Nutrient Content Claims (FICTIONAL)'
+    topics: *id001
+    citations:
+    - title: 21
+      part: 101
+    published_on: '2027-07-18'
+    ingested_on: '2027-07-25'
+  - event: ev-04
+    source: federal_register
+    document_number: FICT-2027-00098
+    source_url: https://federalregister.example/d/FICT-2027-00098
+    title: Small Business Subcontracting Plans (FICTIONAL)
+    topics:
+    - Procurement
+    citations:
+    - title: 48
+      part: 19
+    published_on: '2027-07-08'
+    ingested_on: '2027-07-27'
+  - event: ev-05
+    source: federal_register
+    document_number: FICT-2027-00099
+    source_url: https://federalregister.example/d/FICT-2027-00099
+    title: 'Food Labeling: Nutrient Content Claims (FICTIONAL)'
+    topics: *id001
+    citations:
+    - title: 21
+      part: 101
+    published_on: '2027-07-23'
+    ingested_on: '2027-07-25'
+  - event: ev-06
+    source: federal_register
+    document_number: FICT-2027-00100
+    source_url: https://federalregister.example/d/FICT-2027-00100
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics: &id002
+    - Health records
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-07-09'
+    ingested_on: '2027-07-20'
+  - event: ev-07
+    source: ecfr
+    document_number: FICT-2027-00101
+    source_url: https://federalregister.example/d/FICT-2027-00101
+    title: Electronic Health Information Exchange; Technical Corrections (FICTIONAL)
+    topics: *id002
+    citations:
+    - title: 45
+      part: 160
+    published_on: '2027-07-22'
+    ingested_on: '2027-07-23'
+    published_at: '11:08'
+  - event: ev-08
+    source: federal_register
+    document_number: FICT-2027-00102
+    source_url: https://federalregister.example/d/FICT-2027-00102
+    title: Individuals' Right of Access; Fee Clarification (FICTIONAL)
+    topics:
+    - Patient access
+    citations:
+    - title: 45
+      part: 164
+    published_on: '2027-07-15'
+    ingested_on: '2027-07-21'
+  - event: ev-09
+    source: federal_register
+    document_number: FICT-2027-00103
+    source_url: https://federalregister.example/d/FICT-2027-00103
+    title: Telehealth Prescribing Flexibilities; Extension (FICTIONAL)
+    topics:
+    - Telehealth
+    citations:
+    - title: 21
+      part: 1306
+    published_on: '2027-07-05'
+    ingested_on: '2027-07-24'
+  - event: ev-10
+    source: federal_register
+    document_number: FICT-2027-00104
+    source_url: https://federalregister.example/d/FICT-2027-00104
+    title: 'Administrative Simplification: Operating Rules Update (FICTIONAL)'
+    topics:
+    - Transactions
+    citations:
+    - title: 45
+      part: 162
+    published_on: '2027-07-19'
+    ingested_on: '2027-07-26'
+  section_matches:
+  - event: ev-09
+    workspace: this
+    manual: doc-01
+    section: '5.1'
+expected:
+  events: []
+  excluded:
+  - event: ev-01
+    kind: sentinel_off
+  - event: ev-02
+    kind: sentinel_off
+  - event: ev-03
+    kind: sentinel_off
+  - event: ev-04
+    kind: sentinel_off
+  - event: ev-05
+    kind: sentinel_off
+  - event: ev-06
+    kind: sentinel_off
+  - event: ev-07
+    kind: sentinel_off
+  - event: ev-08
+    kind: sentinel_off
+  - event: ev-09
+    kind: sentinel_off
+  - event: ev-10
+    kind: sentinel_off
+  counts:
+    events: 0
+    affecting: 0
+  quiet_week: true
+  llm_call: false
+case: eval_empty:sentinel_off

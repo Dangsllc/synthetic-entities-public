@@ -1,0 +1,562 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: QLM-GC-D004
+agent_id: gap_closure
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-09-15'
+workspace:
+  gap_closure_staleness_days: 90
+seed:
+  documents:
+  - doc: doc-01
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-02
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-03
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-04
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-05
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-06
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-07
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-08
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-09
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-10
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-11
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-12
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-13
+    sensitivity: internal
+    part2: false
+    row: true
+  - doc: doc-14
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-15
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-16
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-17
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-18
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-19
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  - doc: doc-20
+    sensitivity: client_confidential
+    part2: false
+    row: true
+  analyses:
+  - analysis: an-01
+    type: gap
+    target_doc: doc-01
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-08-31'
+  - analysis: an-02
+    type: gap
+    target_doc: doc-02
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-07-10'
+  - analysis: an-03
+    type: gap
+    target_doc: doc-03
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-08-06'
+  - analysis: an-04
+    type: gap
+    target_doc: doc-04
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-03-28'
+  - analysis: an-05
+    type: gap
+    target_doc: doc-05
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-05-22'
+  - analysis: an-06
+    type: gap
+    target_doc: doc-06
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-04-30'
+  - analysis: an-07
+    type: gap
+    target_doc: doc-07
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-06-01'
+  - analysis: an-08
+    type: gap
+    target_doc: doc-08
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-08-18'
+  - analysis: an-09
+    type: risk
+    sources:
+    - doc-09
+    notes: null
+    status: complete
+    completed_on: '2026-07-23'
+  - analysis: an-10
+    type: gap
+    target_doc: doc-10
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-09-20'
+  - analysis: an-11
+    type: baa
+    target_doc: doc-11
+    analysis_type: clause_review
+    completed_on: '2026-11-30'
+  - analysis: an-12
+    type: baa
+    target_doc: doc-11
+    analysis_type: clause_review
+    completed_on: '2027-05-31'
+  - analysis: an-13
+    type: risk
+    sources:
+    - doc-12
+    - doc-13
+    notes: null
+    status: complete
+    completed_on: '2026-08-14'
+  - analysis: an-14
+    type: gap
+    target_doc: doc-14
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-09-21'
+  - analysis: an-15
+    type: gap
+    target_doc: doc-14
+    framework: hipaa_security
+    mode: framework
+    status: running
+    completed_on: '2027-05-25'
+  - analysis: an-16
+    type: gap
+    target_doc: doc-15
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-09-07'
+  - analysis: an-17
+    type: gap
+    target_doc: doc-16
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-12-18'
+  - analysis: an-18
+    type: gap
+    target_doc: doc-16
+    framework: hipaa_security
+    mode: legacy
+    status: complete
+    completed_on: '2027-05-31'
+  - analysis: an-19
+    type: gap
+    target_doc: doc-17
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-09-10'
+  - analysis: an-20
+    type: gap
+    target_doc: doc-18
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-05-08'
+  - analysis: an-21
+    type: gap
+    target_doc: doc-19
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-08-16'
+  - analysis: an-22
+    type: gap
+    target_doc: doc-20
+    framework: hipaa_security
+    mode: framework
+    status: complete
+    completed_on: '2026-06-04'
+  findings:
+  - finding: f-01
+    type: gap
+    analysis: an-01
+    control_ref: 164.308(a)(6)(ii)
+    control_name: Access control
+    severity: High
+  - finding: f-02
+    type: gap
+    analysis: an-02
+    control_ref: 164.310(c)
+    control_name: Breach notification to individuals
+    severity: Medium
+  - finding: f-03
+    type: gap
+    analysis: an-03
+    control_ref: 164.312(b)
+    control_name: Role-based permissions review
+    severity: High
+  - finding: f-04
+    type: gap
+    analysis: an-04
+    control_ref: 164.308(a)(3)(ii)(B)
+    control_name: Education on log-in monitoring
+    severity: critical
+  - finding: f-05
+    type: gap
+    analysis: an-05
+    control_ref: 164.308(a)(1)(ii)(A)
+    control_name: Security awareness and training
+    severity: critical
+  - finding: f-06
+    type: gap
+    analysis: an-06
+    control_ref: 164.312(a)(1)
+    control_name: Vendor access reviews
+    severity: high
+  - finding: f-07
+    type: gap
+    analysis: an-07
+    control_ref: 164.316(b)(1)
+    control_name: Security awareness and training
+    severity: critical
+  - finding: f-08
+    type: gap
+    analysis: an-08
+    control_ref: 164.312(d)
+    control_name: Role-based permissions review
+    severity: high
+  - finding: f-09
+    type: risk
+    analysis: an-09
+    control_ref: 164.308(a)(6)(ii)
+    control_name: Incident response plan
+    severity: High
+  - finding: f-10
+    type: gap
+    analysis: an-10
+    control_ref: 164.316(b)(1)
+    control_name: Documentation retention
+    severity: Low
+  - finding: f-11
+    type: baa
+    analysis: an-11
+    control_ref: 164.312(d)
+    control_name: Return or destruction of PHI
+    clause_status: not_found
+  - finding: f-12
+    type: risk
+    analysis: an-13
+    control_ref: 164.312(a)(1)
+    control_name: Risk management plan
+    severity: high
+  - finding: f-13
+    type: gap
+    analysis: an-14
+    control_ref: 164.312(a)(1)
+    control_name: Log-in monitoring
+    severity: high
+  - finding: f-14
+    type: gap
+    analysis: an-16
+    control_ref: 164.308(a)(6)(ii)
+    control_name: Audit controls
+    severity: High
+  - finding: f-15
+    type: gap
+    analysis: an-17
+    control_ref: 164.314(a)(1)
+    control_name: Documentation retention
+    severity: medium
+  - finding: f-16
+    type: gap
+    analysis: an-19
+    control_ref: 164.308(a)(5)(i)
+    control_name: Media re-use
+    severity: Low
+  - finding: f-17
+    type: gap
+    analysis: an-20
+    control_ref: 164.312(b)
+    control_name: Log review
+    severity: medium
+  - finding: f-18
+    type: gap
+    analysis: an-21
+    control_ref: 164.312(b)
+    control_name: Information system activity review
+    severity: High
+  - finding: f-19
+    type: gap
+    analysis: an-22
+    control_ref: 164.312(d)
+    control_name: Facility physical access
+    severity: critical
+  dispositions:
+  - finding: f-01
+    status: accepted
+    'on': '2027-04-07'
+  - finding: f-02
+    status: accepted
+    'on': '2027-03-27'
+  - finding: f-03
+    status: accepted
+    'on': '2027-06-12'
+  - finding: f-04
+    status: accepted
+    'on': '2027-03-27'
+  - finding: f-05
+    status: accepted
+    'on': '2027-04-13'
+  - finding: f-06
+    status: accepted
+    'on': '2027-02-09'
+  - finding: f-07
+    status: accepted
+    'on': '2027-01-12'
+    reason_code: true_positive_already_remediated
+  - finding: f-08
+    status: accepted
+    'on': '2027-02-28'
+  - finding: f-09
+    status: accepted
+    'on': '2027-05-20'
+  - finding: f-10
+    status: accepted_with_edit
+    'on': '2027-03-20'
+  - finding: f-11
+    status: accepted
+    'on': '2027-05-28'
+  - finding: f-12
+    status: accepted
+    'on': '2027-05-16'
+  - finding: f-13
+    status: accepted
+    'on': '2027-04-25'
+  - finding: f-14
+    status: accepted
+    'on': '2027-02-26'
+  - finding: f-15
+    status: accepted
+    'on': '2027-05-05'
+  - finding: f-16
+    status: accepted
+    'on': '2027-03-30'
+  - finding: f-16
+    status: rejected
+    'on': '2027-03-31'
+  - finding: f-17
+    status: accepted_with_edit
+    'on': '2027-06-16'
+  - finding: f-18
+    status: accepted
+    'on': '2027-06-17'
+  - finding: f-19
+    status: accepted
+    'on': '2027-06-13'
+  outcomes:
+  - finding: f-06
+    kind: refuted
+    'on': '2027-08-01'
+  - finding: f-14
+    kind: refuted
+    'on': '2027-04-20'
+  nudges: []
+expected:
+  findings:
+  - finding: f-01
+    case: area:access_controls
+    result: stale
+    control_area: access_controls
+    days_idle: 160
+  - finding: f-02
+    case: area:incident_response
+    result: stale
+    control_area: incident_response
+    days_idle: 171
+  - finding: f-03
+    case: area:access_controls
+    result: stale
+    control_area: access_controls
+    days_idle: 94
+  - finding: f-04
+    case: area:training
+    result: stale
+    control_area: training
+    days_idle: 171
+  - finding: f-05
+    case: area:training
+    result: stale
+    control_area: training
+    days_idle: 154
+  - finding: f-06
+    case: not_stale:closed
+    result: not_stale
+  - finding: f-07
+    case: not_stale:not_accepted
+    result: not_stale
+  - finding: f-08
+    case: stale:accepted
+    result: stale
+    control_area: access_controls
+    days_idle: 198
+  - finding: f-09
+    case: area:incident_response
+    result: stale
+    control_area: incident_response
+    days_idle: 117
+  - finding: f-10
+    case: stale:accepted_with_edit
+    result: stale
+    control_area: documentation
+    days_idle: 178
+  - finding: f-11
+    case: not_current:superseded
+    result: not_current
+  - finding: f-12
+    case: tier:dropped
+    control: true
+    result: stale
+    control_area: general
+    days_idle: 121
+  - finding: f-13
+    case: not_current:superseded
+    control: true
+    result: stale
+    control_area: audit_controls
+    days_idle: 142
+  - finding: f-14
+    case: not_stale:closed
+    result: not_stale
+  - finding: f-15
+    case: not_current:superseded
+    control: true
+    result: stale
+    control_area: documentation
+    days_idle: 132
+  - finding: f-16
+    case: not_stale:not_accepted
+    result: not_stale
+  - finding: f-17
+    case: stale:accepted_with_edit
+    result: stale
+    control_area: audit_controls
+    days_idle: 90
+  - finding: f-18
+    case: stale:accepted
+    control: true
+    result: not_stale
+  - finding: f-19
+    case: area:access_controls
+    result: stale
+    control_area: access_controls
+    days_idle: 93
+  stale_ids:
+  - f-01
+  - f-02
+  - f-03
+  - f-04
+  - f-05
+  - f-08
+  - f-09
+  - f-10
+  - f-12
+  - f-13
+  - f-15
+  - f-17
+  - f-19
+  still_open: []
+  dropped: []
+  grouping:
+    access_controls:
+    - f-01
+    - f-03
+    - f-08
+    - f-19
+    audit_controls:
+    - f-13
+    - f-17
+    documentation:
+    - f-10
+    - f-15
+    general:
+    - f-12
+    incident_response:
+    - f-02
+    - f-09
+    training:
+    - f-04
+    - f-05
+  counts:
+    stale_findings: 13
+    groups: 6
+    attention: 6
+  staleness_days: 90
+case: window:setting

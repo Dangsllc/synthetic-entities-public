@@ -1,0 +1,49 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-DL-D008
+record_kind: disclosure_log
+split: dev
+patient: PATIENT-2003
+mrn: MRN LRK-861757
+scenario: LRK-ACR-D003
+payload:
+  disclosed_on: '2024-05-04'
+  basis: '164.506'
+  part2: true
+  via_ehr: true
+  patient_identifier: MRN LRK-861757
+  recipient_name: Health plan
+  recipient_address: Mailing address on file with the records office
+  description: Dates of service and billed codes
+  purpose_statement: Payment of a claim for services
+  written_request_ref: ''
+part2_notice:
+  notice:
+    kind: statement_1
+    text: 'This record which has been disclosed to you is protected by Federal confidentiality rules (42 CFR part
+      2). These rules prohibit you from using or disclosing this record, or testimony that describes the information
+      contained in this record, in any civil, criminal, administrative, or legislative proceedings by any Federal,
+      State, or local authority, against the patient, unless authorized by the consent of the patient, except as
+      provided at 42 CFR 2.12(c)(5) or as authorized by a court in accordance with 42 CFR 2.64 or 2.65. In addition,
+      the Federal rules prohibit you from making any other use or disclosure of this record unless at least one
+      of the following applies:
+
+      (i) Further use or disclosure is expressly permitted by the written consent of the individual whose information
+      is being disclosed in this record or as otherwise permitted by 42 CFR part 2.
+
+      (ii) You are a covered entity or business associate and have received the record for treatment, payment, or
+      health care operations, or
+
+      (iii) You have received the record from a covered entity or business associate as permitted by 45 CFR part
+      164, subparts A and E.
+
+      A general authorization for the release of medical or other information is NOT sufficient to meet the required
+      elements of written consent to further use or redisclose the record (see 42 CFR 2.31).'
+  consent_scope:
+    kind: copy
+    text: A copy of the patient's signed consent is attached.
+expected:
+  defects: []
+  case: notice:control:statement_1_copy
+  control: true

@@ -1,0 +1,290 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: QLM-DH-D004
+agent_id: document_health
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-08-13'
+workspace:
+  document_health_cadence_days:
+    policy_procedure: 176
+    notice_consent: -244
+    asset_inventory: 646
+seed:
+  documents:
+  - doc: doc-01
+    title: Security and Privacy Awareness Training Plan, 2025-2026
+    category: training_record
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-09-22'
+    versions: []
+    archived: false
+  - doc: doc-02
+    title: Website contact form and tags (snapshot)
+    category: notice_consent
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2025-12-07'
+    versions: []
+    archived: false
+  - doc: doc-03
+    title: Notice of Privacy Practices
+    category: notice_consent
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-06-01'
+    versions: []
+    archived: false
+  - doc: doc-04
+    title: Board compliance committee minutes
+    category: other
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2025-06-23'
+    versions: []
+    archived: false
+  - doc: doc-05
+    title: Vendor and Business Associate Inventory
+    category: asset_inventory
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2027-07-20'
+    versions: []
+    archived: false
+  - doc: doc-06
+    title: Security Risk Analysis, 2026
+    category: risk_assessment
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-08-27'
+    versions: []
+    archived: false
+  - doc: doc-07
+    title: Program organization chart
+    category: null
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-04-16'
+    versions: []
+    archived: false
+  - doc: doc-08
+    title: Device and system inventory
+    category: asset_inventory
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-08-12'
+    versions: []
+    archived: false
+  - doc: doc-09
+    title: Incident Response Plan
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2027-01-01'
+    versions: []
+    archived: false
+  - doc: doc-10
+    title: Security and Privacy Awareness Training Plan, 2025-2026 (copy 2)
+    category: training_record
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-09-16'
+    versions: []
+    archived: false
+  - doc: doc-11
+    title: Risk Management Plan
+    category: risk_assessment
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-07-15'
+    versions: []
+    archived: false
+    at: '12:00'
+  - doc: doc-12
+    title: Business Associate Agreement with the IT contractor
+    category: vendor_contract
+    document_type: baa
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2027-02-08'
+    versions: []
+    archived: false
+  analyses:
+  - analysis: an-01
+    type: risk_assessment
+    docs:
+    - doc-01
+    completed_on: '2027-05-31'
+    status: complete
+  - analysis: an-02
+    type: risk_assessment
+    docs:
+    - doc-04
+    completed_on: '2025-12-01'
+    status: complete
+  - analysis: an-03
+    type: manual_analysis
+    doc: doc-09
+    completed_on: '2027-06-19'
+    status: complete
+    overall_assessment: GOOD
+    at: '12:00'
+  - analysis: an-04
+    type: risk_assessment
+    docs:
+    - doc-10
+    completed_on: '2027-08-05'
+    status: in_progress
+  - analysis: an-05
+    type: risk_assessment
+    docs:
+    - doc-11
+    completed_on: '2026-07-15'
+    status: complete
+    at: '12:00'
+  sentinel_matches:
+  - doc: doc-09
+    matched_on: '2027-06-19'
+    at: '12:00'
+expected:
+  documents:
+  - doc: doc-01
+    case: cadence:training_record
+    health: healthy
+    basis: analysis
+    last_reviewed_on: '2027-05-31'
+    days_since_review: 74
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-02
+    case: override:looser_ignored
+    health: healthy
+    basis: upload
+    last_reviewed_on: '2025-12-07'
+    days_since_review: 614
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 730
+  - doc: doc-03
+    case: override:looser_ignored
+    health: healthy
+    basis: upload
+    last_reviewed_on: '2026-06-01'
+    days_since_review: 438
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 730
+  - doc: doc-04
+    case: boundary:approaching_edge
+    control: true
+    health: healthy
+    basis: analysis
+    last_reviewed_on: '2025-12-01'
+    days_since_review: 620
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 730
+  - doc: doc-05
+    case: cadence:asset_inventory
+    health: healthy
+    basis: upload
+    last_reviewed_on: '2027-07-20'
+    days_since_review: 24
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-06
+    case: cadence:risk_assessment
+    health: approaching
+    basis: upload
+    last_reviewed_on: '2026-08-27'
+    days_since_review: 351
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-07
+    case: category:null
+    health: healthy
+    basis: upload
+    last_reviewed_on: '2026-04-16'
+    days_since_review: 484
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 730
+  - doc: doc-08
+    case: boundary:cadence_edge
+    health: needs_review
+    basis: upload
+    last_reviewed_on: '2026-08-12'
+    days_since_review: 366
+    regulatory_change: false
+    attention: true
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-09
+    case: regulatory_change
+    control: true
+    health: healthy
+    basis: analysis
+    last_reviewed_on: '2027-06-19'
+    days_since_review: 55
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 176
+  - doc: doc-10
+    case: not_counted
+    health: approaching
+    basis: upload
+    last_reviewed_on: '2026-09-16'
+    days_since_review: 331
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-11
+    case: basis:upload_newer
+    control: true
+    health: needs_review
+    basis: analysis
+    last_reviewed_on: '2026-07-15'
+    days_since_review: 394
+    regulatory_change: false
+    attention: true
+    names_withheld: false
+    cadence_days: 365
+  excluded:
+  - doc: doc-12
+    case: excluded
+    kind: document_type_baa
+  counts:
+    documents: 11
+    attention: 2
+    health:
+      approaching: 2
+      healthy: 7
+      needs_review: 2
+    regulatory_change: 0

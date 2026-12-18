@@ -1,0 +1,117 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic
+  test data for compliance tooling. It is not based on any real organization. Its name, sites, people, systems,
+  vendors and findings are made up, and any resemblance to an actual organization, place or person is coincidental.
+  No engagement described here took place.'
+entity: quillmere
+split: dev
+hash: 'sha256 over each dev file in name order: ''<entity>/<agent_id>/<file name>'' then its bytes'
+count: items per case (an item is an entry with a case under expected, or the scenario's own case)
+kinds:
+  document_health:
+    files: 6
+    sha256: 9adfd4d64fc484272f9f1e8bfc5780c327b79dd45b59e8bddca48e5f5e715176
+    cases:
+      basis:upload_newer: 3
+      boundary:approaching_edge: 4
+      boundary:cadence_edge: 4
+      cadence:asset_inventory: 2
+      cadence:audit_report: 2
+      cadence:notice_consent: 1
+      cadence:policy_procedure: 3
+      cadence:risk_assessment: 2
+      cadence:training_record: 1
+      cadence:vendor_contract: 1
+      category:null: 2
+      excluded: 12
+      never_analyzed: 4
+      not_counted: 9
+      override:looser_ignored: 7
+      override:tighter: 1
+      regulatory_change: 11
+      withheld: 5
+    controls:
+      basis:upload_newer: 3
+      boundary:approaching_edge: 2
+      boundary:cadence_edge: 2
+      category:null: 1
+      excluded: 2
+      never_analyzed: 1
+      not_counted: 1
+      override:tighter: 1
+      regulatory_change: 4
+      withheld: 2
+    by_kind:
+      excluded:
+        archived: 1
+        category_baa: 3
+        document_type_baa: 3
+        evidence: 2
+        incident_report: 1
+  gap_closure:
+    files: 6
+    sha256: dfc7c79799306449d5ca5211bedc8701f2b46ee1b02232bebcac93d99391c5d6
+    cases:
+      area:access_controls: 9
+      area:audit_controls: 4
+      area:baa: 4
+      area:documentation: 8
+      area:general: 8
+      area:incident_response: 4
+      area:physical_safeguards: 1
+      area:risk_assessment: 5
+      area:training: 6
+      not_current:incomplete: 5
+      not_current:superseded: 14
+      not_stale:closed: 6
+      not_stale:not_accepted: 11
+      stale:accepted: 6
+      stale:accepted_with_edit: 5
+      tier:dropped: 9
+      window:activity_resets: 7
+      window:recently_nudged: 3
+      window:setting: 5
+    controls:
+      area:general: 3
+      not_current:incomplete: 2
+      not_current:superseded: 7
+      not_stale:closed: 1
+      not_stale:not_accepted: 3
+      stale:accepted: 2
+      stale:accepted_with_edit: 2
+      tier:dropped: 4
+      window:activity_resets: 3
+      window:setting: 2
+  regulatory_watch:
+    files: 7
+    sha256: 28f412b3cdfe0e9c9e84eea04f891ec540ea49da553fcf9503a97af9f8f7e41a
+    cases:
+      cap:20: 2
+      eval_empty:sentinel_off: 1
+      excluded:backfill: 3
+      excluded:internal_source: 6
+      excluded:window: 6
+      quiet_week: 1
+      relevance:affects: 6
+      relevance:framework_citation: 7
+      relevance:title_topics: 12
+    controls:
+      cap:20: 1
+      excluded:backfill: 2
+      excluded:internal_source: 3
+      excluded:window: 3
+      relevance:affects: 2
+      relevance:framework_citation: 3
+      relevance:title_topics: 1
+    by_kind:
+      excluded:backfill:
+        backfill: 1
+      excluded:internal_source:
+        internal_source: 3
+      excluded:window:
+        window: 3
+      relevance:affects:
+        not_relevant: 2
+      relevance:framework_citation:
+        not_relevant: 3
+      relevance:title_topics:
+        not_relevant: 1

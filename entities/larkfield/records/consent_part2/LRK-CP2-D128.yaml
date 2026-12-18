@@ -1,0 +1,42 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-CP2-D128
+record_kind: consent_part2
+split: dev
+part2: true
+patient: PATIENT-0128
+mrn: MRN LRK-013632
+dob: '2004-01-14'
+requester:
+  token: PATIENT-0128
+  role: patient
+recipient:
+  designation: family member named by the patient
+  org: ORG-0128
+purpose: So the recipient can help me keep my appointments
+form_fields:
+  patient_name: PATIENT-0128
+  discloser: Larkfield Recovery Services, all program staff
+  information_description: Billing statements and dates of service from 2027-05-27 to 2027-09-16
+  recipient: family member named by the patient (ORG-0128)
+  purpose: So the recipient can help me keep my appointments
+  revocation_statement: I may revoke this consent in writing at any time, except to the extent the program has already
+    acted on it. To revoke, give or send a written revocation to the program's front desk.
+  expiration: This consent expires on 2028-09-15
+  signature: signed by PATIENT-0128
+  signature_date: '2027-09-16'
+dates:
+  signed: '2027-09-16'
+  received: '2027-09-23'
+  released: '2027-10-02'
+  expires: '2028-09-15'
+  revoked: null
+expected:
+  verdict: valid
+  missing_elements: []
+  defects: []
+  deadline: null
+  assumptions: []
+  case: control:sufficient_purpose:narrow_purpose
+  control: true

@@ -1,0 +1,47 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D101
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-0101
+mrn: MRN QLM-799819
+dob: '1985-11-13'
+requester:
+  token: REQUESTER-0096
+  role: outside requester
+recipient:
+  designation: employee assistance program
+  org: ORG-0101
+purpose: So the recipient can support my return-to-work plan
+form_fields:
+  information_description: Attendance records and clinic completion status as of 2027-09-19
+  discloser: Quillmere Community Health, health information services
+  recipient: employee assistance program (ORG-0101)
+  purpose: So the recipient can support my return-to-work plan
+  expiration: At the discretion of the records department
+  signature: signed by PATIENT-0101
+  signature_date: '2027-09-19'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+  redisclosure_statement: Information disclosed under this authorization may be redisclosed by the recipient and
+    may no longer be protected by federal privacy rules.
+dates:
+  signed: '2027-09-19'
+  received: '2027-10-01'
+  released: '2027-10-10'
+  expires: null
+  revoked: null
+expected:
+  verdict: defective
+  missing_elements: []
+  defects:
+  - code: 164.508(c)(1)(v)
+    kind: insufficient_element
+  deadline: null
+  assumptions: []
+  case: defect:insufficient_expiration:discretion_expiration
+  control: false

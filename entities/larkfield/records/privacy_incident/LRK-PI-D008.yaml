@@ -1,0 +1,67 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-PI-D008
+record_kind: privacy_incident
+split: dev
+payload:
+  discovered_on: '2027-03-19'
+  occurred_on: '2027-03-19'
+  occurred_from: null
+  occurred_to: null
+  medium: electronic
+  incident_type: lost_device
+  data_categories:
+  - contact
+  - diagnosis_codes
+  - name
+  - sud_treatment
+  individuals_affected: 18
+  estimated: false
+  residents_by_state:
+    WA: 18
+  recipient_class: unknown
+  acquired_or_viewed: unknown
+  encryption: unknown
+  mitigation:
+  - none
+  role: covered_entity
+  part2: true
+  narrative: A staff member could not find an agency phone after a community outreach event. It has not been found.
+  law_enforcement_statement: null
+as_of: '2027-03-30'
+expected:
+  safe_harbor: undetermined
+  possible_exception: null
+  notices:
+  - to: individuals
+    control: 164.404(b)
+    due: '2027-05-18'
+    status: open_within_deadline
+    assumptions: &id001
+    - B5
+  - to: hhs
+    control: 164.408(c)
+    due: '2028-02-29'
+    status: open_within_deadline
+    assumptions: *id001
+  hhs:
+    route: annual_log
+    due: '2028-02-29'
+  media:
+    required: false
+    states: []
+  state_notices:
+  - state: WA
+    to: residents
+    control: RCW 19.255.010(8)
+    due: null
+    status: deemed
+    deemed_by: RCW 19.255.030(1)
+    assumptions:
+    - B4
+  facts_missing:
+  - acquired_or_viewed
+  - encryption
+  gate: true
+  case: incident:encryption_unknown

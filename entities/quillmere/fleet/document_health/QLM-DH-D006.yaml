@@ -1,0 +1,326 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: QLM-DH-D006
+agent_id: document_health
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-07-28'
+workspace: {}
+seed:
+  documents:
+  - doc: doc-01
+    title: MCO delegation audit report
+    category: audit_report
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-08-31'
+    versions: []
+    archived: false
+  - doc: doc-02
+    title: 'Policy IT-02: Workstation and Device Use'
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-08-22'
+    versions: []
+    archived: false
+  - doc: doc-03
+    title: 'Policy P-02: Clinical Records'
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-10-24'
+    versions: []
+    archived: false
+  - doc: doc-04
+    title: 'Procedure PS-02: Peer Specialist Supervision'
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-05-11'
+    versions: []
+    archived: false
+  - doc: doc-05
+    title: Business Associate Agreement with the IT contractor
+    category: baa
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-12-13'
+    versions: []
+    archived: false
+  - doc: doc-06
+    title: 'Incident report: misdirected fax'
+    category: incident_report
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2027-06-08'
+    versions: []
+    archived: false
+  - doc: doc-07
+    title: Risk Management Plan
+    category: risk_assessment
+    document_type: general
+    sensitivity: phi
+    part2: false
+    uploaded_on: '2026-05-07'
+    versions: []
+    archived: false
+  - doc: doc-08
+    title: 'Policy P-04: Release of Health Care Information'
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-07-06'
+    versions: []
+    archived: false
+  - doc: doc-09
+    title: Device and system inventory
+    category: asset_inventory
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-08-20'
+    versions: []
+    archived: false
+  - doc: doc-10
+    title: 'Policy P-02: Clinical Records (copy 2)'
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-06-04'
+    versions: []
+    archived: false
+  - doc: doc-11
+    title: 'Policy IT-02: Workstation and Device Use (copy 2)'
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-03-02'
+    versions: []
+    archived: false
+  - doc: doc-12
+    title: Incident Response Plan
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-09-29'
+    versions: []
+    archived: false
+  - doc: doc-13
+    title: Training completion log
+    category: training_record
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-09-15'
+    versions: []
+    archived: false
+  analyses:
+  - analysis: an-01
+    type: risk_assessment
+    docs:
+    - doc-01
+    completed_on: '2026-09-20'
+    status: complete
+  - analysis: an-02
+    type: gap_analysis
+    doc: doc-02
+    completed_on: '2026-09-18'
+    status: complete
+  - analysis: an-03
+    type: manual_analysis
+    doc: doc-02
+    completed_on: '2027-06-17'
+    status: failed
+    overall_assessment: 'Analysis failed: the document could not be parsed.'
+  - analysis: an-04
+    type: manual_analysis
+    doc: doc-04
+    completed_on: '2026-08-14'
+    status: complete
+    overall_assessment: EXCELLENT
+  - analysis: an-05
+    type: gap_analysis
+    doc: doc-04
+    completed_on: '2027-06-23'
+    status: running
+  - analysis: an-06
+    type: gap_analysis
+    doc: doc-08
+    completed_on: '2027-03-25'
+    status: complete
+  - analysis: an-07
+    type: manual_analysis
+    doc: doc-10
+    completed_on: '2027-01-30'
+    status: complete
+    overall_assessment: NEEDS_IMPROVEMENT
+    at: '12:00'
+  - analysis: an-08
+    type: gap_analysis
+    doc: doc-11
+    completed_on: '2026-11-11'
+    status: complete
+  - analysis: an-09
+    type: risk_assessment
+    docs:
+    - doc-12
+    completed_on: '2027-04-10'
+    status: complete
+  - analysis: an-10
+    type: risk_assessment
+    docs:
+    - doc-13
+    completed_on: '2027-07-08'
+    status: in_progress
+  sentinel_matches:
+  - doc: doc-10
+    matched_on: '2027-01-30'
+    at: '12:00'
+  - doc: doc-11
+    matched_on: '2026-11-28'
+  - doc: doc-12
+    matched_on: '2027-05-24'
+expected:
+  documents:
+  - doc: doc-01
+    case: boundary:approaching_edge
+    health: approaching
+    basis: analysis
+    last_reviewed_on: '2026-09-20'
+    days_since_review: 311
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-02
+    case: not_counted
+    health: approaching
+    basis: analysis
+    last_reviewed_on: '2026-09-18'
+    days_since_review: 313
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-03
+    case: never_analyzed
+    health: never_analyzed
+    basis: null
+    last_reviewed_on: null
+    days_since_review: null
+    regulatory_change: false
+    attention: true
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-04
+    case: not_counted
+    health: approaching
+    basis: analysis
+    last_reviewed_on: '2026-08-14'
+    days_since_review: 348
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-07
+    case: withheld
+    health: needs_review
+    basis: upload
+    last_reviewed_on: '2026-05-07'
+    days_since_review: 447
+    regulatory_change: false
+    attention: true
+    names_withheld: true
+    cadence_days: 365
+  - doc: doc-08
+    case: cadence:policy_procedure
+    health: healthy
+    basis: analysis
+    last_reviewed_on: '2027-03-25'
+    days_since_review: 125
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-09
+    case: never_analyzed
+    control: true
+    health: approaching
+    basis: upload
+    last_reviewed_on: '2026-08-20'
+    days_since_review: 342
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-10
+    case: regulatory_change
+    control: true
+    health: healthy
+    basis: analysis
+    last_reviewed_on: '2027-01-30'
+    days_since_review: 179
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-11
+    case: regulatory_change
+    health: needs_review
+    basis: analysis
+    last_reviewed_on: '2026-11-11'
+    days_since_review: 259
+    regulatory_change: true
+    attention: true
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-12
+    case: not_counted
+    health: healthy
+    basis: analysis
+    last_reviewed_on: '2027-04-10'
+    days_since_review: 109
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-13
+    case: not_counted
+    health: approaching
+    basis: upload
+    last_reviewed_on: '2026-09-15'
+    days_since_review: 316
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  excluded:
+  - doc: doc-05
+    case: excluded
+    kind: category_baa
+  - doc: doc-06
+    case: excluded
+    kind: incident_report
+  counts:
+    documents: 11
+    attention: 3
+    health:
+      approaching: 5
+      healthy: 3
+      needs_review: 2
+      never_analyzed: 1
+    regulatory_change: 1

@@ -1,0 +1,127 @@
+fictional_notice: "FICTIONAL. Lanternway Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization. Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization, place or person is coincidental. No engagement described here took place."
+# BAA contract dates for the reference platform's vendor_baa_tracker (fleet step 9). Each entry is what a person would
+# PATCH to /baas/{id}/dates (fields as in services/baa/contract_dates.ContractDatesUpdate), plus its
+# subcontractor list. The `expected` block is the label: core/baa_transition.transition_status at each
+# as_of, and the plain expiry check on the tracker's review date. Labels are written by hand and
+# recomputed by tests/test_baa_dates.py from the 164.532(e) dates (as amended by FR 2026-23429).
+# `document` is the BAA as uploaded (tools/gen_baa_docs.py renders it from this file).
+# Rows 1, 2, 8 and 9 are the T09 inventory's BAAs; the rest came in by vendor intake after T09's
+# September 2026 review. The SMS vendor and the form plugin still have no BAA (T09's planted gaps).
+review_date: "2026-12-12"           # the tracker's as-of for the expiry check
+expiring_window_days: 90
+as_of_dates: ["2026-12-12", "2027-08-01", "2027-10-15", "2028-02-01"]
+baas:
+- id: LW-BAA-01
+  vendor: Cloud EHR (T09 row 1)
+  document: baas/documents/LW-BAA-01-cloud-ehr.md
+  dates: {executed_date: "2021-03-15", effective_date: "2021-04-01", modification_dates: [], term_end_date: null,
+          auto_renews: false, renewal_term_months: null}
+  subcontractors: [{role: hosting provider, generic_name: "cloud infrastructure provider"},
+                   {role: backup, generic_name: "offsite backup service"}]
+  case: pre-2026 BAA, untouched
+  expected:
+    expiry: no_term_end
+    transition:
+      "2026-12-12": {state: in_grace, grace_until: "2028-01-18"}
+      "2027-08-01": {state: in_grace, grace_until: "2028-01-18"}
+      "2027-10-15": {state: in_grace, grace_until: "2028-01-18"}
+      "2028-02-01": {state: grace_ended, grace_until: "2028-01-18", deciding_modification: null}
+- id: LW-BAA-02
+  vendor: Telehealth video platform (T09 row 2)
+  document: baas/documents/LW-BAA-02-telehealth-video-platform.md
+  dates: {executed_date: "2023-06-01", effective_date: null, modification_dates: [], term_end_date: "2026-05-31",
+          auto_renews: true, renewal_term_months: 12}
+  subcontractors: [{role: hosting provider, generic_name: "cloud infrastructure provider"}]
+  case: automatic renewal (2027-06-01) inside the modification window
+  expected:
+    expiry: auto_renews
+    transition:
+      "2026-12-12": {state: in_grace, grace_until: "2028-01-18"}
+      "2027-08-01": {state: grace_lost_by_modification, deciding_modification: "2027-06-01"}
+      "2027-10-15": {state: grace_lost_by_modification, deciding_modification: "2027-06-01"}
+      "2028-02-01": {state: grace_lost_by_modification, deciding_modification: "2027-06-01"}
+- id: LW-BAA-03
+  vendor: Claims clearinghouse (T09 row 8)
+  document: baas/documents/LW-BAA-03-claims-clearinghouse.md
+  dates: {executed_date: "2022-10-01", effective_date: null, modification_dates: [], term_end_date: "2027-09-30",
+          auto_renews: true, renewal_term_months: 12}
+  subcontractors: [{role: print and mail, generic_name: "statement printing vendor"}]
+  case: automatic renewal (2027-10-01) after the compliance date and before 2028-01-18
+  expected:
+    expiry: auto_renews
+    transition:
+      "2026-12-12": {state: in_grace, grace_until: "2028-01-18"}
+      "2027-08-01": {state: in_grace, grace_until: "2028-01-18"}
+      "2027-10-15": {state: grace_ended, grace_until: "2027-10-01", deciding_modification: "2027-10-01"}
+      "2028-02-01": {state: grace_ended, grace_until: "2027-10-01", deciding_modification: "2027-10-01"}
+- id: LW-BAA-04
+  vendor: IT managed services provider (T09 row 9)
+  document: baas/documents/LW-BAA-04-it-managed-services-provider.md
+  dates: {executed_date: "2020-02-01", effective_date: null, modification_dates: ["2025-02-01", "2027-03-10"],
+          term_end_date: null, auto_renews: false, renewal_term_months: null}
+  subcontractors: [{role: remote monitoring, generic_name: "remote monitoring and management tool"},
+                   {role: backup, generic_name: "cloud backup provider"}]
+  case: renewed 2025 (before the window, no effect); amendment signed 2026-12, taking effect 2027-03-10, that moves backups to a new region (inside the window)
+  expected:
+    expiry: no_term_end
+    transition:
+      "2026-12-12": {state: in_grace, grace_until: "2028-01-18"}
+      "2027-08-01": {state: grace_lost_by_modification, deciding_modification: "2027-03-10"}
+      "2027-10-15": {state: grace_lost_by_modification, deciding_modification: "2027-03-10"}
+      "2028-02-01": {state: grace_lost_by_modification, deciding_modification: "2027-03-10"}
+- id: LW-BAA-05
+  vendor: Secure document destruction vendor (intake 2026-12)
+  document: baas/documents/LW-BAA-05-secure-document-destruction-vendor.md
+  dates: {executed_date: "2026-12-01", effective_date: null, modification_dates: [], term_end_date: "2027-11-30",
+          auto_renews: false, renewal_term_months: null}
+  subcontractors: []
+  case: entered on or after 2026-11-19, so the new rule applies with no transition
+  expected:
+    expiry: ok
+    transition:
+      "2026-12-12": {state: new_rule_applies, amend_by: "2027-07-19"}
+      "2027-08-01": {state: new_rule_applies, amend_by: "2027-07-19"}
+      "2027-10-15": {state: new_rule_applies, amend_by: "2027-07-19"}
+      "2028-02-01": {state: new_rule_applies, amend_by: "2027-07-19"}
+- id: LW-BAA-06
+  vendor: Interpreter service (intake 2026-11)
+  document: baas/documents/LW-BAA-06-interpreter-service.md
+  dates: {executed_date: null, effective_date: null, modification_dates: [], term_end_date: null,
+          auto_renews: false, renewal_term_months: null}
+  subcontractors: [{role: remote interpreters, generic_name: "contract interpreter pool"}]
+  case: the copy on file is unsigned and undated
+  expected:
+    expiry: no_term_end
+    transition:
+      "2026-12-12": {state: unknown_dates}
+      "2027-08-01": {state: unknown_dates}
+      "2027-10-15": {state: unknown_dates}
+      "2028-02-01": {state: unknown_dates}
+- id: LW-BAA-07
+  vendor: Statement mailing house (intake 2026-10, a short contract for the year-end statement run)
+  document: baas/documents/LW-BAA-07-statement-mailing-house.md
+  dates: {executed_date: "2026-10-15", effective_date: null, modification_dates: [], term_end_date: "2027-01-31",
+          auto_renews: false, renewal_term_months: null}
+  subcontractors: []
+  case: term ends within 90 days of the review date, no automatic renewal
+  expected:
+    expiry: expiring_within_window
+    transition:
+      "2026-12-12": {state: in_grace, grace_until: "2028-01-18"}
+      "2027-08-01": {state: in_grace, grace_until: "2028-01-18"}
+      "2027-10-15": {state: in_grace, grace_until: "2028-01-18"}
+      "2028-02-01": {state: grace_ended, grace_until: "2028-01-18", deciding_modification: null}
+- id: LW-BAA-08
+  vendor: Transcription service (intake 2026-10, a one-month pilot)
+  document: baas/documents/LW-BAA-08-transcription-service.md
+  dates: {executed_date: "2026-10-01", effective_date: null, modification_dates: [], term_end_date: "2026-10-31",
+          auto_renews: false, renewal_term_months: null}
+  subcontractors: [{role: transcription, generic_name: "offshore transcription subcontractor"}]
+  case: term ended before the review date and wasn't renewed
+  expected:
+    expiry: expired
+    transition:
+      "2026-12-12": {state: in_grace, grace_until: "2028-01-18"}
+      "2027-08-01": {state: in_grace, grace_until: "2028-01-18"}
+      "2027-10-15": {state: in_grace, grace_until: "2028-01-18"}
+      "2028-02-01": {state: grace_ended, grace_until: "2028-01-18", deciding_modification: null}

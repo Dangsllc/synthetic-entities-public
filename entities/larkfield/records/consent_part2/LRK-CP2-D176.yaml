@@ -1,0 +1,42 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-CP2-D176
+record_kind: consent_part2
+split: dev
+part2: true
+patient: PATIENT-1040
+mrn: MRN LRK-235760
+dob: '1988-04-14'
+requester:
+  token: PATIENT-1040
+  role: patient
+recipient:
+  designation: outside therapist in private practice
+  org: ORG-1040
+purpose: Coordination of care with the recipient
+form_fields:
+  patient_name: PATIENT-1040
+  discloser: Larkfield Recovery Services, all program staff
+  information_description: Discharge summary and aftercare referrals dated 2027-05-26
+  recipient: outside therapist in private practice (ORG-1040)
+  purpose: Coordination of care with the recipient
+  revocation_statement: I may revoke this consent in writing at any time, except to the extent the program has already
+    acted on it. To revoke, give or send a written revocation to the program's front desk.
+  expiration: This consent expires on 2028-05-25
+  signature: signed by PATIENT-1040
+  signature_date: '2027-05-26'
+dates:
+  signed: '2027-05-26'
+  received: '2027-05-31'
+  released: '2027-06-09'
+  expires: '2028-05-25'
+  revoked: null
+expected:
+  verdict: valid
+  missing_elements: []
+  defects: []
+  deadline: null
+  assumptions: []
+  case: control:sufficient_purpose:narrow_purpose
+  control: true

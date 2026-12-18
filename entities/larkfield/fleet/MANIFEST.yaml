@@ -1,0 +1,100 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic
+  test data for compliance tooling. It is not based on any real organization. Its name, sites, people, systems,
+  vendors and findings are made up, and any resemblance to an actual organization, place or person is coincidental.
+  No engagement described here took place.'
+entity: larkfield
+split: dev
+hash: 'sha256 over each dev file in name order: ''<entity>/<agent_id>/<file name>'' then its bytes'
+count: items per case (an item is an entry with a case under expected, or the scenario's own case)
+kinds:
+  document_health:
+    files: 3
+    sha256: b0e52d0891b1c81f42236b5debd3e87b8efabd24c607119ffcafd72a5acc0020
+    cases:
+      basis:upload_newer: 2
+      boundary:cadence_edge: 1
+      cadence:notice_consent: 1
+      cadence:other: 2
+      cadence:vendor_contract: 1
+      category:null: 2
+      excluded: 6
+      never_analyzed: 1
+      not_counted: 5
+      override:looser_ignored: 5
+      override:tighter: 4
+      regulatory_change: 4
+      withheld: 3
+    controls:
+      basis:upload_newer: 1
+      category:null: 2
+      excluded: 1
+      never_analyzed: 1
+      not_counted: 3
+      override:tighter: 1
+      regulatory_change: 2
+      withheld: 1
+    by_kind:
+      excluded:
+        archived: 1
+        evidence: 1
+        questionnaire: 3
+  gap_closure:
+    files: 3
+    sha256: 79cdce7e258ddf147764eeba37dcba66223343bccd744eb05bd46b067d6e36e0
+    cases:
+      area:access_controls: 2
+      area:audit_controls: 5
+      area:baa: 5
+      area:general: 3
+      area:incident_response: 3
+      area:physical_safeguards: 6
+      area:risk_assessment: 3
+      area:training: 1
+      not_current:incomplete: 3
+      not_current:superseded: 6
+      not_stale:closed: 4
+      not_stale:not_accepted: 4
+      stale:accepted: 2
+      stale:accepted_with_edit: 2
+      tier:dropped: 4
+      window:activity_resets: 1
+      window:recently_nudged: 4
+      window:setting: 3
+    controls:
+      area:general: 1
+      not_current:superseded: 2
+      not_stale:closed: 2
+      stale:accepted_with_edit: 1
+      tier:dropped: 1
+      window:recently_nudged: 3
+      window:setting: 2
+  regulatory_watch:
+    files: 5
+    sha256: ca2660c2808276039521f0392cb7b9a62692bb530a7cf818b213fab38758768c
+    cases:
+      cap:20: 1
+      eval_empty:sentinel_off: 1
+      excluded:backfill: 1
+      excluded:internal_source: 1
+      excluded:window: 4
+      quiet_week: 1
+      relevance:affects: 3
+      relevance:framework_citation: 9
+      relevance:title_topics: 10
+    controls:
+      excluded:internal_source: 1
+      excluded:window: 2
+      relevance:affects: 1
+      relevance:framework_citation: 3
+      relevance:title_topics: 7
+    by_kind:
+      excluded:backfill:
+        backfill: 1
+      excluded:window:
+        window: 2
+      relevance:affects:
+        not_relevant: 1
+      relevance:framework_citation:
+        not_relevant: 3
+      relevance:title_topics:
+        not_relevant: 7

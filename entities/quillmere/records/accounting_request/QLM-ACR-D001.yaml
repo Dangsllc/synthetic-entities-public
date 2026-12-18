@@ -1,0 +1,46 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-ACR-D001
+record_kind: accounting_request
+split: dev
+patient: PATIENT-2001
+mrn: MRN QLM-845919
+payload:
+  patient_identifier: MRN QLM-845919
+  dates:
+    received: '2027-05-01'
+as_of: '2027-06-18'
+prior_accountings: []
+suspensions:
+- QLM-DS-D001
+expected:
+  entries:
+    QLM-DL-D001:
+      status: held
+      control: 164.528(a)(2)
+    QLM-DL-D002:
+      status: included
+      missing: []
+  groups: []
+  deadline:
+    due: '2027-06-30'
+    due_control: 164.528(c)(1)
+    extended_max: '2027-07-30'
+    extended_control: 164.528(c)(1)(ii)
+    status: open_within_deadline
+  fee:
+    free: true
+    control: 164.528(c)(2)
+  period:
+    from: '2021-05-01'
+    to: '2027-05-01'
+    part2_from: '2024-05-01'
+  counts:
+    held: 1
+    included: 1
+  flagged: []
+  general_problems: 0
+  unmatched_nearby: []
+  missed: []
+  case: accounting:suspension_oral_within_30

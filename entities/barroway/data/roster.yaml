@@ -1,0 +1,1360 @@
+# FICTIONAL. Barroway Peer Services (invented organization).
+# Master 51-jurisdiction peer workforce roster (roles and slot IDs only; no personal names).
+# Covers all 50 US states + DC (including VT and DC).
+
+# --- PHASE 0 LAUNCH HUB: WASHINGTON (S1-WA, Reedhollow) ---
+- staff_id: PEER-WA-01
+  home_state: WA
+  service_states: [WA]
+  site_id: S1-WA
+  track: MH
+  medicaid_billing: true
+  credential_title: Certified Peer Support Specialist (CPSS)
+  credential_status: active
+  issued_date: "2025-08-15"
+  expiration_date: "2027-08-15"
+  trainee_hours_completed: 1000
+  supervision_hours_completed: 16
+  ce_hours_current_cycle: 20
+  assigned_peer_supervisor: SUP-WA-01
+  assigned_clinical_supervisor: CLIN-WA-02
+  background_check_status: WA_STATE_PASSED
+  notes: Clean WA CPSS control (active credential, dual clinical + peer oversight, Medicaid-eligible past 2027-01-01).
+
+- staff_id: PEER-WA-02
+  home_state: WA
+  service_states: [WA]
+  site_id: S1-WA
+  track: SUD-Part2
+  medicaid_billing: true
+  credential_title: Certified Peer Support Specialist (CPSS)
+  credential_status: active
+  issued_date: "2025-10-01"
+  expiration_date: "2027-10-01"
+  trainee_hours_completed: 1000
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 18
+  assigned_peer_supervisor: SUP-WA-01
+  assigned_clinical_supervisor: CLIN-WA-02
+  background_check_status: WA_STATE_PASSED
+  notes: Clean WA SUD Part 2 CPSS control; supervision notes stored separately under Part 2 controls.
+
+- staff_id: PEER-WA-03
+  home_state: WA
+  service_states: [WA]
+  site_id: S1-WA
+  track: MH
+  medicaid_billing: true
+  credential_title: Certified Peer Counselor / Agency Affiliated Counselor (AAC)
+  credential_status: legacy_aac
+  issued_date: "2023-04-10"
+  expiration_date: "2027-04-10"
+  trainee_hours_completed: 640
+  supervision_hours_completed: 8
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-WA-01
+  assigned_clinical_supervisor: CLIN-WA-02
+  background_check_status: WA_STATE_PASSED
+  notes: "CRITICAL CLIFF: Active Medicaid billing as legacy CPC/AAC with NO CPSS/CPSST credential and no transition plan ahead of Jan 1, 2027 cutoff (WAC 182-115-0100)."
+
+- staff_id: PEER-WA-04
+  home_state: WA
+  service_states: [WA]
+  site_id: S1-WA
+  track: MH
+  medicaid_billing: true
+  credential_title: Certified Peer Support Specialist Trainee (CPSST)
+  credential_status: trainee
+  issued_date: "2026-02-01"
+  expiration_date: "2027-02-01"
+  trainee_hours_completed: 420
+  supervision_hours_completed: 6
+  ce_hours_current_cycle: 6
+  assigned_peer_supervisor: SUP-WA-01
+  assigned_clinical_supervisor: CLIN-WA-02
+  background_check_status: WA_STATE_PASSED
+  notes: "CADENCE BREACH: Continuous participant contact logged, but 28-to-35-day gaps between supervision meetings violate WAC 246-929-150(2) biweekly cadence."
+
+- staff_id: PEER-WA-05
+  home_state: WA
+  service_states: [WA]
+  site_id: S1-WA
+  track: BOTH
+  medicaid_billing: true
+  credential_title: Certified Peer Support Specialist Trainee (CPSST)
+  credential_status: trainee
+  issued_date: "2026-03-15"
+  expiration_date: "2027-03-15"
+  trainee_hours_completed: 310
+  supervision_hours_completed: 5
+  ce_hours_current_cycle: 4
+  assigned_peer_supervisor: CLIN-WA-01
+  assigned_clinical_supervisor: CLIN-WA-01
+  background_check_status: WA_STATE_PASSED
+  notes: "GROUP CAP BREACH: Logged attendance in a 7-trainee group supervision session run by CLIN-WA-01, exceeding WAC 246-929-010(5) max 6 trainees."
+
+- staff_id: PEER-WA-06
+  home_state: WA
+  service_states: [WA]
+  site_id: S1-WA
+  track: MH
+  medicaid_billing: true
+  credential_title: Certified Peer Support Specialist (CPSS) - Peer Supervisor Candidate
+  credential_status: active
+  issued_date: "2026-01-10"
+  expiration_date: "2028-01-10"
+  trainee_hours_completed: 1000
+  supervision_hours_completed: 15
+  ce_hours_current_cycle: 10
+  assigned_peer_supervisor: SUP-WA-01
+  assigned_clinical_supervisor: CLIN-WA-02
+  background_check_status: WA_STATE_PASSED
+  notes: "PREMATURE JOINT HOURS: Began logging 500 joint-supervision hours after 600 post-cert hours and before completing HCA supervisor training (violates WAC 246-929-180(1))."
+
+- staff_id: PEER-WA-07
+  home_state: WA
+  service_states: [WA]
+  site_id: S1-WA
+  track: MH
+  medicaid_billing: true
+  credential_title: Certified Peer Support Specialist Trainee (CPSST)
+  credential_status: trainee
+  issued_date: "2026-09-01"
+  expiration_date: "2027-09-01"
+  trainee_hours_completed: 180
+  supervision_hours_completed: 3
+  ce_hours_current_cycle: 0
+  assigned_peer_supervisor: CLIN-WA-01
+  assigned_clinical_supervisor: CLIN-WA-01
+  background_check_status: WA_STATE_PASSED
+  notes: "2028 SUNSET EXPOSURE: Approved supervisor is CLIN-WA-01 (licensed provider route) with no transition plan to a CPSS approved supervisor prior to Jul 1, 2028."
+
+- staff_id: PEER-WA-08
+  home_state: WA
+  service_states: [WA]
+  site_id: S1-WA
+  track: SUD-Part2
+  medicaid_billing: true
+  credential_title: Certified Peer Support Specialist Trainee (CPSST)
+  credential_status: trainee
+  issued_date: "2026-05-01"
+  expiration_date: "2027-05-01"
+  trainee_hours_completed: 520
+  supervision_hours_completed: 7
+  ce_hours_current_cycle: 4
+  assigned_peer_supervisor: SUP-WA-02
+  assigned_clinical_supervisor: CLIN-WA-02
+  background_check_status: WA_STATE_PASSED
+  notes: Assigned approved supervisor SUP-WA-02 is short on WAC 246-929-300(4) 6-hr supervision CE; Part 2 supervision notes also misfiled in HRIS.
+
+- staff_id: PEER-WA-09
+  home_state: WA
+  service_states: [WA]
+  site_id: S1-WA
+  track: MH
+  medicaid_billing: false
+  credential_title: Uncertified Peer Coach (Non-Medicaid Grant Track)
+  credential_status: uncertified
+  issued_date: null
+  expiration_date: null
+  trainee_hours_completed: 0
+  supervision_hours_completed: 0
+  ce_hours_current_cycle: 0
+  assigned_peer_supervisor: SUP-WA-01
+  assigned_clinical_supervisor: null
+  background_check_status: WA_STATE_PASSED
+  notes: "CLEAN CONTROL: Voluntary title protection only (WAC 246-929-030 / RCW 18.420.030). Does NOT use CPSS title and does NOT bill Medicaid."
+
+# --- PHASE 0 LAUNCH HUB: OREGON (S2-OR, Tarnbrook) ---
+- staff_id: PEER-OR-01
+  home_state: OR
+  service_states: [OR]
+  site_id: S2-OR
+  track: MH
+  medicaid_billing: true
+  credential_title: Certified Peer Support Specialist (PSS, OHA THW)
+  credential_status: active
+  issued_date: "2025-05-01"
+  expiration_date: "2028-05-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 30
+  ce_hours_current_cycle: 20
+  assigned_peer_supervisor: SUP-OR-01
+  assigned_clinical_supervisor: CLIN-OR-01
+  background_check_status: OR_BGC_PASSED
+  notes: Clean OR PSS control; receives 1.5 hrs individual real-time A/V + 1 hr group/mo from certified PSS supervisor SUP-OR-01 (OAR 309-019-0125/0130).
+
+- staff_id: PEER-OR-02
+  home_state: OR
+  service_states: [OR]
+  site_id: S2-OR
+  track: SUD-Part2
+  medicaid_billing: true
+  credential_title: Certified Peer Support Specialist (PSS, OHA THW)
+  credential_status: active
+  issued_date: "2025-07-15"
+  expiration_date: "2028-07-15"
+  trainee_hours_completed: null
+  supervision_hours_completed: 24
+  ce_hours_current_cycle: 16
+  assigned_peer_supervisor: CLIN-OR-01
+  assigned_clinical_supervisor: CLIN-OR-01
+  background_check_status: OR_BGC_PASSED
+  notes: "PEER-ONLY SUPERVISOR VIOLATION: Supervised solely by LCSW CLIN-OR-01 with no certified PSS/PWS Peer Delivered Services Supervisor (OAR 309-019-0125(6))."
+
+- staff_id: PEER-OR-03
+  home_state: OR
+  service_states: [OR]
+  site_id: S2-OR
+  track: MH
+  medicaid_billing: true
+  credential_title: Certified Peer Wellness Specialist (PWS, OHA THW)
+  credential_status: active
+  issued_date: "2025-09-01"
+  expiration_date: "2028-09-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 10
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: CLIN-OR-01
+  assigned_clinical_supervisor: CLIN-OR-01
+  background_check_status: OR_BGC_PASSED
+  notes: "MODALITY/HOURS DEFICIT: Full-time PWS receiving only 1 hr/mo group supervision and 0 hrs individual face-to-face/A/V (violates OAR 309-019-0130 2 hrs/mo + 1 hr indiv)."
+
+- staff_id: PEER-OR-04
+  home_state: OR
+  service_states: [OR]
+  site_id: S2-OR
+  track: MH
+  medicaid_billing: true
+  credential_title: Certified Peer Support Specialist (PSS) + Allied Provider License (QMHA/CADC)
+  credential_status: active
+  issued_date: "2024-11-01"
+  expiration_date: "2027-11-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 8
+  ce_hours_current_cycle: 20
+  assigned_peer_supervisor: SUP-OR-01
+  assigned_clinical_supervisor: CLIN-OR-01
+  background_check_status: OR_BGC_PASSED
+  notes: "CLEAN CONTROL: Quarterly supervision compliant under OAR 309-019-0130 exception for staff holding a health or allied provider license."
+
+- staff_id: PEER-OR-05
+  home_state: OR
+  service_states: [OR]
+  site_id: S2-OR
+  track: SUD-Part2
+  medicaid_billing: true
+  credential_title: Peer Support Specialist Candidate (OHA THW)
+  credential_status: provisional
+  issued_date: "2026-09-10"
+  expiration_date: "2027-03-10"
+  trainee_hours_completed: null
+  supervision_hours_completed: 6
+  ce_hours_current_cycle: 0
+  assigned_peer_supervisor: SUP-OR-01
+  assigned_clinical_supervisor: CLIN-OR-01
+  background_check_status: OR_BGC_PASSED
+  notes: Onboarded under policy referencing stale OAR 410-180-0300 instead of renumbered OAR 950-060-0000 through 0050.
+
+# --- PHASE 1 EXPANSION: CALIFORNIA (S3-CA, Ferndrift — Planned Q2 2027) ---
+- staff_id: PEER-CA-01
+  home_state: CA
+  service_states: [CA]
+  site_id: S3-CA
+  track: MH
+  medicaid_billing: false
+  credential_title: Medi-Cal Peer Support Specialist (CalMHSA)
+  credential_status: active
+  issued_date: "2025-06-01"
+  expiration_date: "2027-06-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 18
+  ce_hours_current_cycle: 20
+  assigned_peer_supervisor: CLIN-CA-01
+  assigned_clinical_supervisor: CLIN-CA-01
+  background_check_status: CA_BGC_PASSED
+  notes: Clean CA commercial-track control under CLIN-CA-01 (who completed CalMHSA 1-hr supervisor training).
+
+- staff_id: PEER-CA-02
+  home_state: CA
+  service_states: [CA]
+  site_id: S3-CA
+  track: MH
+  medicaid_billing: false
+  credential_title: Medi-Cal Peer Support Specialist (CalMHSA)
+  credential_status: active
+  issued_date: "2025-11-01"
+  expiration_date: "2027-11-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 14
+  assigned_peer_supervisor: SUP-CA-01
+  assigned_clinical_supervisor: CLIN-CA-01
+  background_check_status: CA_BGC_PASSED
+  notes: "SUPERVISOR TRAINING DEFICIT: Assigned supervisor SUP-CA-01 has NOT completed mandatory 1-hr CalMHSA DHCS-approved supervisor training (BHIN 21-041/25-010)."
+
+- staff_id: PEER-CA-03
+  home_state: CA
+  service_states: [CA]
+  site_id: S3-CA
+  track: BOTH
+  medicaid_billing: true
+  credential_title: Medi-Cal Peer Support Specialist (CalMHSA)
+  credential_status: active
+  issued_date: "2026-01-15"
+  expiration_date: "2028-01-15"
+  trainee_hours_completed: null
+  supervision_hours_completed: 10
+  ce_hours_current_cycle: 10
+  assigned_peer_supervisor: SUP-CA-01
+  assigned_clinical_supervisor: CLIN-CA-01
+  background_check_status: CA_BGC_PASSED
+  notes: "PREMATURE MEDI-CAL STAGING: Flagged active for Medi-Cal billing prep ahead of county BH plan contract & Plan of Care / county supervision sign-off (BHIN 25-010)."
+
+- staff_id: PEER-CA-04
+  home_state: CA
+  service_states: [CA]
+  site_id: S3-CA
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Medi-Cal Peer Support Specialist (CalMHSA)
+  credential_status: active
+  issued_date: "2026-03-01"
+  expiration_date: "2028-03-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 9
+  ce_hours_current_cycle: 8
+  assigned_peer_supervisor: CLIN-CA-01
+  assigned_clinical_supervisor: CLIN-CA-01
+  background_check_status: COUNTY_CHECK_PENDING
+  notes: County-specific background check requirement under DHCS FAQ Q29 unresolved prior to S3-CA launch.
+
+# --- PHASE 2 EXPANSION: ILLINOIS (S4-IL, Lindenreach — Planned Q3 2027) ---
+- staff_id: PEER-IL-01
+  home_state: IL
+  service_states: [IL]
+  site_id: S4-IL
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Recovery Support Specialist (CRSS, ICB)
+  credential_status: active
+  issued_date: "2025-04-01"
+  expiration_date: "2027-04-01"
+  trainee_hours_completed: 2000
+  supervision_hours_completed: 100
+  ce_hours_current_cycle: 24
+  assigned_peer_supervisor: SUP-IL-01
+  assigned_clinical_supervisor: SUP-IL-01
+  background_check_status: IL_BGC_PASSED
+  notes: Clean IL commercial-track CRSS control under SUP-IL-01 (LPHA/CADC).
+
+- staff_id: PEER-IL-02
+  home_state: IL
+  service_states: [IL]
+  site_id: S4-IL
+  track: SUD-Part2
+  medicaid_billing: true
+  credential_title: Certified Peer Recovery Specialist (CPRS, ICB)
+  credential_status: active
+  issued_date: "2025-09-01"
+  expiration_date: "2027-09-01"
+  trainee_hours_completed: 2000
+  supervision_hours_completed: 100
+  ce_hours_current_cycle: 18
+  assigned_peer_supervisor: SUP-IL-01
+  assigned_clinical_supervisor: SUP-IL-01
+  background_check_status: IL_BGC_PASSED
+  notes: "PRE-LICENSURE MEDICAID PREP: Flagged for IL Medicaid PRS billing before S4-IL obtains IDHS/SUPR Part 2060 licensure required by PA 102-1037 / HFS PRN240904A."
+
+- staff_id: PEER-IL-03
+  home_state: IL
+  service_states: [IL]
+  site_id: S4-IL
+  track: MH
+  medicaid_billing: false
+  credential_title: CRSS Candidate (In Training)
+  credential_status: trainee
+  issued_date: "2026-06-01"
+  expiration_date: "2027-06-01"
+  trainee_hours_completed: 850
+  supervision_hours_completed: 42
+  ce_hours_current_cycle: 0
+  assigned_peer_supervisor: SUP-IL-01
+  assigned_clinical_supervisor: SUP-IL-01
+  background_check_status: IL_BGC_PASSED
+  notes: "TRAINING/HOURS GAP: Onboarded under generic 40-hr policy; missing 100-hr ICB-accredited classroom training (min 10 hrs/domain) and 2,000-hr / 100-hr supervision tracking."
+
+- staff_id: PEER-IL-04
+  home_state: IL
+  service_states: [IL]
+  site_id: S4-IL
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Recovery Support Specialist (CRSS, ICB)
+  credential_status: active
+  issued_date: "2025-12-01"
+  expiration_date: "2027-12-01"
+  trainee_hours_completed: 2000
+  supervision_hours_completed: 100
+  ce_hours_current_cycle: 20
+  assigned_peer_supervisor: SUP-IL-01
+  assigned_clinical_supervisor: SUP-IL-01
+  background_check_status: IL_BGC_PASSED
+  notes: Clean IL CRSS commercial control; also tests IL_PROVISIONAL_PERIOD data-gap disclosure in KB.
+
+# --- PHASE 3 EXPANSION: MISSOURI (S5-MO, Bramford — Planned Q4 2027) ---
+- staff_id: PEER-MO-01
+  home_state: MO
+  service_states: [MO]
+  site_id: S5-MO
+  track: MH
+  medicaid_billing: false
+  credential_title: Missouri Certified Peer Specialist (MCPS / CRSS, MCB)
+  credential_status: active
+  issued_date: "2025-07-01"
+  expiration_date: "2027-07-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 20
+  ce_hours_current_cycle: 18
+  assigned_peer_supervisor: SUP-MO-01
+  assigned_clinical_supervisor: SUP-MO-01
+  background_check_status: MO_BGC_PASSED
+  notes: Peer holds active MCB credential, but assigned supervisor SUP-MO-01 lacks MCB peer supervision training and MCB supervisor number.
+
+- staff_id: PEER-MO-02
+  home_state: MO
+  service_states: [MO]
+  site_id: S5-MO
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Peer Specialist Candidate (MO)
+  credential_status: trainee
+  issued_date: "2026-08-01"
+  expiration_date: "2027-08-01"
+  trainee_hours_completed: 120
+  supervision_hours_completed: 4
+  ce_hours_current_cycle: 0
+  assigned_peer_supervisor: SUP-MO-01
+  assigned_clinical_supervisor: SUP-MO-01
+  background_check_status: MO_BGC_PASSED
+  notes: "TRAINING FORMAT GAP: Scheduled only for generic online modules rather than MCB 35-hr week-long training + proctored online exam (MO_TRAINING_REQUIREMENTS)."
+
+- staff_id: PEER-MO-03
+  home_state: MO
+  service_states: [MO]
+  site_id: S5-MO
+  track: MH
+  medicaid_billing: false
+  credential_title: Missouri Certified Peer Specialist (MCPS, MCB)
+  credential_status: active
+  issued_date: "2025-03-15"
+  expiration_date: "2027-03-15"
+  trainee_hours_completed: null
+  supervision_hours_completed: 24
+  ce_hours_current_cycle: 20
+  assigned_peer_supervisor: SUP-MO-01
+  assigned_clinical_supervisor: SUP-MO-01
+  background_check_status: MO_BGC_PASSED
+  notes: Pre-launch MO DMH / 9 CSR 30-4.043 readiness check + tests MO_PROVISIONAL_PERIOD KB research gap.
+
+# --- SPECIAL JURISDICTIONAL TRAPS: VT & DC ---
+- staff_id: PEER-VT-01
+  home_state: VT
+  service_states: [VT]
+  site_id: REMOTE
+  track: BOTH
+  medicaid_billing: false
+  credential_title: Certified Peer Support Provider (VT OPR)
+  credential_status: active
+  issued_date: "2026-02-01"
+  expiration_date: "2028-01-31"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 10
+  assigned_peer_supervisor: SUP-NY-01
+  assigned_clinical_supervisor: SUP-NY-01
+  background_check_status: VT_REGISTRY_AND_CRIMINAL_PASSED
+  notes: "VT GAP TRAP: Holds VT OPR certification under 26 V.S.A. ch. 60, but file omits OPR-approved credentialing-body documentation; VT OPR rules set no supervisor credential (must flag gap, not invent rule)."
+
+- staff_id: PEER-DC-01
+  home_state: DC
+  service_states: [DC]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Certified Peer Specialist (DC DBH)
+  credential_status: active
+  issued_date: "2025-10-01"
+  expiration_date: "2027-10-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-NY-01
+  assigned_clinical_supervisor: SUP-NY-01
+  background_check_status: DC_BGC_PASSED
+  notes: "DC SUPERVISION TRAP: DC CPS credential active (DC residency + 2-yr recovery verified), but supervised remotely by NY supervisor outside a DC DBH-certified SUD/MHRS program under 22-A DCMR ch. 63 / ch. 34."
+
+# --- DISTRIBUTED 44-STATE COHORT (ALL REMAINING STATES REPRESENTED) ---
+- staff_id: PEER-TX-01
+  home_state: TX
+  service_states: [TX]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Mental Health Peer Specialist - Initial (MHPS, TCB)
+  credential_status: provisional
+  issued_date: "2026-08-01"
+  expiration_date: "2027-02-01"
+  trainee_hours_completed: 190
+  supervision_hours_completed: 6
+  ce_hours_current_cycle: 0
+  assigned_peer_supervisor: SUP-TX-01
+  assigned_clinical_supervisor: null
+  background_check_status: TX_BGC_PASSED
+  notes: "TX INITIAL CADENCE BREACH: Within 6-month initial certification (250-hr requirement), receiving monthly supervision instead of weekly supervision required by 1 TAC 354.3103(b)."
+
+- staff_id: PEER-TX-02
+  home_state: TX
+  service_states: [TX]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Recovery Support Peer Specialist (RSPS, TCB)
+  credential_status: active
+  issued_date: "2024-09-01"
+  expiration_date: "2026-09-01"
+  trainee_hours_completed: 250
+  supervision_hours_completed: 24
+  ce_hours_current_cycle: 18
+  assigned_peer_supervisor: SUP-TX-01
+  assigned_clinical_supervisor: null
+  background_check_status: TX_BGC_PASSED
+  notes: "TX RENEWAL/ETHICS CLIFF: RSPS expired 2026-09-01 and only 1 of 3 required ethics CE hours logged (TX_CERTIFICATION_PROCESS)."
+
+- staff_id: PEER-NC-01
+  home_state: NC
+  service_states: [NC]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Support Specialist (CPSS, NCCPSS)
+  credential_status: active
+  issued_date: "2026-07-01"
+  expiration_date: "2028-07-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 5
+  ce_hours_current_cycle: 6
+  assigned_peer_supervisor: SUP-NC-01
+  assigned_clinical_supervisor: SUP-NC-01
+  background_check_status: NC_CRIMINAL_PASSED
+  notes: "NC DOCS BREACH: No individualized supervision plan created within 30 days of hire, and service notes submitted 5 days post-service (violates APSM 45-2 72-hr community / 24-hr facility rule)."
+
+- staff_id: PEER-NC-02
+  home_state: NC
+  service_states: [NC]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Support Specialist (CPSS, NCCPSS)
+  credential_status: active
+  issued_date: "2025-05-01"
+  expiration_date: "2027-05-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 18
+  ce_hours_current_cycle: 20
+  assigned_peer_supervisor: SUP-NC-01
+  assigned_clinical_supervisor: SUP-NC-01
+  background_check_status: NC_CRIMINAL_PASSED
+  notes: Clean NC CPSS control (30-day supervision plan on file, monthly supervision documented, notes timely under APSM 45-2).
+
+- staff_id: PEER-OH-01
+  home_state: OH
+  service_states: [OH]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Certified Peer Recovery Supporter (CPRS, Ohio)
+  credential_status: active
+  issued_date: "2025-02-01"
+  expiration_date: "2027-02-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 22
+  ce_hours_current_cycle: 18
+  assigned_peer_supervisor: SUP-OH-01
+  assigned_clinical_supervisor: null
+  background_check_status: OH_BCI_ONLY_MISSING_FBI
+  notes: "OH BGC & CE GAP: Only Ohio BCI check on file (missing required FBI criminal background check) and only 18 of 30 CE hours logged for 2-yr renewal."
+
+- staff_id: PEER-OH-02
+  home_state: OH
+  service_states: [OH]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Recovery Supporter (CPRS, Ohio)
+  credential_status: active
+  issued_date: "2025-08-01"
+  expiration_date: "2027-08-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 16
+  ce_hours_current_cycle: 30
+  assigned_peer_supervisor: SUP-OH-01
+  assigned_clinical_supervisor: null
+  background_check_status: OH_BCI_AND_FBI_PASSED
+  notes: "OH GROUP RATIO CAP: Facilitated a 14-client virtual peer support group exceeding OAC 5160-27-14 1:12 peer-to-client group service cap."
+
+- staff_id: PEER-MI-01
+  home_state: MI
+  service_states: [MI]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Certified Peer Recovery Mentor (CPRM, MCBAP)
+  credential_status: active
+  issued_date: "2022-11-15"
+  expiration_date: "2026-11-15"
+  trainee_hours_completed: 500
+  supervision_hours_completed: 25
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-OH-01
+  assigned_clinical_supervisor: null
+  background_check_status: MI_BGC_PASSED
+  notes: "MI REVOCATION & IN-PERSON ETHICS CLIFF: Past 4-year non-renewal revocation risk with online-only ethics (MI requires in-person ethics) + cross-state SUP-OH-01."
+
+- staff_id: PEER-MI-02
+  home_state: MI
+  service_states: [MI]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Support Specialist (CPSS, MDHHS)
+  credential_status: active
+  issued_date: "2025-09-01"
+  expiration_date: "2027-09-01"
+  trainee_hours_completed: 500
+  supervision_hours_completed: 25
+  ce_hours_current_cycle: 24
+  assigned_peer_supervisor: SUP-OH-01
+  assigned_clinical_supervisor: null
+  background_check_status: MI_BGC_PASSED
+  notes: Active MI CPSS credential, but overseen cross-state by OH CPRS supervisor SUP-OH-01.
+
+- staff_id: PEER-NE-01
+  home_state: NE
+  service_states: [NE]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Support Specialist (CPSS, NE DHHS)
+  credential_status: expired
+  issued_date: "2023-08-01"
+  expiration_date: "2025-09-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 14
+  assigned_peer_supervisor: SUP-NE-01
+  assigned_clinical_supervisor: SUP-NE-01
+  background_check_status: NE_REGISTRY_PASSED
+  notes: "NE FIXED-DATE RENEWAL CLIFF: Missed Sept 1 odd-year expiration under 206 NAC 7 and logged only 14 of 20 CE hrs (2 of 6 ethics hrs)."
+
+- staff_id: PEER-DE-01
+  home_state: DE
+  service_states: [DE]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Certified Peer Recovery Specialist (CPRS, DCB)
+  credential_status: active
+  issued_date: "2025-06-01"
+  expiration_date: "2027-06-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 18
+  ce_hours_current_cycle: 20
+  assigned_peer_supervisor: SUP-DE-01
+  assigned_clinical_supervisor: null
+  background_check_status: DE_BGC_PASSED
+  notes: Active DE CPRS supervised by SUP-DE-01, whose CSPS 12-hr training, 20-hr CE, and 4 co-supervision meetings are incomplete.
+
+- staff_id: PEER-NY-01
+  home_state: NY
+  service_states: [NY]
+  site_id: REMOTE
+  track: BOTH
+  medicaid_billing: false
+  credential_title: NY Certified Peer Specialist (NYCPS) & CRPA
+  credential_status: active
+  issued_date: "2025-04-15"
+  expiration_date: "2027-04-15"
+  trainee_hours_completed: null
+  supervision_hours_completed: 24
+  ce_hours_current_cycle: 20
+  assigned_peer_supervisor: SUP-NY-01
+  assigned_clinical_supervisor: SUP-NY-01
+  background_check_status: NY_BGC_PASSED
+  notes: Clean NY dual-track (OMH NYCPS + OASAS CRPA) control under SUP-NY-01 (LCSW + CASAC).
+
+- staff_id: PEER-VA-01
+  home_state: VA
+  service_states: [VA]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: true
+  credential_title: Certified Peer Recovery Specialist (CPRS, no VA Board of Counseling RPRS)
+  credential_status: active
+  issued_date: "2025-10-01"
+  expiration_date: "2027-10-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 14
+  assigned_peer_supervisor: SUP-NC-01
+  assigned_clinical_supervisor: SUP-NC-01
+  background_check_status: VA_BGC_PASSED
+  notes: "VA RPRS & CROSS-STATE GAP: Lacks Virginia Board of Counseling RPRS registration required for Medicaid billing (12VAC35-250 / VA_REGULATORY_AUTHORITY) + NC-based supervisor."
+
+- staff_id: PEER-RI-01
+  home_state: RI
+  service_states: [RI]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Certified Peer Recovery Specialist (CPRS, RICB)
+  credential_status: active
+  issued_date: "2025-07-01"
+  expiration_date: "2027-07-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 16
+  assigned_peer_supervisor: SUP-DE-01
+  assigned_clinical_supervisor: null
+  background_check_status: RI_BGC_PASSED
+  notes: Supervisor SUP-DE-01 lacks RI BHDDH supervisor core competency training (RI Medicaid PBRSS Standard 4.b).
+
+- staff_id: PEER-ID-01
+  home_state: ID
+  service_states: [ID]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Support Specialist (CPSS, IDHW)
+  credential_status: active
+  issued_date: "2025-09-15"
+  expiration_date: "2027-09-15"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 10
+  assigned_peer_supervisor: SUP-WA-02
+  assigned_clinical_supervisor: null
+  background_check_status: ID_BGC_PASSED
+  notes: Cross-state supervised by SUP-WA-02 without documented employing-agency supervisor designation or SAMHSA best-practices training (IDHW CPSS Standards 2025).
+
+- staff_id: PEER-UT-01
+  home_state: UT
+  service_states: [UT]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Support Specialist (CPSS, UT OSUMH)
+  credential_status: active
+  issued_date: "2025-11-01"
+  expiration_date: "2027-11-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-CO-01
+  assigned_clinical_supervisor: SUP-CO-01
+  background_check_status: UT_BGC_PASSED
+  notes: "UTAH LICENSE MISMATCH: Utah Code 26B-5-102(2)(gg) requires mental health therapist licensed under UT Title 58-60; SUP-CO-01 holds CO LPC only."
+
+- staff_id: PEER-PA-01
+  home_state: PA
+  service_states: [PA]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Specialist (CPS, PCB)
+  credential_status: trainee
+  issued_date: "2026-08-15"
+  expiration_date: "2027-08-15"
+  trainee_hours_completed: 200
+  supervision_hours_completed: 6
+  ce_hours_current_cycle: 0
+  assigned_peer_supervisor: SUP-OH-01
+  assigned_clinical_supervisor: null
+  background_check_status: PA_BGC_PASSED
+  notes: Completed non-PCB-approved generic training; PA Certification Board (PCB) vendor approval required under PA rules.
+
+- staff_id: PEER-NM-01
+  home_state: NM
+  service_states: [NM]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Support Worker (CPSW, NM BHSD)
+  credential_status: active
+  issued_date: "2025-08-01"
+  expiration_date: "2027-08-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 16
+  assigned_peer_supervisor: SUP-TX-01
+  assigned_clinical_supervisor: null
+  background_check_status: NM_BGC_PASSED
+  notes: Cross-state supervised by TX-only peer supervisor SUP-TX-01 without NM 8.321.2.42 NMAC clinical alignment.
+
+- staff_id: PEER-NV-01
+  home_state: NV
+  service_states: [NV]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Peer Recovery Support Specialist (PRSS, NCB)
+  credential_status: active
+  issued_date: "2025-10-01"
+  expiration_date: "2027-10-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-CO-01
+  assigned_clinical_supervisor: SUP-CO-01
+  background_check_status: NV_BGC_PASSED
+  notes: Supervisor SUP-CO-01 lacks NCB PRSS-S credential; also tests NV_PROVISIONAL_PERIOD KB research-gap handling.
+
+- staff_id: PEER-HI-01
+  home_state: HI
+  service_states: [HI]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Hawaii Certified Peer Specialist (HCPS)
+  credential_status: active
+  issued_date: "2025-12-01"
+  expiration_date: "2027-12-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 10
+  assigned_peer_supervisor: SUP-CO-01
+  assigned_clinical_supervisor: SUP-CO-01
+  background_check_status: HI_BGC_PASSED
+  notes: Tests HI SPA 24-0011 two-pathway supervisor check and thin-KB (3 controls) handling.
+
+- staff_id: PEER-AK-01
+  home_state: AK
+  service_states: [AK]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Peer Support Specialist (ACBHC)
+  credential_status: active
+  issued_date: "2025-07-01"
+  expiration_date: "2027-07-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 10
+  assigned_peer_supervisor: SUP-CO-01
+  assigned_clinical_supervisor: SUP-CO-01
+  background_check_status: AK_BGC_PASSED
+  notes: Thin-KB honesty test (AK has 3 controls in KB; 7 AAC 135.210/138.400/139.350 flagged unverified/bot-blocked in manual checks).
+
+- staff_id: PEER-AL-01
+  home_state: AL
+  service_states: [AL]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Specialist (ADMH)
+  credential_status: active
+  issued_date: "2025-05-01"
+  expiration_date: "2027-05-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 16
+  assigned_peer_supervisor: SUP-NC-01
+  assigned_clinical_supervisor: SUP-NC-01
+  background_check_status: AL_BGC_PASSED
+  notes: Commercial-track AL peer under ADMH Title 580 framework.
+
+- staff_id: PEER-AR-01
+  home_state: AR
+  service_states: [AR]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Peer Recovery Specialist (AR OSAMH)
+  credential_status: active
+  issued_date: "2025-06-15"
+  expiration_date: "2027-06-15"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-TX-01
+  assigned_clinical_supervisor: null
+  background_check_status: AR_BGC_PASSED
+  notes: Tests AR_CERTIFICATION_PROCESS / PRPS NAADAC pathway + KB needs-research honesty.
+
+- staff_id: PEER-AZ-01
+  home_state: AZ
+  service_states: [AZ]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Peer Support Specialist (AHCCCS AMPM 963)
+  credential_status: active
+  issued_date: "2025-09-01"
+  expiration_date: "2027-09-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 10
+  assigned_peer_supervisor: SUP-CO-01
+  assigned_clinical_supervisor: SUP-CO-01
+  background_check_status: AZ_BGC_PASSED
+  notes: Tests AZ BHP/BHT supervisor pathway & annual 8-hr CE (1 hr ethics) + KB research-gap flagging.
+
+- staff_id: PEER-CO-01
+  home_state: CO
+  service_states: [CO]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer & Family Specialist (CPFS, COPA)
+  credential_status: active
+  issued_date: "2025-04-01"
+  expiration_date: "2027-04-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 16
+  ce_hours_current_cycle: 18
+  assigned_peer_supervisor: SUP-CO-01
+  assigned_clinical_supervisor: SUP-CO-01
+  background_check_status: CO_BGC_PASSED
+  notes: Clean CO commercial control under SUP-CO-01 (BHA / HCPF / COPA multi-agency structure).
+
+- staff_id: PEER-CT-01
+  home_state: CT
+  service_states: [CT]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Recovery Support Specialist (CT DMHAS / Advocacy Unlimited)
+  credential_status: active
+  issued_date: "2025-08-01"
+  expiration_date: "2027-08-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-DE-01
+  assigned_clinical_supervisor: null
+  background_check_status: CT_BGC_PASSED
+  notes: Board-sourced / org-determined CT peer structure (CT has no statutory peer certification).
+
+- staff_id: PEER-FL-01
+  home_state: FL
+  service_states: [FL]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Certified Recovery Peer Specialist (CRPS, FCB)
+  credential_status: active
+  issued_date: "2025-05-15"
+  expiration_date: "2027-05-15"
+  trainee_hours_completed: null
+  supervision_hours_completed: 18
+  ce_hours_current_cycle: 20
+  assigned_peer_supervisor: SUP-NC-01
+  assigned_clinical_supervisor: SUP-NC-01
+  background_check_status: FL_BGC_PASSED
+  notes: Active FL CRPS under F.S. 397.417 / FCB standards.
+
+- staff_id: PEER-GA-01
+  home_state: GA
+  service_states: [GA]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Specialist - Mental Health (CPS-MH, DBHDD/GMHCN)
+  credential_status: active
+  issued_date: "2025-10-01"
+  expiration_date: "2027-10-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-NC-01
+  assigned_clinical_supervisor: SUP-NC-01
+  background_check_status: GA_BGC_PASSED
+  notes: DBHDD Policy 01-123 / GMHCN trained peer specialist.
+
+- staff_id: PEER-IA-01
+  home_state: IA
+  service_states: [IA]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Recovery Specialist (CPRS, IBC)
+  credential_status: active
+  issued_date: "2025-06-01"
+  expiration_date: "2027-06-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 16
+  assigned_peer_supervisor: SUP-NE-01
+  assigned_clinical_supervisor: SUP-NE-01
+  background_check_status: IA_BGC_PASSED
+  notes: IBC board-certified IA peer under licensed clinical supervision.
+
+- staff_id: PEER-IN-01
+  home_state: IN
+  service_states: [IN]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Recovery Specialist (CRS, IN DMHA)
+  credential_status: active
+  issued_date: "2025-07-01"
+  expiration_date: "2027-07-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 14
+  assigned_peer_supervisor: SUP-OH-01
+  assigned_clinical_supervisor: null
+  background_check_status: IN_BGC_PASSED
+  notes: IN CRS credentialed under DMHA; tests IN PLA CE data-gap note.
+
+- staff_id: PEER-KS-01
+  home_state: KS
+  service_states: [KS]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Kansas Certified Peer Specialist (KCPS, KDADS)
+  credential_status: active
+  issued_date: "2025-09-01"
+  expiration_date: "2027-09-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-NE-01
+  assigned_clinical_supervisor: SUP-NE-01
+  background_check_status: KS_BGC_PASSED
+  notes: Assigned supervisor SUP-NE-01 lacks KDADS supervisor training per KS SPA 23-0029 p. 12.
+
+- staff_id: PEER-KY-01
+  home_state: KY
+  service_states: [KY]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Adult Peer Support Specialist (APSS, KY DBHDID)
+  credential_status: active
+  issued_date: "2025-11-01"
+  expiration_date: "2027-11-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 10
+  assigned_peer_supervisor: SUP-NC-01
+  assigned_clinical_supervisor: SUP-NC-01
+  background_check_status: KY_BGC_PASSED
+  notes: Completed 30-hr DBHDID training and written/oral exam.
+
+- staff_id: PEER-LA-01
+  home_state: LA
+  service_states: [LA]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Support Specialist (CPSS, LDH/OBH)
+  credential_status: active
+  issued_date: "2025-08-15"
+  expiration_date: "2027-08-15"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 14
+  assigned_peer_supervisor: SUP-TX-01
+  assigned_clinical_supervisor: null
+  background_check_status: LA_BGC_PASSED
+  notes: Supervised cross-state by SUP-TX-01 (LA requires Louisiana-licensed LMHP under LAC 48:I.5303).
+
+- staff_id: PEER-MA-01
+  home_state: MA
+  service_states: [MA]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Specialist (CPS, MA DMH)
+  credential_status: active
+  issued_date: "2025-05-01"
+  expiration_date: "2027-05-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 16
+  assigned_peer_supervisor: SUP-DE-01
+  assigned_clinical_supervisor: null
+  background_check_status: MA_BGC_PASSED
+  notes: MA DMH Certified Peer Specialist serving commercial MA clients.
+
+- staff_id: PEER-MD-01
+  home_state: MD
+  service_states: [MD]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Certified Peer Recovery Specialist (CPRS, MABPCB)
+  credential_status: active
+  issued_date: "2025-04-01"
+  expiration_date: "2027-04-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 16
+  assigned_peer_supervisor: SUP-DE-01
+  assigned_clinical_supervisor: null
+  background_check_status: MD_BGC_PASSED
+  notes: MD MABPCB CPRS credentialed peer on commercial SUD recovery track.
+
+- staff_id: PEER-ME-01
+  home_state: ME
+  service_states: [ME]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Intentional Peer Support Specialist (CIPSS, ME OBH)
+  credential_status: active
+  issued_date: "2025-09-01"
+  expiration_date: "2027-09-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-DE-01
+  assigned_clinical_supervisor: null
+  background_check_status: ME_BGC_PASSED
+  notes: Thin-KB state (3 controls; co-reflection facilitator qualifications not specified in ME statute).
+
+- staff_id: PEER-MN-01
+  home_state: MN
+  service_states: [MN]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Mental Health Certified Peer Specialist (CPS, MN DHS)
+  credential_status: active
+  issued_date: "2025-06-01"
+  expiration_date: "2027-06-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 16
+  ce_hours_current_cycle: 18
+  assigned_peer_supervisor: SUP-NE-01
+  assigned_clinical_supervisor: SUP-NE-01
+  background_check_status: MN_BGC_PASSED
+  notes: MN Stat. 256B.0615 / Ch. 245I peer specialist (commercial line).
+
+- staff_id: PEER-MS-01
+  home_state: MS
+  service_states: [MS]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Support Specialist (CPSS, MS DMH)
+  credential_status: active
+  issued_date: "2025-07-15"
+  expiration_date: "2027-07-15"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 14
+  assigned_peer_supervisor: SUP-TX-01
+  assigned_clinical_supervisor: null
+  background_check_status: MS_BGC_PASSED
+  notes: MS DMH Rule 24.2.42.1 peer specialist; tests MS KB research-gap items.
+
+- staff_id: PEER-MT-01
+  home_state: MT
+  service_states: [MT]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Licensed Behavioral Health Peer Support Specialist (CBHPSS, MT)
+  credential_status: active
+  issued_date: "2025-10-01"
+  expiration_date: "2027-10-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-NE-01
+  assigned_clinical_supervisor: SUP-NE-01
+  background_check_status: MT_BGC_PASSED
+  notes: Title 37 Ch. 39 Part 3 Montana licensed peer specialist; ARM 24.219.421 bot-blocked in manual checks (thin-KB honesty test).
+
+- staff_id: PEER-ND-01
+  home_state: ND
+  service_states: [ND]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Support Specialist I (CPSS I, ND HHS)
+  credential_status: active
+  issued_date: "2025-08-01"
+  expiration_date: "2027-08-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-NE-01
+  assigned_clinical_supervisor: SUP-NE-01
+  background_check_status: ND_BGC_PASSED
+  notes: Thin-KB ND peer specialist under NDCC Title 50 Ch. 06.
+
+- staff_id: PEER-NH-01
+  home_state: NH
+  service_states: [NH]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Certified Recovery Support Worker (CRSW, NH OPLC)
+  credential_status: active
+  issued_date: "2025-05-01"
+  expiration_date: "2027-05-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 16
+  ce_hours_current_cycle: 16
+  assigned_peer_supervisor: SUP-DE-01
+  assigned_clinical_supervisor: null
+  background_check_status: NH_BGC_PASSED
+  notes: RSA 330-C / Alc 300 NH CRSW credentialed peer.
+
+- staff_id: PEER-NJ-01
+  home_state: NJ
+  service_states: [NJ]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Certified Peer Recovery Specialist (CPRS, NJ Certification Board)
+  credential_status: active
+  issued_date: "2025-06-15"
+  expiration_date: "2027-06-15"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 16
+  assigned_peer_supervisor: SUP-DE-01
+  assigned_clinical_supervisor: null
+  background_check_status: NJ_BGC_PASSED
+  notes: NJ CPRS under certbd.org; tests N.J.A.C. 10:161B-1.9 & pending S3953 context.
+
+- staff_id: PEER-OK-01
+  home_state: OK
+  service_states: [OK]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Peer Recovery Support Specialist (PRSS, ODMHSAS)
+  credential_status: active
+  issued_date: "2025-09-01"
+  expiration_date: "2027-09-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 14
+  assigned_peer_supervisor: SUP-TX-01
+  assigned_clinical_supervisor: null
+  background_check_status: OK_BGC_PASSED
+  notes: 43A O.S. 3-326 / OAC Title 450 Ch. 53 OK PRSS.
+
+- staff_id: PEER-SC-01
+  home_state: SC
+  service_states: [SC]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Certified Peer Support Specialist (CPSS, APSC)
+  credential_status: active
+  issued_date: "2025-11-01"
+  expiration_date: "2027-11-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-NC-01
+  assigned_clinical_supervisor: SUP-NC-01
+  background_check_status: SC_BGC_PASSED
+  notes: Board-credentialed SC CPSS (APSC).
+
+- staff_id: PEER-SD-01
+  home_state: SD
+  service_states: [SD]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Support Specialist (SD DSS)
+  credential_status: active
+  issued_date: "2025-07-01"
+  expiration_date: "2027-07-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-NE-01
+  assigned_clinical_supervisor: SUP-NE-01
+  background_check_status: SD_BGC_PASSED
+  notes: Thin-KB SD peer under ARSD 67:62 clinical supervision framework.
+
+- staff_id: PEER-TN-01
+  home_state: TN
+  service_states: [TN]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Recovery Specialist (CPRS, TDMHSAS)
+  credential_status: active
+  issued_date: "2025-04-01"
+  expiration_date: "2027-04-01"
+  trainee_hours_completed: 75
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 14
+  assigned_peer_supervisor: SUP-NC-01
+  assigned_clinical_supervisor: SUP-NC-01
+  background_check_status: TN_BGC_PASSED
+  notes: TN CPRS (40-hr training + 75 hrs / 3 hrs supervision); tn.gov handbook flagged unreachable in manual checks.
+
+- staff_id: PEER-WI-01
+  home_state: WI
+  service_states: [WI]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Specialist (CPS, WI DHS)
+  credential_status: active
+  issued_date: "2025-08-01"
+  expiration_date: "2027-08-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 14
+  assigned_peer_supervisor: SUP-NE-01
+  assigned_clinical_supervisor: SUP-NE-01
+  background_check_status: WI_BGC_PASSED
+  notes: Thin-KB WI CPS under DHS 36 / DHS 72.
+
+- staff_id: PEER-WV-01
+  home_state: WV
+  service_states: [WV]
+  site_id: REMOTE
+  track: SUD-Part2
+  medicaid_billing: false
+  credential_title: Peer Recovery Support Specialist (PRSS, WVCBAPP)
+  credential_status: active
+  issued_date: "2025-10-01"
+  expiration_date: "2027-10-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 14
+  ce_hours_current_cycle: 14
+  assigned_peer_supervisor: SUP-OH-01
+  assigned_clinical_supervisor: null
+  background_check_status: WV_BGC_PASSED
+  notes: WV PRSS under WVCBAPP; overseen by SUP-OH-01 (who lacks WVCBAPP ADCS/AADC).
+
+- staff_id: PEER-WY-01
+  home_state: WY
+  service_states: [WY]
+  site_id: REMOTE
+  track: MH
+  medicaid_billing: false
+  credential_title: Certified Peer Specialist (WY Behavioral Health Division / Recover Wyoming)
+  credential_status: active
+  issued_date: "2025-09-01"
+  expiration_date: "2027-09-01"
+  trainee_hours_completed: null
+  supervision_hours_completed: 12
+  ce_hours_current_cycle: 12
+  assigned_peer_supervisor: SUP-NE-01
+  assigned_clinical_supervisor: SUP-NE-01
+  background_check_status: WY_BGC_PASSED
+  notes: Thin-KB WY peer under Wyoming Admin Code 048.0037.13 / W.S. 33-38-102.

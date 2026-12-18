@@ -1,0 +1,12 @@
+slug: testco
+name: Testco Clinic
+archetype: fake-arch
+fictional_notice: "**FICTIONAL.** Testco Clinic is an invented organization."
+supported_states: [XX, none]
+profile: {staff: 10}
+documents:
+  - {id: T01, file: documents/T01-policy.md.j2, title: Policy}
+  - {id: T02, file: documents/T02-plain.md, title: Plain}
+planted_flaws:
+  - {id: F-1, document: T01, expected_finding: "federal flaw", severity: high, condition: null}
+  - {id: F-2, document: T01, expected_finding: "state flaw", severity: low, condition: "state.breach.ag_notice.required"}

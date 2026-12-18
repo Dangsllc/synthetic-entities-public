@@ -1,0 +1,47 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-A508-D092
+record_kind: authorization_508
+split: dev
+part2: false
+patient: PATIENT-0092
+mrn: MRN QLM-728548
+dob: '1976-12-01'
+requester:
+  token: REQUESTER-0088
+  role: personal representative
+recipient:
+  designation: outside primary care clinic
+  org: ORG-0092
+purpose: Coordination of care with the recipient
+form_fields:
+  information_description: Laboratory test results ordered by the clinic between 2027-01-21 and 2027-09-22
+  discloser: Quillmere Community Health, health information services
+  recipient: outside primary care clinic (ORG-0092)
+  purpose: Coordination of care with the recipient
+  expiration: This authorization expires on 2028-09-21
+  signature: signed by REQUESTER-0088 for PATIENT-0092
+  signature_date: '2027-09-22'
+  revocation_statement: I may revoke this authorization in writing at any time by sending a written revocation to
+    the privacy office, except to the extent action has already been taken in reliance on it.
+  conditioning_statement: Treatment, payment, enrollment and eligibility for benefits will not be conditioned on
+    whether I sign this authorization.
+  redisclosure_statement: Information disclosed under this authorization may be redisclosed by the recipient and
+    may no longer be protected by federal privacy rules.
+  representative_authority: Signed by the patient's personal representative, acting as court-appointed guardian
+    (copy of order on file)
+dates:
+  signed: '2027-09-22'
+  received: '2027-10-21'
+  released: '2027-10-24'
+  expires: '2028-09-21'
+  revoked: null
+expected:
+  verdict: valid
+  missing_elements: []
+  defects: []
+  deadline: null
+  assumptions: []
+  case: control:representative
+  control: true

@@ -1,0 +1,719 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+entity: larkfield
+kind: consent_part2
+split: dev
+state: none
+generator:
+  tool: tools/gen_records.py
+  version: '3'
+  growth: '1'
+records: 192
+controls: 76
+flaws:
+- record_id: LRK-CP2-D001
+  case: missing_tpo:redisclosure_statement
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(10)(i)
+  defects: []
+- record_id: LRK-CP2-D004
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D005
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D007
+  case: missing:revocation_statement
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(6)
+  defects: []
+- record_id: LRK-CP2-D010
+  case: missing:purpose
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(5)
+  defects: []
+- record_id: LRK-CP2-D011
+  case: missing:signature
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(8)
+  defects: []
+- record_id: LRK-CP2-D012
+  case: missing:information_description
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(3)
+  defects: []
+- record_id: LRK-CP2-D013
+  case: missing_tpo:refusal_consequences_statement
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(10)(ii)
+  defects: []
+- record_id: LRK-CP2-D014
+  case: missing:recipient
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(4)(i)
+  defects: []
+- record_id: LRK-CP2-D015
+  case: missing:information_description
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(3)
+  defects: []
+- record_id: LRK-CP2-D016
+  case: defect:counseling_notes_combined
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(b)(2)
+- record_id: LRK-CP2-D017
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D018
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D019
+  case: defect:revoked
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(3)
+- record_id: LRK-CP2-D020
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D021
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D022
+  case: defect:revoked_before_release
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(3)
+- record_id: LRK-CP2-D023
+  case: defect:expired
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(1)
+- record_id: LRK-CP2-D024
+  case: missing_tpo:hipaa_redisclosure_statement
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(4)(iii)
+  defects: []
+- record_id: LRK-CP2-D025
+  case: missing_tpo:redisclosure_statement
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(10)(i)
+  defects: []
+- record_id: LRK-CP2-D026
+  case: multi_missing
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(2)
+  - 2.31(a)(5)
+  - 2.31(a)(9)
+  defects: []
+- record_id: LRK-CP2-D027
+  case: defect:counseling_notes_combined
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(b)(2)
+- record_id: LRK-CP2-D028
+  case: defect:counseling_notes_combined
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(b)(2)
+- record_id: LRK-CP2-D029
+  case: missing:signature_date
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(9)
+  defects: []
+- record_id: LRK-CP2-D031
+  case: defect:expired_before_release
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(1)
+- record_id: LRK-CP2-D032
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D033
+  case: missing:information_description
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(3)
+  defects: []
+- record_id: LRK-CP2-D034
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D035
+  case: missing:signature_date
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(9)
+  defects: []
+- record_id: LRK-CP2-D036
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D037
+  case: missing:patient_name
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(1)
+  defects: []
+- record_id: LRK-CP2-D039
+  case: missing:recipient
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(4)(i)
+  defects: []
+- record_id: LRK-CP2-D040
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D042
+  case: multi_missing
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(6)
+  - 2.31(a)(7)
+  defects: []
+- record_id: LRK-CP2-D043
+  case: multi_missing
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(2)
+  - 2.31(a)(5)
+  - 2.31(a)(9)
+  defects: []
+- record_id: LRK-CP2-D045
+  case: missing:patient_name
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(1)
+  defects: []
+- record_id: LRK-CP2-D046
+  case: defect:expiration_before_signature
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(1)
+- record_id: LRK-CP2-D048
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D050
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D051
+  case: defect:revoked
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(3)
+- record_id: LRK-CP2-D052
+  case: multi_missing
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(6)
+  - 2.31(a)(7)
+  defects: []
+- record_id: LRK-CP2-D054
+  case: missing_tpo:refusal_consequences_statement
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(10)(ii)
+  defects: []
+- record_id: LRK-CP2-D056
+  case: missing:discloser
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(2)
+  defects: []
+- record_id: LRK-CP2-D057
+  case: missing:expiration
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(7)
+  defects: []
+- record_id: LRK-CP2-D061
+  case: multi_missing
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(2)
+  - 2.31(a)(5)
+  - 2.31(a)(9)
+  defects: []
+- record_id: LRK-CP2-D062
+  case: defect:expired
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(1)
+- record_id: LRK-CP2-D064
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D065
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D067
+  case: defect:expired
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(1)
+- record_id: LRK-CP2-D068
+  case: defect:expired_before_release
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(1)
+- record_id: LRK-CP2-D069
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D070
+  case: missing:purpose
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(5)
+  defects: []
+- record_id: LRK-CP2-D071
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D072
+  case: missing:recipient
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(4)(i)
+  defects: []
+- record_id: LRK-CP2-D074
+  case: defect:revoked_before_release
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(3)
+- record_id: LRK-CP2-D075
+  case: defect:expiration_before_signature
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(1)
+- record_id: LRK-CP2-D076
+  case: missing:expiration
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(7)
+  defects: []
+- record_id: LRK-CP2-D077
+  case: missing:expiration
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(7)
+  defects: []
+- record_id: LRK-CP2-D080
+  case: missing:signature
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(8)
+  defects: []
+- record_id: LRK-CP2-D081
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D082
+  case: missing:discloser
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(2)
+  defects: []
+- record_id: LRK-CP2-D086
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D088
+  case: defect:revoked
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(3)
+- record_id: LRK-CP2-D089
+  case: missing:revocation_statement
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(6)
+  defects: []
+- record_id: LRK-CP2-D091
+  case: missing_tpo:hipaa_redisclosure_statement
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(4)(iii)
+  defects: []
+- record_id: LRK-CP2-D093
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D094
+  case: missing_tpo:refusal_consequences_statement
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(10)(ii)
+  defects: []
+- record_id: LRK-CP2-D096
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D097
+  case: missing:discloser
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(2)
+  defects: []
+- record_id: LRK-CP2-D098
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D106
+  case: missing_tpo:redisclosure_statement
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(10)(i)
+  defects: []
+- record_id: LRK-CP2-D108
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D109
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D110
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D111
+  case: defect:expired_before_release
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(1)
+- record_id: LRK-CP2-D114
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D120
+  case: missing:signature_date
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(9)
+  defects: []
+- record_id: LRK-CP2-D121
+  case: missing:signature
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(8)
+  defects: []
+- record_id: LRK-CP2-D122
+  case: defect:expiration_before_signature
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(1)
+- record_id: LRK-CP2-D124
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D125
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D127
+  case: missing:purpose
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(5)
+  defects: []
+- record_id: LRK-CP2-D129
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D131
+  case: multi_missing
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(6)
+  - 2.31(a)(7)
+  defects: []
+- record_id: LRK-CP2-D132
+  case: missing:revocation_statement
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(6)
+  defects: []
+- record_id: LRK-CP2-D134
+  case: defect:revoked_before_release
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(c)(3)
+- record_id: LRK-CP2-D135
+  case: missing_tpo:hipaa_redisclosure_statement
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(4)(iii)
+  defects: []
+- record_id: LRK-CP2-D136
+  case: missing:patient_name
+  verdict: defective
+  missing_elements:
+  - 2.31(a)(1)
+  defects: []
+- record_id: LRK-CP2-D138
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D139
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D140
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D142
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D143
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D145
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D146
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D151
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D152
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D153
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D155
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D158
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D160
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D162
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D164
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D167
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D168
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D169
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D171
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D173
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D178
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D180
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D183
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D185
+  case: defect:insufficient_expiration:no_event_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)
+- record_id: LRK-CP2-D186
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D189
+  case: defect:insufficient_purpose:no_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D191
+  case: defect:insufficient_purpose:wider_purpose
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(5)
+- record_id: LRK-CP2-D192
+  case: defect:insufficient_expiration:discretion_expiration
+  verdict: defective
+  missing_elements: []
+  defects:
+  - 2.31(a)(7)

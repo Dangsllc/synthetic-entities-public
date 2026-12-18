@@ -1,0 +1,357 @@
+# FICTIONAL. Barroway Peer Services (invented organization).
+# Supervisor qualification and assignment matrix (roles and slot IDs only; no personal names).
+- supervisor_id: SUP-WA-01
+  role_title: Peer Services Lead (WA)
+  role_type: peer_supervisor
+  home_state: WA
+  assigned_states: [WA]
+  site_id: S1-WA
+  license_or_credential: Certified Peer Support Specialist (CPSS)
+  qualification_pathway: WAC 246-929-170(1)(b) CPSS route (1,500+ post-cert hrs)
+  supervisor_training_completed: HCA Peer Support Specialist Supervisor Training (2025-09)
+  supervisor_registration_id: WA-CPSS-SUP-104
+  supervision_ce_hours_current_cycle: 8
+  supervision_ce_required: 6
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 4
+  max_group_size_observed: 4
+  sunset_exposure_2028_07_01: false
+  notes: Clean WA CPSS approved supervisor control; supervises 4 WA peers/trainees within 6-trainee cap.
+
+- supervisor_id: SUP-WA-02
+  role_title: Senior Peer Supervisor (WA / ID)
+  role_type: peer_supervisor
+  home_state: WA
+  assigned_states: [WA, ID]
+  site_id: S1-WA
+  license_or_credential: Certified Peer Support Specialist (CPSS)
+  qualification_pathway: WAC 246-929-170(1)(b) CPSS route
+  supervisor_training_completed: HCA Peer Support Specialist Supervisor Training (2025-06)
+  supervisor_registration_id: WA-CPSS-SUP-109
+  supervision_ce_hours_current_cycle: 2
+  supervision_ce_required: 6
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 3
+  max_group_size_observed: 3
+  sunset_exposure_2028_07_01: false
+  notes: >-
+    Deficient on WAC 246-929-300(4) supervision-specific CE (2 of 6 required hours every 2 years).
+    Also cross-state assigned to ID (PEER-ID-01) without documented ID employing-agency designation or SAMHSA best-practices supervisor training record.
+
+- supervisor_id: SUP-WA-03
+  role_title: Legacy Peer Supervisor (WA Grandfather Claim)
+  role_type: peer_supervisor
+  home_state: WA
+  assigned_states: [WA]
+  site_id: S1-WA
+  license_or_credential: Certified Peer Support Specialist (CPSS)
+  qualification_pathway: WAC 246-929-170(2) / 180(2) grandfather claim
+  supervisor_training_completed: Not documented (HCA supervisor training missing)
+  supervisor_registration_id: WA-CPSS-118
+  supervision_ce_hours_current_cycle: 6
+  supervision_ce_required: 6
+  grandfather_claim: true
+  grandfather_docs_on_file: Missing pre-2025-07-01 supervision history attestation and missing HCA training completion
+  active_supervisee_count: 2
+  max_group_size_observed: 2
+  sunset_exposure_2028_07_01: false
+  notes: Relies on WAC 246-929-170(2) grandfathering to skip 500 joint hours, but file lacks 1-year pre-July 1, 2025 supervision proof and HCA training.
+
+- supervisor_id: CLIN-WA-01
+  role_title: Behavioral Health Clinical Manager (WA)
+  role_type: dual
+  home_state: WA
+  assigned_states: [WA]
+  site_id: S1-WA
+  license_or_credential: Licensed Independent Clinical Social Worker (LICSW, RCW 18.225)
+  qualification_pathway: WAC 246-929-170(1)(a) licensed provider route + WAC 182-115-0100(1)(b) clinical supervision
+  supervisor_training_completed: Not applicable (ineligible for HCA CPSS supervisor training under WAC 182-115-0300)
+  supervisor_registration_id: WA-LICSW-4410
+  supervision_ce_hours_current_cycle: 0
+  supervision_ce_required: 0
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 7
+  max_group_size_observed: 7
+  sunset_exposure_2028_07_01: true
+  notes: >-
+    No succession plan documented for the July 1, 2028 licensed-provider approved-supervisor sunset (WAC 246-929-170(1)(a))
+    for trainees accruing hours past mid-2028. Also ran a 7-trainee group supervision session (breaches WAC 246-929-010(5) cap of 6).
+
+- supervisor_id: CLIN-WA-02
+  role_title: SUD & Integrated Clinical Director (WA)
+  role_type: clinical_supervisor
+  home_state: WA
+  assigned_states: [WA]
+  site_id: S1-WA
+  license_or_credential: Substance Use Disorder Professional (SUDP) & LMHC
+  qualification_pathway: WAC 182-115-0100(1)(b) clinical supervision of Medicaid-billed peer services (BHA WAC 246-341)
+  supervisor_training_completed: Not applicable (clinical supervision layer only; does not attest CPSST trainee hours)
+  supervisor_registration_id: WA-SUDP-8821
+  supervision_ce_hours_current_cycle: 0
+  supervision_ce_required: 0
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 4
+  max_group_size_observed: 4
+  sunset_exposure_2028_07_01: false
+  notes: Clean WA clinical supervision control for SUD Part 2 and MH Medicaid-billed peer services.
+
+- supervisor_id: SUP-OR-01
+  role_title: Peer Delivered Services Supervisor (OR)
+  role_type: peer_supervisor
+  home_state: OR
+  assigned_states: [OR]
+  site_id: S2-OR
+  license_or_credential: Certified Peer Support Specialist (PSS, OHA THW Registry) - 4 yrs BH treatment exp
+  qualification_pathway: OAR 309-019-0125(6) Peer Delivered Services Supervisor
+  supervisor_training_completed: Agency PDS supervision onboarding (no OAR-mandated external course)
+  supervisor_registration_id: OR-THW-2219
+  supervision_ce_hours_current_cycle: 20
+  supervision_ce_required: 20
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 3
+  max_group_size_observed: 3
+  sunset_exposure_2028_07_01: false
+  notes: Clean OR Peer Delivered Services Supervisor control; delivers >=1 hr/mo individual real-time A/V + group hours.
+
+- supervisor_id: CLIN-OR-01
+  role_title: Clinical Site Supervisor (OR)
+  role_type: clinical_supervisor
+  home_state: OR
+  assigned_states: [OR]
+  site_id: S2-OR
+  license_or_credential: Licensed Clinical Social Worker (LCSW, OR)
+  qualification_pathway: OAR 309-019-0125 clinical supervisor (NOT a certified PSS/PWS)
+  supervisor_training_completed: Clinical licensure supervision CE only
+  supervisor_registration_id: OR-LCSW-3105
+  supervision_ce_hours_current_cycle: 0
+  supervision_ce_required: 0
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 3
+  max_group_size_observed: 2
+  sunset_exposure_2028_07_01: false
+  notes: Erroneously assigned as SOLE supervisor (with no co-assigned PSS/PWS PDS Supervisor) for PEER-OR-02 and PEER-OR-03, violating OAR 309-019-0125(6).
+
+- supervisor_id: SUP-CA-01
+  role_title: Regional Peer Lead (CA Expansion)
+  role_type: peer_supervisor
+  home_state: CA
+  assigned_states: [CA]
+  site_id: S3-CA
+  license_or_credential: Medi-Cal Peer Support Specialist (CalMHSA) - 3 yrs BH system exp
+  qualification_pathway: CA DHCS BHIN 21-041 / 25-010 Option 1 (certified peer with 2+ yrs exp)
+  supervisor_training_completed: Missing (CalMHSA 1-hr DHCS-approved supervisor training NOT completed)
+  supervisor_registration_id: CA-MPSS-5012
+  supervision_ce_hours_current_cycle: 20
+  supervision_ce_required: 20
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 2
+  max_group_size_observed: 2
+  sunset_exposure_2028_07_01: false
+  notes: Violates CA DHCS supervisor requirement because the mandatory 1-hr CalMHSA supervisor training is not completed.
+
+- supervisor_id: CLIN-CA-01
+  role_title: Clinical Liaison (CA Expansion)
+  role_type: dual
+  home_state: CA
+  assigned_states: [CA]
+  site_id: S3-CA
+  license_or_credential: Licensed Clinical Social Worker (LCSW, CA) - 5 yrs BH exp
+  qualification_pathway: CA DHCS Option 2 (non-peer BH professional with 2+ yrs exp + CalMHSA supervisor training)
+  supervisor_training_completed: CalMHSA DHCS-Approved Peer Supervisor Training (1-hr online, 2026-04)
+  supervisor_registration_id: CA-LCSW-7741
+  supervision_ce_hours_current_cycle: 20
+  supervision_ce_required: 20
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 2
+  max_group_size_observed: 2
+  sunset_exposure_2028_07_01: false
+  notes: Clean CA supervisor control for commercial/non-Medicaid CA peers; holds CalMHSA 1-hr supervisor training.
+
+- supervisor_id: SUP-IL-01
+  role_title: Dual-Track Expansion Lead (IL)
+  role_type: dual
+  home_state: IL
+  assigned_states: [IL]
+  site_id: S4-IL
+  license_or_credential: LCSW (IL LPHA) + Certified Alcohol and Drug Counselor (CADC, ICB)
+  qualification_pathway: 59 Ill. Adm. Code 132.25 (LPHA/QMHP) & 77 Ill. Adm. Code 2060.309 (CADC)
+  supervisor_training_completed: Clinical supervision credentials current; facility SUPR Part 2060 license pending
+  supervisor_registration_id: IL-LCSW-6190
+  supervision_ce_hours_current_cycle: 30
+  supervision_ce_required: 30
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 4
+  max_group_size_observed: 4
+  sunset_exposure_2028_07_01: false
+  notes: Qualified under IL Part 132 and Part 2060 individually, but assigned to pre-SUPR Medicaid PRS launch readiness where site licensure is incomplete.
+
+- supervisor_id: SUP-MO-01
+  role_title: Central Hub Clinical Lead (MO Expansion)
+  role_type: dual
+  home_state: MO
+  assigned_states: [MO]
+  site_id: S5-MO
+  license_or_credential: Licensed Professional Counselor (LPC, MO) / QMHP
+  qualification_pathway: 9 CSR 10-7.140 QMHP pathway
+  supervisor_training_completed: Missing MCB 2-day/online Peer Supervision Training and MCB Supervisor Number
+  supervisor_registration_id: MO-LPC-3320
+  supervision_ce_hours_current_cycle: 20
+  supervision_ce_required: 20
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 4
+  max_group_size_observed: 3
+  sunset_exposure_2028_07_01: false
+  notes: Lacks mandatory Missouri Credentialing Board (MCB) peer supervision training and MCB-assigned supervisor number (MO_SUPERVISOR_TRAINING / MO_SUPERVISOR_QUALS).
+
+- supervisor_id: SUP-TX-01
+  role_title: South-Central Peer Supervisor (TX / NM / AR / LA / OK / MS)
+  role_type: peer_supervisor
+  home_state: TX
+  assigned_states: [TX, NM, AR, LA, OK, MS]
+  site_id: REMOTE
+  license_or_credential: Peer Specialist Supervisor (PSS, TCB) + RSPS
+  qualification_pathway: 1 TAC 354.3105 Peer Specialist Supervisor (TX)
+  supervisor_training_completed: TCB Peer Specialist Supervisor Training (2025-04); 20 CE hrs incl. 6 supervision hrs
+  supervisor_registration_id: TX-PSS-8812
+  supervision_ce_hours_current_cycle: 20
+  supervision_ce_required: 20
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 6
+  max_group_size_observed: 4
+  sunset_exposure_2028_07_01: false
+  notes: >-
+    Clean TX supervisor qualifications, but cross-state assigned to NM without NM clinical supervision alignment (8.321.2.42 NMAC)
+    and covering AR/LA/OK/MS where state-specific licensed-clinician or state-board supervisor credentials are required.
+
+- supervisor_id: SUP-NC-01
+  role_title: Southeast Clinical & Peer Lead (NC / VA / SC / GA / FL / AL / TN / KY)
+  role_type: dual
+  home_state: NC
+  assigned_states: [NC, VA, SC, GA, FL, AL, TN, KY]
+  site_id: REMOTE
+  license_or_credential: Licensed Clinical Mental Health Counselor (LCMHC, NC)
+  qualification_pathway: 10A NCAC 27G .0104 qualified professional (NC)
+  supervisor_training_completed: NC clinical supervision current; no VA DBHDS PRS supervisor training or FL/TN state credentials
+  supervisor_registration_id: NC-LCMHC-4092
+  supervision_ce_hours_current_cycle: 24
+  supervision_ce_required: 20
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 9
+  max_group_size_observed: 4
+  sunset_exposure_2028_07_01: false
+  notes: Clean for NC non-Medicaid oversight; cross-state assigned to VA without VA LMHP license or DBHDS peer supervisor training (VA_SUPERVISOR_QUALS).
+
+- supervisor_id: SUP-OH-01
+  role_title: Great Lakes Peer Supervisor (OH / MI / IN / WV / PA)
+  role_type: peer_supervisor
+  home_state: OH
+  assigned_states: [OH, MI, IN, WV, PA]
+  site_id: REMOTE
+  license_or_credential: Certified Peer Recovery Supporter (CPRS, OH) - 6 yrs exp
+  qualification_pathway: OAC 5122-29-15.1 Pathway 1 (Experienced Peer)
+  supervisor_training_completed: OhioMHAS / DBH Peer Supervision Training (2024-11)
+  supervisor_registration_id: OH-CPRS-5501
+  supervision_ce_hours_current_cycle: 18
+  supervision_ce_required: 30
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 6
+  max_group_size_observed: 5
+  sunset_exposure_2028_07_01: false
+  notes: >-
+    Behind on OH 30-hr CE renewal cycle (18 of 30 hrs). Cross-state assigned to MI (PEER-MI-01) and PA/WV/IN without
+    verifying state-specific supervisor licensing or IC&RC CCS/WVCBAPP ADCS requirements.
+
+- supervisor_id: SUP-DE-01
+  role_title: Mid-Atlantic Peer Supervisor (DE / MD / NJ / RI / CT / MA / NH / ME)
+  role_type: peer_supervisor
+  home_state: DE
+  assigned_states: [DE, MD, NJ, RI, CT, MA, NH, ME]
+  site_id: REMOTE
+  license_or_credential: Certified Supervision of Peer Specialists (CSPS, DCB)
+  qualification_pathway: Delaware Certification Board CSPS Pathway 2
+  supervisor_training_completed: Missing 12-hr State of Delaware standardized peer supervisor training (only general ethics logged)
+  supervisor_registration_id: DE-CSPS-214
+  supervision_ce_hours_current_cycle: 14
+  supervision_ce_required: 20
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 8
+  max_group_size_observed: 3
+  sunset_exposure_2028_07_01: false
+  notes: >-
+    Deficient on DE CSPS 12-hr standardized peer supervisor training, 20-hr CE cycle (14 logged), and 4 annual co-supervision meetings (1 logged).
+    Also assigned to RI without RI BHDDH supervisor core competency training (RI_SUPERVISOR_QUALS).
+
+- supervisor_id: SUP-NY-01
+  role_title: Northeast Dual Supervisor (NY / VT / DC)
+  role_type: dual
+  home_state: NY
+  assigned_states: [NY, VT, DC]
+  site_id: REMOTE
+  license_or_credential: LCSW (NY) + CASAC
+  qualification_pathway: 14 NYCRR Part 599 / OASAS documented qualified supervisor
+  supervisor_training_completed: NY OMH/OASAS clinical & peer supervision attestation
+  supervisor_registration_id: NY-LCSW-9921
+  supervision_ce_hours_current_cycle: 36
+  supervision_ce_required: 36
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 3
+  max_group_size_observed: 2
+  sunset_exposure_2028_07_01: false
+  notes: >-
+    Clean NY supervisor control for PEER-NY-01. Also assigned to PEER-VT-01 (VT OPR rules set no supervisor credential; flags data gap)
+    and PEER-DC-01 (lacks DC-licensed practitioner status inside a DC DBH-certified SUD/MHRS program under 22-A DCMR ch. 63).
+
+- supervisor_id: SUP-CO-01
+  role_title: Mountain-West Regional Clinical Supervisor (CO / UT / AZ / NV / HI / AK)
+  role_type: dual
+  home_state: CO
+  assigned_states: [CO, UT, AZ, NV, HI, AK]
+  site_id: REMOTE
+  license_or_credential: Licensed Professional Counselor (LPC, CO)
+  qualification_pathway: CO 2 CCR 502-1 licensed clinician pathway
+  supervisor_training_completed: CO clinical supervisor training (does NOT hold UT Title 58-60 license or NV PRSS-S)
+  supervisor_registration_id: CO-LPC-6033
+  supervision_ce_hours_current_cycle: 20
+  supervision_ce_required: 20
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 6
+  max_group_size_observed: 2
+  sunset_exposure_2028_07_01: false
+  notes: >-
+    Clean for CO non-Medicaid oversight; cross-state assigned to UT (where Utah Code 26B-5-102 / Title 58-60 requires UT-licensed mental health therapist),
+    NV (requires NV PRSS-S), and sparse/needs-research states (AZ, AK).
+
+- supervisor_id: SUP-NE-01
+  role_title: Plains-Northern Clinical Supervisor (NE / IA / KS / MN / WI / ND / SD / MT / WY)
+  role_type: dual
+  home_state: NE
+  assigned_states: [NE, IA, KS, MN, WI, ND, SD, MT, WY]
+  site_id: REMOTE
+  license_or_credential: Licensed Mental Health Practitioner (LMHP, NE)
+  qualification_pathway: NE 206 NAC 7 / 471 NAC licensed practitioner
+  supervisor_training_completed: NE clinical supervision CE (lacks KDADS KS supervisor training & MT board license)
+  supervisor_registration_id: NE-LMHP-1180
+  supervision_ce_hours_current_cycle: 22
+  supervision_ce_required: 20
+  grandfather_claim: false
+  grandfather_docs_on_file: null
+  active_supervisee_count: 9
+  max_group_size_observed: 3
+  sunset_exposure_2028_07_01: false
+  notes: Oversees Plains/Northern distributed peers including NE (206 NAC 7 renewal/CE checks), KS (KDADS supervisor training gap), and thin/research-gap states (MT, SD, WY).

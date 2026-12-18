@@ -1,0 +1,326 @@
+fictional_notice: '**FICTIONAL.** Lanternway Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+scenario_id: LWY-DH-D003
+agent_id: document_health
+split: dev
+generator:
+  tool: tools/gen_fleet.py
+  version: '1'
+as_of: '2027-06-30'
+workspace: {}
+seed:
+  documents:
+  - doc: doc-01
+    title: Subpoenas and out-of-state records requests procedure
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-06-13'
+    versions: []
+    archived: false
+  - doc: doc-02
+    title: 'Incident report: email to the wrong client'
+    category: incident_report
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2027-05-27'
+    versions: []
+    archived: false
+  - doc: doc-03
+    title: Security risk analysis status memo
+    category: risk_assessment
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-06-23'
+    versions: []
+    archived: false
+  - doc: doc-04
+    title: Psychotherapy notes policy
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-01-21'
+    versions: []
+    archived: false
+  - doc: doc-05
+    title: VAWA confidentiality and survivor-records procedure
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-06-16'
+    versions: []
+    archived: false
+  - doc: doc-06
+    title: Grant terms map
+    category: other
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2025-05-28'
+    versions: []
+    archived: false
+  - doc: doc-07
+    title: Workforce training records
+    category: training_record
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-03-15'
+    versions:
+    - '2027-02-06'
+    archived: false
+  - doc: doc-08
+    title: Telehealth platform agreement
+    category: vendor_contract
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2025-04-04'
+    versions: []
+    archived: false
+    at: '12:00'
+  - doc: doc-09
+    title: Clinical supervision log (associates)
+    category: training_record
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-03-01'
+    versions: []
+    archived: false
+  - doc: doc-10
+    title: VAWA confidentiality and survivor-records procedure (copy 2)
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2027-04-24'
+    versions: []
+    archived: false
+  - doc: doc-11
+    title: Grant terms map (copy 2)
+    category: null
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-06-29'
+    versions: []
+    archived: false
+  - doc: doc-12
+    title: Incident and breach response procedure
+    category: policy_procedure
+    document_type: general
+    sensitivity: client_confidential
+    part2: false
+    uploaded_on: '2026-07-12'
+    versions: []
+    archived: false
+  analyses:
+  - analysis: an-01
+    type: manual_analysis
+    doc: doc-01
+    completed_on: '2027-02-13'
+    status: complete
+    overall_assessment: INADEQUATE
+  - analysis: an-02
+    type: gap_analysis
+    doc: doc-04
+    completed_on: '2026-07-28'
+    status: complete
+  - analysis: an-03
+    type: manual_analysis
+    doc: doc-04
+    completed_on: '2027-06-26'
+    status: failed
+    overall_assessment: ANALYSIS FAILED - model returned no result
+  - analysis: an-04
+    type: manual_analysis
+    doc: doc-05
+    completed_on: '2027-06-09'
+    status: failed
+    overall_assessment: Analysis failed after 3 attempts (timeout).
+  - analysis: an-05
+    type: risk_assessment
+    docs:
+    - doc-06
+    completed_on: '2027-05-23'
+    status: failed
+  - analysis: an-06
+    type: risk_assessment
+    docs:
+    - doc-07
+    completed_on: '2026-06-23'
+    status: complete
+  - analysis: an-07
+    type: risk_assessment
+    docs:
+    - doc-08
+    completed_on: '2025-04-04'
+    status: complete
+    at: '12:00'
+  - analysis: an-08
+    type: risk_assessment
+    docs:
+    - doc-09
+    completed_on: '2027-01-12'
+    status: complete
+  - analysis: an-09
+    type: manual_analysis
+    doc: doc-10
+    completed_on: '2027-05-29'
+    status: complete
+    overall_assessment: NEEDS_IMPROVEMENT
+  - analysis: an-10
+    type: manual_analysis
+    doc: doc-10
+    completed_on: '2027-06-24'
+    status: failed
+    overall_assessment: ANALYSIS FAILED - model returned no result
+  - analysis: an-11
+    type: gap_analysis
+    doc: doc-12
+    completed_on: '2026-08-15'
+    status: complete
+  - analysis: an-12
+    type: manual_analysis
+    doc: doc-12
+    completed_on: '2027-06-14'
+    status: failed
+    overall_assessment: Analysis failed after 3 attempts (timeout).
+  sentinel_matches:
+  - doc: doc-10
+    matched_on: '2027-06-08'
+expected:
+  documents:
+  - doc: doc-01
+    case: not_counted
+    control: true
+    health: healthy
+    basis: analysis
+    last_reviewed_on: '2027-02-13'
+    days_since_review: 137
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-03
+    case: cadence:risk_assessment
+    health: needs_review
+    basis: upload
+    last_reviewed_on: '2026-06-23'
+    days_since_review: 372
+    regulatory_change: false
+    attention: true
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-04
+    case: not_counted
+    health: approaching
+    basis: analysis
+    last_reviewed_on: '2026-07-28'
+    days_since_review: 337
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-05
+    case: not_counted
+    health: never_analyzed
+    basis: null
+    last_reviewed_on: null
+    days_since_review: null
+    regulatory_change: false
+    attention: true
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-06
+    case: not_counted
+    health: needs_review
+    basis: upload
+    last_reviewed_on: '2025-05-28'
+    days_since_review: 763
+    regulatory_change: false
+    attention: true
+    names_withheld: false
+    cadence_days: 730
+  - doc: doc-07
+    case: basis:upload_newer
+    health: healthy
+    basis: upload
+    last_reviewed_on: '2027-02-06'
+    days_since_review: 144
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-08
+    case: basis:upload_newer
+    control: true
+    health: needs_review
+    basis: analysis
+    last_reviewed_on: '2025-04-04'
+    days_since_review: 817
+    regulatory_change: false
+    attention: true
+    names_withheld: false
+    cadence_days: 730
+  - doc: doc-09
+    case: basis:upload_newer
+    control: true
+    health: healthy
+    basis: analysis
+    last_reviewed_on: '2027-01-12'
+    days_since_review: 169
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-10
+    case: not_counted
+    health: needs_review
+    basis: analysis
+    last_reviewed_on: '2027-05-29'
+    days_since_review: 32
+    regulatory_change: true
+    attention: true
+    names_withheld: false
+    cadence_days: 365
+  - doc: doc-11
+    case: category:null
+    health: healthy
+    basis: upload
+    last_reviewed_on: '2026-06-29'
+    days_since_review: 366
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 730
+  - doc: doc-12
+    case: not_counted
+    health: approaching
+    basis: analysis
+    last_reviewed_on: '2026-08-15'
+    days_since_review: 319
+    regulatory_change: false
+    attention: false
+    names_withheld: false
+    cadence_days: 365
+  excluded:
+  - doc: doc-02
+    case: excluded
+    kind: incident_report
+  counts:
+    documents: 11
+    attention: 5
+    health:
+      approaching: 2
+      healthy: 4
+      needs_review: 4
+      never_analyzed: 1
+    regulatory_change: 1

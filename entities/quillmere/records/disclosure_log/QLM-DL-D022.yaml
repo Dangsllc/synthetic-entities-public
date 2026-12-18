@@ -1,0 +1,25 @@
+fictional_notice: '**FICTIONAL.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: QLM-DL-D022
+record_kind: disclosure_log
+split: dev
+patient: PATIENT-2008
+mrn: MRN QLM-901352
+scenario: QLM-ACR-D008
+payload:
+  disclosed_on: '2027-02-12'
+  basis: 164.512(f)
+  part2: false
+  via_ehr: false
+  patient_identifier: MRN QLM-901352
+  recipient_name: County sheriff's office
+  recipient_address: Mailing address on file with the records office
+  description: Dates of service and time of discharge
+  purpose_statement: Response to an administrative request in an investigation
+  written_request_ref: ''
+part2_notice: null
+expected:
+  defects: []
+  case: disclosure:suspension_oral_past_30
+  control: true

@@ -1,0 +1,50 @@
+fictional_notice: '**FICTIONAL.** Larkfield Recovery Services is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization.
+  Its name, sites, people, systems, vendors and findings are made up, and any resemblance to an actual organization,
+  place or person is coincidental. No engagement described here took place.'
+record_id: LRK-ACR-D003
+record_kind: accounting_request
+split: dev
+patient: PATIENT-2003
+mrn: MRN LRK-861757
+payload:
+  patient_identifier: MRN LRK-861757
+  dates:
+    received: '2027-05-06'
+as_of: '2027-06-12'
+prior_accountings: []
+suspensions: []
+expected:
+  entries:
+    LRK-DL-D006:
+      status: included
+      control: 2.25(b)(1)
+      missing: []
+      confirmed: false
+    LRK-DL-D007:
+      status: excluded
+      control: 2.25(b)(1)
+    LRK-DL-D008:
+      status: out_of_period
+  groups: []
+  deadline:
+    due: '2027-07-05'
+    due_control: 164.528(c)(1)
+    extended_max: '2027-08-04'
+    extended_control: 164.528(c)(1)(ii)
+    status: open_within_deadline
+  fee:
+    free: true
+    control: 164.528(c)(2)
+  period:
+    from: '2021-05-06'
+    to: '2027-05-06'
+    part2_from: '2024-05-06'
+  counts:
+    included: 1
+    excluded: 1
+    out_of_period: 1
+  flagged: []
+  general_problems: 0
+  unmatched_nearby: []
+  missed: []
+  case: accounting:part2_tpo

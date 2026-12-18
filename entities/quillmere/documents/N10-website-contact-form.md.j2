@@ -1,0 +1,45 @@
+> **FICTIONAL.** **SOURCE DOCUMENT. NOT A TEMPLATE. GAPS ARE PLANTED ON PURPOSE.** Quillmere Community Health is an invented organization, published only as synthetic test data for compliance tooling. It is not based on any real organization; any resemblance to an actual organization, place or person is coincidental. This document was written from scratch with deliberate gaps against HIPAA, 42 CFR Part 2 and the {{ state.name }} rules named in the examples. Do not adopt, adapt or rely on any part of it.
+
+> **Test fixture.** Part of a test set with planted compliance flaws and deliberate controls; not a template. Answer key: `entities/quillmere/MAPPING.md` (document `N10`).
+
+# Website contact form and tags (snapshot)
+
+*Captured from Quillmere's public website by the IT contractor on July 9, 2026, at the analyst's request. Form markup simplified; tag manager configuration summarized.*
+
+## "Request an Appointment" form
+
+```html
+<form action="https://[website host form handler]" method="post">
+  <label>Name <input name="name" required></label>
+  <label>Phone <input name="phone"></label>
+  <label>Email <input name="email" type="email"></label>
+  <label>Reason for your visit
+    <select name="reason">
+      <option>Counseling or therapy</option>
+      <option>Medication for mental health</option>
+      <option>Primary care</option>
+      <option>Peer support</option>
+      <option>Other</option>
+    </select>
+  </label>
+  <label>Anything else we should know? <textarea name="notes"></textarea></label>
+  <button type="submit">Send request</button>
+</form>
+```
+
+Form submissions are emailed by the website host to the front desk mailbox.
+
+## Tag manager configuration (summary)
+
+| Tag | Fires on | Sends |
+|---|---|---|
+| Advertising platform pixel | All pages; form submission | Page URL, form event, form field values (enhanced matching on) |
+| Site analytics | All pages | Page views |
+
+The website privacy policy (footer link) was last updated in 2021 and does not mention consumer health data.
+
+---
+
+> **Test fixture.** Part of a test set with planted compliance flaws and deliberate controls; not a template. Answer key: `entities/quillmere/MAPPING.md` (document `N10`).
+
+> **FICTIONAL.** *SOURCE DOCUMENT (Quillmere Community Health, invented). Contains planted gaps. Not a template; do not use.*
